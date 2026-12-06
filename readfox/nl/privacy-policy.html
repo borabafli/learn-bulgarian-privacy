@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacybeleid van Readfox: wat de app opslaat, wat hij verstuurt en naar wie.">
+  <title>Readfox - Privacybeleid</title>
+  <link rel="alternate" hreflang="en" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/privacy-policy.html">
+  <link rel="alternate" hreflang="tr" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/tr/privacy-policy.html">
+  <link rel="alternate" hreflang="de" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/de/privacy-policy.html">
+  <link rel="alternate" hreflang="fr" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/fr/privacy-policy.html">
+  <link rel="alternate" hreflang="it" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/it/privacy-policy.html">
+  <link rel="alternate" hreflang="es" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/es/privacy-policy.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/pt/privacy-policy.html">
+  <link rel="alternate" hreflang="nl" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/nl/privacy-policy.html">
+  <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: linear-gradient(135deg, #E07A3F 0%, #A9481C 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #333;
+}
+.container {
+  background: #FFFDF8;
+  border-radius: 20px;
+  padding: 48px 48px 56px;
+  max-width: 860px;
+  margin: 0 auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
+}
+.languages { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: flex-end; margin-bottom: 32px; font-size: 0.88em; }
+.languages a { color: #8A6A55; font-weight: 500; }
+.languages a.current { color: #A9481C; font-weight: 700; }
+h1 { color: #2B1A10; font-size: 2.3em; margin-bottom: 10px; letter-spacing: -0.5px; }
+h2 { color: #2B1A10; font-size: 1.35em; margin: 40px 0 14px; padding-top: 20px; border-top: 1px solid #F0E4D6; }
+h3 { color: #2B1A10; font-size: 1.08em; margin: 20px 0 10px; }
+.subtitle { color: #666; font-size: 1em; margin-bottom: 30px; }
+p { color: #444; line-height: 1.7; margin-bottom: 14px; }
+ul, ol { color: #444; line-height: 1.7; margin: 10px 0 14px 22px; }
+li { margin-bottom: 6px; }
+a { color: #B4501F; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+code { background: #F5EDE3; padding: 1px 6px; border-radius: 5px; font-size: 0.92em; }
+.summary-box { background: #FDF3EA; border: 1px solid #F2D2B8; border-radius: 12px; padding: 24px 28px; margin-bottom: 36px; }
+.summary-box h3 { margin-top: 0; color: #B4501F; }
+.summary-box li { margin-bottom: 8px; color: #374151; }
+.toc { background: #F8F3EC; border-radius: 12px; padding: 20px 28px; margin-bottom: 36px; }
+.toc h3 { margin-top: 0; margin-bottom: 12px; }
+.toc li { margin-bottom: 4px; font-size: 0.95em; }
+.info-box { background: #FDF3EA; border-left: 4px solid #E07A3F; padding: 14px 20px; border-radius: 0 8px 8px 0; margin: 15px 0; }
+.info-box p:last-child { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; }
+th { background: #FDF3EA; color: #B4501F; text-align: left; padding: 10px 14px; border: 1px solid #F2D2B8; font-weight: 600; }
+td { padding: 10px 14px; border: 1px solid #E5E7EB; vertical-align: top; color: #444; }
+tr:nth-child(even) td { background: #FBF8F3; }
+.contact-info { background: #FDF3EA; border-radius: 12px; padding: 22px 28px; margin-top: 15px; }
+.contact-info p:last-child { margin-bottom: 0; }
+.faq h3 { margin-top: 24px; }
+.back-link { display: inline-block; margin-top: 40px; color: #666; font-size: 0.9em; }
+.footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #F0E4D6; color: #999; font-size: 0.9em; text-align: center; }
+.footer p { color: #999; margin-bottom: 0; }
+.hero { text-align: center; margin-bottom: 40px; }
+.hero h1 { font-size: 2.8em; }
+.tagline { color: #B4501F; font-size: 1.1em; font-weight: 700; margin-bottom: 18px; }
+.description { color: #555; font-size: 1.08em; line-height: 1.6; max-width: 600px; margin: 0 auto; }
+.section-title { font-size: 0.95em; color: #999; letter-spacing: 0.5px; margin-bottom: 18px; font-weight: 600; text-align: center; }
+.links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.link-button { display: flex; align-items: center; justify-content: center; text-align: center; padding: 15px 20px; background: #F8F3EC; color: #444; border-radius: 12px; font-weight: 600; border: 1px solid #EADBC9; transition: all 0.2s; }
+.link-button:hover { transform: translateY(-2px); border-color: #E07A3F; color: #B4501F; text-decoration: none; }
+.link-button.primary { background: linear-gradient(135deg, #E07A3F 0%, #B4501F 100%); color: #fff; border: none; }
+.link-button.primary:hover { color: #fff; box-shadow: 0 10px 25px rgba(224, 122, 63, 0.35); }
+@media (max-width: 600px) {
+  body { padding: 16px; }
+  .container { padding: 28px 20px 36px; }
+  .languages { justify-content: flex-start; }
+  h1, .hero h1 { font-size: 1.8em; }
+  table { font-size: 0.85em; display: block; overflow-x: auto; }
+  .links-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <nav class="languages" aria-label="Taal">
+        <a href="../privacy-policy.html" hreflang="en" lang="en">English</a>
+        <a href="../tr/privacy-policy.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a href="../de/privacy-policy.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="../fr/privacy-policy.html" hreflang="fr" lang="fr">Français</a>
+        <a href="../it/privacy-policy.html" hreflang="it" lang="it">Italiano</a>
+        <a href="../es/privacy-policy.html" hreflang="es" lang="es">Español</a>
+        <a href="../pt/privacy-policy.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+        <a href="../nl/privacy-policy.html" class="current" aria-current="page" hreflang="nl" lang="nl">Nederlands</a>
+    </nav>
+
+    <h1>Privacybeleid</h1>
+    <p class="subtitle"><strong>Readfox: Snellezen trainer</strong> &mdash; Laatst bijgewerkt: 6 december 2026</p>
+
+    <div class="summary-box">
+      <h3>Privacy in het kort</h3>
+      <ul>
+        <li><strong>Geen account.</strong> Je logt nooit in, en de App vraagt niet om je naam, e-mailadres of contacten.</li>
+        <li><strong>Je training blijft op je apparaat.</strong> Testresultaten, voortgang en instellingen worden alleen op je iPhone opgeslagen. Wij ontvangen nooit een kopie.</li>
+        <li><strong>Aankopen</strong> worden verwerkt door Apple. RevenueCat laat de App met een anonieme identificatiecode weten of je abonnement actief is.</li>
+        <li><strong>Eén verzoek voor de beoordeling van de App.</strong> Om de eigen App Store-beoordeling van de App te tonen, raadpleegt de App de openbare opzoekdienst van Apple en stuurt daarbij alleen de ID van de App en het land van je store mee.</li>
+        <li><strong>De dagelijkse herinnering is lokaal.</strong> Ze wordt op je apparaat ingepland, alleen zolang je geen abonnement hebt. Er is geen server die meldingen verstuurt.</li>
+        <li><strong>Geen advertenties, geen analytics, geen tracking.</strong> We verkopen je gegevens niet en delen ze niet voor advertenties.</li>
+      </ul>
+    </div>
+
+    <div class="toc">
+      <h3>Inhoud</h3>
+      <ol>
+        <li><a href="#introduction">Inleiding</a></li>
+        <li><a href="#collect">Gegevens die de App verwerkt</a></li>
+        <li><a href="#use">Hoe de gegevens worden gebruikt en rechtsgronden</a></li>
+        <li><a href="#sharing">Wie gegevens ontvangt</a></li>
+        <li><a href="#retention">Hoe lang gegevens worden bewaard</a></li>
+        <li><a href="#rights">Je rechten</a></li>
+        <li><a href="#deletion">Je gegevens verwijderen</a></li>
+        <li><a href="#security">Beveiliging</a></li>
+        <li><a href="#transfers">Internationale doorgifte</a></li>
+        <li><a href="#us-states">Privacyrechten in Amerikaanse staten</a></li>
+        <li><a href="#children">Kinderen</a></li>
+        <li><a href="#changes">Wijzigingen in dit beleid</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+    </div>
+
+    <h2 id="introduction">1. Inleiding</h2>
+    <p>Dit privacybeleid legt uit hoe <strong>Readfox: Snellezen trainer</strong> (de 'App', 'wij', 'ons') met gegevens omgaat: wat hij opslaat, wat hij verstuurt, naar wie, en welke rechten je hebt. De App wordt ontwikkeld door een onafhankelijke ontwikkelaar gevestigd in Bulgarije, die de verwerkingsverantwoordelijke is voor de hier beschreven verwerking.</p>
+    <p>De App is zo gebouwd dat hij werkt zonder te weten wie je bent. Hij heeft geen account, geen analytics en geen advertenties, en je trainingsgegevens verlaten je apparaat nooit.</p>
+
+    <h2 id="collect">2. Gegevens die de App verwerkt</h2>
+
+    <h3>2.1 Alleen op je apparaat opgeslagen</h3>
+    <p>De App bewaart zijn gegevens in zijn eigen opslag op je iPhone (React Native AsyncStorage, onder de sleutel <code>speedreading_state</code>). Wij ontvangen nooit een kopie. Het gaat om:</p>
+    <ul>
+      <li><strong>Je antwoorden in de introductie:</strong> wat je het liefst beter wilt lezen, hoeveel je op een gewone dag leest en je inschatting van je eigen leessnelheid</li>
+      <li><strong>Testresultaten:</strong> voor elke snelheidstest de datum, de tekst, de lengte ervan, de leestijd, de snelheid, het aantal goede antwoorden en de effectieve snelheid</li>
+      <li><strong>Trainingsvoortgang:</strong> afgeronde programmadagen, sessieresultaten, niveaus en beste resultaten per oefening, en je reeks</li>
+      <li><strong>Instellingen:</strong> taal van de app, leestaal, leesweergave, sessieduur en tijdstip van de herinnering</li>
+      <li><strong>Abonnementscontrole:</strong> de datum waarop een actief abonnement voor het laatst is bevestigd, zodat de App ook offline werkt</li>
+    </ul>
+
+    <h3>2.2 Tekst die je plakt</h3>
+    <p>Als je je eigen tekst plakt of typt om die met de gids te lezen, blijft de tekst in het geheugen van de App zolang je hem leest. Hij wordt niet opgeslagen en nergens naartoe gestuurd.</p>
+
+    <h3>2.3 Abonnementen (Apple en RevenueCat)</h3>
+    <p>Abonnementen worden door Apple via de App Store verkocht en in rekening gebracht. Wij ontvangen nooit je naam, Apple ID of betaalgegevens. Om te weten of je abonnement actief is, gebruikt de App <strong>RevenueCat</strong>, dat de volgende gegevens verwerkt:</p>
+    <ul>
+      <li>een anonieme gebruikers-ID voor de app, die RevenueCat op je apparaat aanmaakt</li>
+      <li>aankoop- en transactiegegevens van de App Store: product, prijs, valuta, data, status van proefperiode en verlenging</li>
+      <li>basale technische gegevens: apparaatmodel, besturingssysteem en versie van de App, taal, land van de store en het IP-adres van de verbinding</li>
+    </ul>
+    <p>RevenueCat verwerkt deze gegevens namens ons. Zie het <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">privacybeleid van RevenueCat</a>.</p>
+
+    <h3>2.4 De beoordeling van de App op het abonnementsscherm</h3>
+    <p>Het abonnementsscherm kan de eigen gemiddelde beoordeling van de App in de App Store van jouw land tonen. Om die op te halen, stuurt de App één verzoek naar de openbare opzoekdienst van Apple (<code>itunes.apple.com/lookup</code>) met alleen de ID van de App en de landcode van de regio-instelling van je apparaat. Er wordt niets over jou of je gebruik van de App aan toegevoegd. Zoals bij elk internetverzoek ontvangt Apple het IP-adres van de verbinding. De beoordeling wordt alleen getoond als genoeg mensen de App hebben beoordeeld. Zie het <a href="https://www.apple.com/nl/legal/privacy/" target="_blank" rel="noopener">privacybeleid van Apple</a>.</p>
+
+    <h3>2.5 Dagelijkse herinnering</h3>
+    <p>Als je meldingen toestaat, plant de App op je apparaat één herinnering per dag in, op het tijdstip dat je kiest. Herinneringen worden alleen ingepland zolang je geen actief abonnement hebt; met een abonnement wordt er geen enkele ingepland. De App registreert zich niet voor pushmeldingen op afstand, en er wordt geen apparaattoken naar ons of naar iemand anders gestuurd. Je kunt de herinnering uitzetten in de instellingen van de App of in de iOS-instellingen.</p>
+
+    <h3>2.6 Wat de App niet verzamelt</h3>
+    <ul>
+      <li>Naam, e-mailadres, telefoonnummer of andere accountgegevens</li>
+      <li>Locatie, contacten, foto's, camera of microfoon</li>
+      <li>Analytics, crashrapporten of gebruiksstatistieken</li>
+      <li>De advertentie-ID (IDFA). De App vraagt geen toestemming om je te volgen en volgt je niet via apps of websites van andere bedrijven.</li>
+    </ul>
+
+    <h2 id="use">3. Hoe de gegevens worden gebruikt en rechtsgronden</h2>
+    <table>
+      <tr><th>Doel</th><th>Gegevens</th><th>Rechtsgrond (AVG)</th></tr>
+      <tr><td>Het programma, de tests en de oefeningen laten werken en je voortgang tonen</td><td>Gegevens op je apparaat</td><td>Uitvoering van een overeenkomst (art. 6 lid 1 sub b)</td></tr>
+      <tr><td>Abonnementen verkopen, ontgrendelen en herstellen</td><td>Gegevens van Apple en RevenueCat zoals beschreven in 2.3</td><td>Uitvoering van een overeenkomst (art. 6 lid 1 sub b)</td></tr>
+      <tr><td>De echte App Store-beoordeling van de App tonen</td><td>ID van de App en land van de store, IP-adres dat Apple ziet</td><td>Gerechtvaardigd belang bij het tonen van juiste informatie over de App (art. 6 lid 1 sub f)</td></tr>
+      <tr><td>Dagelijkse herinnering</td><td>Tijdstip van de herinnering op je apparaat</td><td>Je toestemming via de iOS-toestemming voor meldingen (art. 6 lid 1 sub a)</td></tr>
+      <tr><td>Wettelijk verplichte administratie bijhouden</td><td>Aankoopgegevens bij Apple en RevenueCat</td><td>Wettelijke verplichting (art. 6 lid 1 sub c)</td></tr>
+    </table>
+    <p>De App neemt geen geautomatiseerde besluiten die rechtsgevolgen of vergelijkbare aanzienlijke gevolgen voor je hebben, en stelt geen profiel van je op.</p>
+
+    <h2 id="sharing">4. Wie gegevens ontvangt</h2>
+    <p>We verkopen, verhuren of verhandelen geen persoonsgegevens, en we delen ze niet voor advertenties. Gegevens komen alleen terecht bij:</p>
+    <ul>
+      <li><strong>Apple</strong>, dat de App distribueert, aankopen verwerkt en het verzoek om de beoordeling beantwoordt</li>
+      <li><strong>RevenueCat</strong>, dat abonnementen namens ons beheert (verwerker)</li>
+      <li>overheidsinstanties, als de wet dat vereist</li>
+    </ul>
+
+    <h2 id="retention">5. Hoe lang gegevens worden bewaard</h2>
+    <ul>
+      <li><strong>Gegevens op je apparaat:</strong> tot je de App verwijdert. Wij hebben geen kopie.</li>
+      <li><strong>Geplakte tekst:</strong> alleen zolang je hem leest.</li>
+      <li><strong>RevenueCat:</strong> zolang nodig is om je abonnement te leveren en aan wettelijke bewaarplichten te voldoen, volgens het bewaarbeleid van RevenueCat.</li>
+      <li><strong>Verzoek om de beoordeling:</strong> wij bewaren niets. Apple gaat met zijn serverlogs om volgens zijn eigen beleid.</li>
+    </ul>
+
+    <h2 id="rights">6. Je rechten</h2>
+    <p>Afhankelijk van waar je woont, heb je het recht om je persoonsgegevens in te zien, te corrigeren, te laten verwijderen of een kopie ervan te krijgen, om de verwerking te laten beperken of er bezwaar tegen te maken, en om je toestemming op elk moment in te trekken. Bijna alle gegevens staan op je apparaat, waar je er zelf direct over beslist.</p>
+    <p>Stuur ons een e-mail voor abonnementsgegevens die bij RevenueCat liggen. Omdat we niet weten wie je bent, kunnen we je vragen om het bestelnummer (order-ID) op je App Store-bon, zodat we de gegevens kunnen vinden. Als je in de EER, het Verenigd Koninkrijk of Zwitserland bent, kun je ook een klacht indienen bij je toezichthouder voor gegevensbescherming, bijvoorbeeld de Bulgaarse <a href="https://www.cpdp.bg" target="_blank" rel="noopener">Commissie voor de bescherming van persoonsgegevens</a>. In Nederland is dat de <a href="https://autoriteitpersoonsgegevens.nl" target="_blank" rel="noopener">Autoriteit Persoonsgegevens</a>.</p>
+    <p>Schrijf naar <a href="mailto:bora.nikolai.mindwise@gmail.com?subject=Readfox%20privacyverzoek">bora.nikolai.mindwise@gmail.com</a> met als onderwerp 'Readfox privacyverzoek'. We antwoorden binnen 30 dagen. Het gebruik van je rechten verandert nooit iets aan de dienst die je krijgt.</p>
+
+    <h2 id="deletion">7. Je gegevens verwijderen</h2>
+    <ul>
+      <li><strong>Alles op je apparaat:</strong> verwijder de App. Daarmee verdwijnen je resultaten, voortgang en instellingen. Ze kunnen niet worden hersteld, omdat wij geen kopie hebben.</li>
+      <li><strong>Abonnementsgegevens bij RevenueCat:</strong> stuur ons een e-mail met als onderwerp 'Readfox gegevens verwijderen', dan vragen we RevenueCat ze te verwijderen. Apple bewaart zijn eigen aankoopgegevens volgens zijn eigen beleid.</li>
+    </ul>
+    <p>Het verwijderen van de App zegt een abonnement niet op. Hoe je opzegt, lees je op de <a href="support.html">supportpagina</a>.</p>
+
+    <h2 id="security">8. Beveiliging</h2>
+    <p>Gegevens op je apparaat worden beschermd door de sandbox van de App en door de beveiliging van je iPhone, waaronder versleuteling als het apparaat vergrendeld is. Verbindingen met RevenueCat en Apple gebruiken HTTPS. Geen enkel systeem is volledig veilig; vind je een beveiligingsprobleem, stuur ons dan een e-mail.</p>
+
+    <h2 id="transfers">9. Internationale doorgifte</h2>
+    <p>De App wordt vanuit Bulgarije beheerd. RevenueCat en Apple kunnen gegevens verwerken in de Verenigde Staten en andere landen. Waar de AVG dat vereist, berust zulke doorgifte op het EU-VS-gegevensprivacykader (EU-US Data Privacy Framework) of op modelcontractbepalingen (Standard Contractual Clauses).</p>
+
+    <h2 id="us-states">10. Privacyrechten in Amerikaanse staten</h2>
+    <p>Inwoners van Californië en andere Amerikaanse staten met privacywetten hebben het recht hun persoonsgegevens in te zien, te kennen, te corrigeren en te laten verwijderen, en zich af te melden voor de verkoop ervan, voor gerichte advertenties en voor profilering. We verkopen geen persoonsgegevens, delen ze niet voor contextoverschrijdende gedragsgerichte advertenties en stellen geen profiel van je op. Stuur ons voor een verzoek een e-mail en vermeld je staat.</p>
+
+    <h2 id="children">11. Kinderen</h2>
+    <p>De App is niet gericht op kinderen jonger dan 13 jaar (jonger dan 16 jaar in de EER). We verzamelen niet bewust persoonsgegevens van kinderen. Denk je dat een kind ons persoonsgegevens heeft gegeven, stuur ons dan een e-mail, dan verwijderen we ze.</p>
+
+    <h2 id="changes">12. Wijzigingen in dit beleid</h2>
+    <p>Als de App gegevens op een nieuwe manier gaat verwerken, bijvoorbeeld door analytics toe te voegen, wordt dit beleid bijgewerkt voordat die versie uitkomt, en verandert de datum hierboven. Bij wezenlijke wijzigingen laten we het je ook in de App weten.</p>
+
+    <h2 id="contact">13. Contact</h2>
+    <div class="contact-info">
+      <p><strong>E-mail:</strong> <a href="mailto:bora.nikolai.mindwise@gmail.com?subject=Readfox%20privacyverzoek">bora.nikolai.mindwise@gmail.com</a></p>
+      <p><strong>Vestiging:</strong> Bulgarije</p>
+    </div>
+
+    <a href="index.html" class="back-link">Terug naar de Readfox-pagina's</a>
+    <div class="footer">
+      <p>Readfox, 2026. Alle rechten voorbehouden.</p>
+    </div>
+  </div>
+</body>
+</html>

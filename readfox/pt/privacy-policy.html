@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de privacidade do Readfox: o que o app guarda, o que envia e para quem.">
+  <title>Readfox - Política de Privacidade</title>
+  <link rel="alternate" hreflang="en" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/privacy-policy.html">
+  <link rel="alternate" hreflang="tr" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/tr/privacy-policy.html">
+  <link rel="alternate" hreflang="de" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/de/privacy-policy.html">
+  <link rel="alternate" hreflang="fr" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/fr/privacy-policy.html">
+  <link rel="alternate" hreflang="it" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/it/privacy-policy.html">
+  <link rel="alternate" hreflang="es" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/es/privacy-policy.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/pt/privacy-policy.html">
+  <link rel="alternate" hreflang="nl" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/nl/privacy-policy.html">
+  <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: linear-gradient(135deg, #E07A3F 0%, #A9481C 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #333;
+}
+.container {
+  background: #FFFDF8;
+  border-radius: 20px;
+  padding: 48px 48px 56px;
+  max-width: 860px;
+  margin: 0 auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
+}
+.languages { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: flex-end; margin-bottom: 32px; font-size: 0.88em; }
+.languages a { color: #8A6A55; font-weight: 500; }
+.languages a.current { color: #A9481C; font-weight: 700; }
+h1 { color: #2B1A10; font-size: 2.3em; margin-bottom: 10px; letter-spacing: -0.5px; }
+h2 { color: #2B1A10; font-size: 1.35em; margin: 40px 0 14px; padding-top: 20px; border-top: 1px solid #F0E4D6; }
+h3 { color: #2B1A10; font-size: 1.08em; margin: 20px 0 10px; }
+.subtitle { color: #666; font-size: 1em; margin-bottom: 30px; }
+p { color: #444; line-height: 1.7; margin-bottom: 14px; }
+ul, ol { color: #444; line-height: 1.7; margin: 10px 0 14px 22px; }
+li { margin-bottom: 6px; }
+a { color: #B4501F; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+code { background: #F5EDE3; padding: 1px 6px; border-radius: 5px; font-size: 0.92em; }
+.summary-box { background: #FDF3EA; border: 1px solid #F2D2B8; border-radius: 12px; padding: 24px 28px; margin-bottom: 36px; }
+.summary-box h3 { margin-top: 0; color: #B4501F; }
+.summary-box li { margin-bottom: 8px; color: #374151; }
+.toc { background: #F8F3EC; border-radius: 12px; padding: 20px 28px; margin-bottom: 36px; }
+.toc h3 { margin-top: 0; margin-bottom: 12px; }
+.toc li { margin-bottom: 4px; font-size: 0.95em; }
+.info-box { background: #FDF3EA; border-left: 4px solid #E07A3F; padding: 14px 20px; border-radius: 0 8px 8px 0; margin: 15px 0; }
+.info-box p:last-child { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; }
+th { background: #FDF3EA; color: #B4501F; text-align: left; padding: 10px 14px; border: 1px solid #F2D2B8; font-weight: 600; }
+td { padding: 10px 14px; border: 1px solid #E5E7EB; vertical-align: top; color: #444; }
+tr:nth-child(even) td { background: #FBF8F3; }
+.contact-info { background: #FDF3EA; border-radius: 12px; padding: 22px 28px; margin-top: 15px; }
+.contact-info p:last-child { margin-bottom: 0; }
+.faq h3 { margin-top: 24px; }
+.back-link { display: inline-block; margin-top: 40px; color: #666; font-size: 0.9em; }
+.footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #F0E4D6; color: #999; font-size: 0.9em; text-align: center; }
+.footer p { color: #999; margin-bottom: 0; }
+.hero { text-align: center; margin-bottom: 40px; }
+.hero h1 { font-size: 2.8em; }
+.tagline { color: #B4501F; font-size: 1.1em; font-weight: 700; margin-bottom: 18px; }
+.description { color: #555; font-size: 1.08em; line-height: 1.6; max-width: 600px; margin: 0 auto; }
+.section-title { font-size: 0.95em; color: #999; letter-spacing: 0.5px; margin-bottom: 18px; font-weight: 600; text-align: center; }
+.links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.link-button { display: flex; align-items: center; justify-content: center; text-align: center; padding: 15px 20px; background: #F8F3EC; color: #444; border-radius: 12px; font-weight: 600; border: 1px solid #EADBC9; transition: all 0.2s; }
+.link-button:hover { transform: translateY(-2px); border-color: #E07A3F; color: #B4501F; text-decoration: none; }
+.link-button.primary { background: linear-gradient(135deg, #E07A3F 0%, #B4501F 100%); color: #fff; border: none; }
+.link-button.primary:hover { color: #fff; box-shadow: 0 10px 25px rgba(224, 122, 63, 0.35); }
+@media (max-width: 600px) {
+  body { padding: 16px; }
+  .container { padding: 28px 20px 36px; }
+  .languages { justify-content: flex-start; }
+  h1, .hero h1 { font-size: 1.8em; }
+  table { font-size: 0.85em; display: block; overflow-x: auto; }
+  .links-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <nav class="languages" aria-label="Idioma">
+        <a href="../privacy-policy.html" hreflang="en" lang="en">English</a>
+        <a href="../tr/privacy-policy.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a href="../de/privacy-policy.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="../fr/privacy-policy.html" hreflang="fr" lang="fr">Français</a>
+        <a href="../it/privacy-policy.html" hreflang="it" lang="it">Italiano</a>
+        <a href="../es/privacy-policy.html" hreflang="es" lang="es">Español</a>
+        <a href="../pt/privacy-policy.html" class="current" aria-current="page" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+        <a href="../nl/privacy-policy.html" hreflang="nl" lang="nl">Nederlands</a>
+    </nav>
+
+    <h1>Política de Privacidade</h1>
+    <p class="subtitle"><strong>Readfox: Leitura dinâmica</strong> &mdash; Última atualização: 6 de dezembro de 2026</p>
+
+    <div class="summary-box">
+      <h3>Privacidade em resumo</h3>
+      <ul>
+        <li><strong>Sem conta.</strong> Você nunca faz login, e o App não pede seu nome, endereço de e-mail nem contatos.</li>
+        <li><strong>Seu treino fica no seu dispositivo.</strong> Resultados de testes, progresso e ajustes ficam guardados só no seu iPhone. Nunca recebemos uma cópia.</li>
+        <li><strong>As compras</strong> são processadas pela Apple. O RevenueCat informa ao App se a sua assinatura está ativa, usando um identificador anônimo.</li>
+        <li><strong>Uma consulta para a avaliação do App.</strong> Para mostrar a avaliação do próprio App na App Store, o App consulta o serviço público de busca da Apple, enviando só o ID do App e o país da sua loja.</li>
+        <li><strong>O lembrete diário é local.</strong> Ele é agendado no seu dispositivo, só enquanto você não tem uma assinatura. Nenhum servidor envia notificações.</li>
+        <li><strong>Sem anúncios, sem ferramentas de análise, sem rastreamento.</strong> Não vendemos nem compartilhamos seus dados para publicidade.</li>
+      </ul>
+    </div>
+
+    <div class="toc">
+      <h3>Sumário</h3>
+      <ol>
+        <li><a href="#introduction">Introdução</a></li>
+        <li><a href="#collect">Informações que o App trata</a></li>
+        <li><a href="#use">Como os dados são usados e bases legais</a></li>
+        <li><a href="#sharing">Quem recebe dados</a></li>
+        <li><a href="#retention">Por quanto tempo os dados são guardados</a></li>
+        <li><a href="#rights">Seus direitos</a></li>
+        <li><a href="#deletion">Como apagar seus dados</a></li>
+        <li><a href="#security">Segurança</a></li>
+        <li><a href="#transfers">Transferências internacionais</a></li>
+        <li><a href="#us-states">Direitos de privacidade em estados dos EUA</a></li>
+        <li><a href="#children">Crianças</a></li>
+        <li><a href="#changes">Alterações nesta política</a></li>
+        <li><a href="#contact">Contato</a></li>
+      </ol>
+    </div>
+
+    <h2 id="introduction">1. Introdução</h2>
+    <p>Esta Política de Privacidade explica como o <strong>Readfox: Leitura dinâmica</strong> (o “App”, “nós”) trata informações: o que guarda, o que envia, para quem, e quais são os seus direitos. O App é desenvolvido por um desenvolvedor independente com sede na Bulgária, que é o controlador do tratamento descrito aqui.</p>
+    <p>O App foi feito para funcionar sem saber quem você é. Ele não tem conta, ferramentas de análise nem publicidade, e seus dados de treino nunca saem do seu dispositivo.</p>
+
+    <h2 id="collect">2. Informações que o App trata</h2>
+
+    <h3>2.1 Guardadas só no seu dispositivo</h3>
+    <p>O App mantém seus dados no próprio armazenamento dele no seu iPhone (React Native AsyncStorage, na chave <code>speedreading_state</code>). Nunca recebemos uma cópia. Isso inclui:</p>
+    <ul>
+      <li><strong>Suas respostas na introdução:</strong> o que você mais quer ler melhor, quanto você lê num dia normal e o seu palpite sobre a sua própria velocidade de leitura</li>
+      <li><strong>Resultados de testes:</strong> para cada teste de velocidade, a data, o texto, o tamanho dele, o tempo de leitura, a velocidade, o número de respostas certas e a velocidade efetiva</li>
+      <li><strong>Progresso no treino:</strong> dias do programa concluídos, resultados das sessões, níveis e melhores resultados nos exercícios, e sua sequência de dias</li>
+      <li><strong>Ajustes:</strong> idioma do app, idioma de leitura, aparência da leitura, duração da sessão e horário do lembrete</li>
+      <li><strong>Verificação da assinatura:</strong> a data em que uma assinatura ativa foi confirmada pela última vez, para que o App funcione também offline</li>
+    </ul>
+
+    <h3>2.2 Textos que você cola</h3>
+    <p>Se você colar ou digitar um texto seu para lê-lo com o guia, o texto fica na memória do App enquanto você lê. Ele não é salvo nem enviado para lugar nenhum.</p>
+
+    <h3>2.3 Assinaturas (Apple e RevenueCat)</h3>
+    <p>As assinaturas são vendidas e cobradas pela Apple por meio da App Store. Nunca recebemos seu nome, seu ID Apple nem seus dados de pagamento. Para saber se a sua assinatura está ativa, o App usa o <strong>RevenueCat</strong>, que trata:</p>
+    <ul>
+      <li>um identificador anônimo de usuário do app, que o RevenueCat cria no seu dispositivo</li>
+      <li>registros de compras e transações da App Store: produto, preço, moeda, datas, status do teste grátis e da renovação</li>
+      <li>informações técnicas básicas: modelo do dispositivo, versão do sistema operacional e do App, idioma, país da loja e o endereço IP da conexão</li>
+    </ul>
+    <p>O RevenueCat trata esses dados em nosso nome. Consulte a <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Política de Privacidade do RevenueCat</a>.</p>
+
+    <h3>2.4 A avaliação do App na tela de assinatura</h3>
+    <p>A tela de assinatura pode mostrar a avaliação média do próprio App na App Store do seu país. Para obtê-la, o App envia uma única solicitação ao serviço público de busca da Apple (<code>itunes.apple.com/lookup</code>), contendo só o ID do App e o código do país definido na região do seu dispositivo. Nada sobre você ou sobre o seu uso do App é acrescentado. Como em qualquer solicitação pela internet, a Apple recebe o endereço IP da conexão. A avaliação só é mostrada quando pessoas suficientes avaliaram o App. Consulte a <a href="https://www.apple.com/br/legal/privacy/" target="_blank" rel="noopener">Política de Privacidade da Apple</a>.</p>
+
+    <h3>2.5 Lembrete diário</h3>
+    <p>Se você permitir notificações, o App agenda um lembrete por dia no seu dispositivo, no horário que você escolher. Os lembretes só são agendados enquanto você não tem uma assinatura ativa; com uma assinatura, nenhum é agendado. O App não se registra para notificações push remotas, e nenhum token do dispositivo é enviado para nós nem para mais ninguém. Você pode desativar o lembrete nos ajustes do App ou nos Ajustes do iOS.</p>
+
+    <h3>2.6 O que o App não coleta</h3>
+    <ul>
+      <li>Nome, endereço de e-mail, número de telefone ou quaisquer dados de conta</li>
+      <li>Localização, contatos, fotos, câmera ou microfone</li>
+      <li>Dados de análise, relatórios de falhas ou estatísticas de uso</li>
+      <li>O identificador de publicidade (IDFA). O App não pede permissão para rastrear você e não rastreia você em apps ou sites de outras empresas.</li>
+    </ul>
+
+    <h2 id="use">3. Como os dados são usados e bases legais</h2>
+    <table>
+      <tr><th>Finalidade</th><th>Dados</th><th>Base legal (RGPD)</th></tr>
+      <tr><td>Executar o programa, os testes e os exercícios, e mostrar seu progresso</td><td>Dados no seu dispositivo</td><td>Execução de contrato (art. 6(1)(b))</td></tr>
+      <tr><td>Vender, liberar e restaurar assinaturas</td><td>Dados da Apple e do RevenueCat descritos em 2.3</td><td>Execução de contrato (art. 6(1)(b))</td></tr>
+      <tr><td>Mostrar a avaliação real do App na App Store</td><td>ID do App e país da loja, endereço IP visto pela Apple</td><td>Interesse legítimo em mostrar informações corretas sobre o App (art. 6(1)(f))</td></tr>
+      <tr><td>Lembrete diário</td><td>Horário do lembrete no seu dispositivo</td><td>Seu consentimento, por meio da permissão de notificações do iOS (art. 6(1)(a))</td></tr>
+      <tr><td>Manter registros exigidos por lei</td><td>Registros de compras mantidos pela Apple e pelo RevenueCat</td><td>Obrigação legal (art. 6(1)(c))</td></tr>
+    </table>
+    <p>O App não toma decisões automatizadas que produzam efeitos jurídicos ou efeitos igualmente significativos para você, e não cria nenhum perfil seu.</p>
+
+    <h2 id="sharing">4. Quem recebe dados</h2>
+    <p>Não vendemos, alugamos nem trocamos dados pessoais, e não os compartilhamos para publicidade. Os dados chegam apenas a:</p>
+    <ul>
+      <li><strong>Apple</strong>, que distribui o App, processa as compras e responde à consulta da avaliação</li>
+      <li><strong>RevenueCat</strong>, que gerencia as assinaturas em nosso nome (operador)</li>
+      <li>autoridades, se a lei exigir</li>
+    </ul>
+
+    <h2 id="retention">5. Por quanto tempo os dados são guardados</h2>
+    <ul>
+      <li><strong>Dados no seu dispositivo:</strong> até você apagar o App. Não temos cópia.</li>
+      <li><strong>Texto colado:</strong> só enquanto você o lê.</li>
+      <li><strong>RevenueCat:</strong> pelo tempo necessário para fornecer sua assinatura e cumprir as obrigações legais de guarda de registros, conforme a política de retenção do RevenueCat.</li>
+      <li><strong>Consulta da avaliação:</strong> não guardamos nada. A Apple trata os registros dos servidores dela conforme a própria política.</li>
+    </ul>
+
+    <h2 id="rights">6. Seus direitos</h2>
+    <p>Dependendo de onde você mora, você tem o direito de acessar, corrigir, apagar ou receber uma cópia dos seus dados pessoais, de limitar o tratamento ou se opor a ele, e de retirar seu consentimento a qualquer momento. Quase todos os dados estão no seu dispositivo, onde você os controla diretamente.</p>
+    <p>Para dados de assinatura mantidos pelo RevenueCat, envie um e-mail para nós. Como não sabemos quem você é, podemos pedir o número do pedido que aparece no seu recibo da App Store para encontrar o registro. Se você está no EEE, no Reino Unido ou na Suíça, também pode apresentar uma reclamação à autoridade de proteção de dados, por exemplo à <a href="https://www.cpdp.bg" target="_blank" rel="noopener">Comissão para a Proteção de Dados Pessoais</a> da Bulgária. Se você mora no Brasil, também tem os direitos do art. 18 da LGPD (Lei 13.709/2018) e pode apresentar uma reclamação à <a href="https://www.gov.br/anpd" target="_blank" rel="noopener">Autoridade Nacional de Proteção de Dados (ANPD)</a>.</p>
+    <p>Escreva para <a href="mailto:bora.nikolai.mindwise@gmail.com?subject=Readfox%20privacy%20request">bora.nikolai.mindwise@gmail.com</a> com o assunto “Readfox privacy request”. Respondemos em até 30 dias. Exercer seus direitos nunca muda o serviço que você recebe.</p>
+
+    <h2 id="deletion">7. Como apagar seus dados</h2>
+    <ul>
+      <li><strong>Tudo o que está no seu dispositivo:</strong> apague o App. Isso remove seus resultados, seu progresso e seus ajustes. Eles não podem ser recuperados, porque não temos cópia.</li>
+      <li><strong>Registros de assinatura no RevenueCat:</strong> envie um e-mail para nós com o assunto “Readfox data deletion”, e pediremos ao RevenueCat que os apague. A Apple mantém os próprios registros de compras conforme a política dela.</li>
+    </ul>
+    <p>Apagar o App não cancela uma assinatura. Para cancelar, consulte a <a href="support.html">página de Suporte</a>.</p>
+
+    <h2 id="security">8. Segurança</h2>
+    <p>Os dados no seu dispositivo são protegidos pelo sandbox do App e pela segurança do seu iPhone, incluindo a criptografia quando o dispositivo está bloqueado. As conexões com o RevenueCat e a Apple usam HTTPS. Nenhum sistema é totalmente seguro; se você encontrar um problema de segurança, envie um e-mail para nós.</p>
+
+    <h2 id="transfers">9. Transferências internacionais</h2>
+    <p>O App é operado a partir da Bulgária. O RevenueCat e a Apple podem tratar dados nos Estados Unidos e em outros países. Quando o RGPD exigir, essas transferências se baseiam no EU-US Data Privacy Framework (Quadro de Privacidade de Dados UE-EUA) ou em Cláusulas Contratuais-Padrão.</p>
+
+    <h2 id="us-states">10. Direitos de privacidade em estados dos EUA</h2>
+    <p>Residentes da Califórnia e de outros estados dos EUA com leis de privacidade têm o direito de saber, acessar, corrigir e apagar seus dados pessoais e de recusar a venda desses dados, a publicidade direcionada e a criação de perfis. Não vendemos dados pessoais, não os compartilhamos para publicidade comportamental entre contextos e não criamos perfis seus. Para fazer uma solicitação, envie um e-mail para nós informando o seu estado.</p>
+
+    <h2 id="children">11. Crianças</h2>
+    <p>O App não se destina a crianças menores de 13 anos (menores de 16 no EEE). Não coletamos intencionalmente dados pessoais de crianças. Se você acredita que uma criança nos forneceu dados pessoais, envie um e-mail para nós e nós os apagaremos.</p>
+
+    <h2 id="changes">12. Alterações nesta política</h2>
+    <p>Se o App passar a tratar dados de uma forma nova, por exemplo acrescentando ferramentas de análise, esta política será atualizada antes do lançamento dessa versão, e a data acima mudará. Em caso de alterações relevantes, também avisaremos você no App.</p>
+
+    <h2 id="contact">13. Contato</h2>
+    <div class="contact-info">
+      <p><strong>E-mail:</strong> <a href="mailto:bora.nikolai.mindwise@gmail.com?subject=Readfox%20privacy%20request">bora.nikolai.mindwise@gmail.com</a></p>
+      <p><strong>Localização:</strong> Bulgária</p>
+    </div>
+
+    <a href="index.html" class="back-link">Voltar às páginas do Readfox</a>
+    <div class="footer">
+      <p>Readfox, 2026. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Support voor Readfox: contact en antwoorden op veelgestelde vragen.">
+  <title>Readfox - Support</title>
+  <link rel="alternate" hreflang="en" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/support.html">
+  <link rel="alternate" hreflang="tr" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/tr/support.html">
+  <link rel="alternate" hreflang="de" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/de/support.html">
+  <link rel="alternate" hreflang="fr" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/fr/support.html">
+  <link rel="alternate" hreflang="it" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/it/support.html">
+  <link rel="alternate" hreflang="es" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/es/support.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/pt/support.html">
+  <link rel="alternate" hreflang="nl" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/nl/support.html">
+  <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: linear-gradient(135deg, #E07A3F 0%, #A9481C 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #333;
+}
+.container {
+  background: #FFFDF8;
+  border-radius: 20px;
+  padding: 48px 48px 56px;
+  max-width: 860px;
+  margin: 0 auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
+}
+.languages { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: flex-end; margin-bottom: 32px; font-size: 0.88em; }
+.languages a { color: #8A6A55; font-weight: 500; }
+.languages a.current { color: #A9481C; font-weight: 700; }
+h1 { color: #2B1A10; font-size: 2.3em; margin-bottom: 10px; letter-spacing: -0.5px; }
+h2 { color: #2B1A10; font-size: 1.35em; margin: 40px 0 14px; padding-top: 20px; border-top: 1px solid #F0E4D6; }
+h3 { color: #2B1A10; font-size: 1.08em; margin: 20px 0 10px; }
+.subtitle { color: #666; font-size: 1em; margin-bottom: 30px; }
+p { color: #444; line-height: 1.7; margin-bottom: 14px; }
+ul, ol { color: #444; line-height: 1.7; margin: 10px 0 14px 22px; }
+li { margin-bottom: 6px; }
+a { color: #B4501F; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+code { background: #F5EDE3; padding: 1px 6px; border-radius: 5px; font-size: 0.92em; }
+.summary-box { background: #FDF3EA; border: 1px solid #F2D2B8; border-radius: 12px; padding: 24px 28px; margin-bottom: 36px; }
+.summary-box h3 { margin-top: 0; color: #B4501F; }
+.summary-box li { margin-bottom: 8px; color: #374151; }
+.toc { background: #F8F3EC; border-radius: 12px; padding: 20px 28px; margin-bottom: 36px; }
+.toc h3 { margin-top: 0; margin-bottom: 12px; }
+.toc li { margin-bottom: 4px; font-size: 0.95em; }
+.info-box { background: #FDF3EA; border-left: 4px solid #E07A3F; padding: 14px 20px; border-radius: 0 8px 8px 0; margin: 15px 0; }
+.info-box p:last-child { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; }
+th { background: #FDF3EA; color: #B4501F; text-align: left; padding: 10px 14px; border: 1px solid #F2D2B8; font-weight: 600; }
+td { padding: 10px 14px; border: 1px solid #E5E7EB; vertical-align: top; color: #444; }
+tr:nth-child(even) td { background: #FBF8F3; }
+.contact-info { background: #FDF3EA; border-radius: 12px; padding: 22px 28px; margin-top: 15px; }
+.contact-info p:last-child { margin-bottom: 0; }
+.faq h3 { margin-top: 24px; }
+.back-link { display: inline-block; margin-top: 40px; color: #666; font-size: 0.9em; }
+.footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #F0E4D6; color: #999; font-size: 0.9em; text-align: center; }
+.footer p { color: #999; margin-bottom: 0; }
+.hero { text-align: center; margin-bottom: 40px; }
+.hero h1 { font-size: 2.8em; }
+.tagline { color: #B4501F; font-size: 1.1em; font-weight: 700; margin-bottom: 18px; }
+.description { color: #555; font-size: 1.08em; line-height: 1.6; max-width: 600px; margin: 0 auto; }
+.section-title { font-size: 0.95em; color: #999; letter-spacing: 0.5px; margin-bottom: 18px; font-weight: 600; text-align: center; }
+.links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.link-button { display: flex; align-items: center; justify-content: center; text-align: center; padding: 15px 20px; background: #F8F3EC; color: #444; border-radius: 12px; font-weight: 600; border: 1px solid #EADBC9; transition: all 0.2s; }
+.link-button:hover { transform: translateY(-2px); border-color: #E07A3F; color: #B4501F; text-decoration: none; }
+.link-button.primary { background: linear-gradient(135deg, #E07A3F 0%, #B4501F 100%); color: #fff; border: none; }
+.link-button.primary:hover { color: #fff; box-shadow: 0 10px 25px rgba(224, 122, 63, 0.35); }
+@media (max-width: 600px) {
+  body { padding: 16px; }
+  .container { padding: 28px 20px 36px; }
+  .languages { justify-content: flex-start; }
+  h1, .hero h1 { font-size: 1.8em; }
+  table { font-size: 0.85em; display: block; overflow-x: auto; }
+  .links-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <nav class="languages" aria-label="Taal">
+        <a href="../support.html" hreflang="en" lang="en">English</a>
+        <a href="../tr/support.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a href="../de/support.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="../fr/support.html" hreflang="fr" lang="fr">Français</a>
+        <a href="../it/support.html" hreflang="it" lang="it">Italiano</a>
+        <a href="../es/support.html" hreflang="es" lang="es">Español</a>
+        <a href="../pt/support.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+        <a href="../nl/support.html" class="current" aria-current="page" hreflang="nl" lang="nl">Nederlands</a>
+    </nav>
+
+    <h1>Support</h1>
+    <p class="subtitle">Hulp bij <strong>Readfox: Snellezen trainer</strong></p>
+    <p>Een vraag, een probleem met de App, of een fout in een tekst of een vraag? Schrijf ons, we helpen je graag. Lezers die een onnatuurlijke zin in hun eigen taal tegenkomen, zijn extra welkom.</p>
+
+    <div class="contact-info">
+      <p><strong>E-mail:</strong> <a href="mailto:bora.nikolai.mindwise@gmail.com?subject=Readfox%20support">bora.nikolai.mindwise@gmail.com</a></p>
+      <p>We proberen binnen twee werkdagen te antwoorden. Vermeld je iPhone-model, je iOS-versie en, bij een tekst of een vraag, de titel ervan.</p>
+    </div>
+
+    <h2>Veelgestelde vragen</h2>
+    <div class="faq">
+      <h3>Hoe werkt het programma?</h3>
+      <p>Het programma van 60 dagen heeft twaalf onderdelen van vijf dagen. De eerste maand gaat over de basis, ogen en blikveld, lezen in groepen, tempo, begrip en lezen in het echte leven; de tweede voegt skimmen, smalle kolommen, getallen en details, uithoudingsvermogen en schakelen toe. Elke dag begint met een korte les, gevolgd door een opwarming, een of twee oefeningen en begeleid lezen met vragen. Elke vijf dagen laat een test zien waar je staat. Na dag 60 houden gemengde sessies in gebruik wat je hebt opgebouwd.</p>
+
+      <h3>Wat is effectieve snelheid?</h3>
+      <p>Je leessnelheid in woorden per minuut, vermenigvuldigd met het deel van de vragen dat je goed beantwoordde. Wie 300 woorden per minuut leest en 80 procent begrijpt, heeft een effectieve snelheid van 240. Aan dat getal werkt het programma, want snelheid zonder begrip is alleen naar woorden kijken.</p>
+
+      <h3>Verdubbelt Readfox mijn leessnelheid?</h3>
+      <p>Dat beloven we niet, omdat onderzoek naar lezen zulke beloftes niet ondersteunt. Met regelmatig oefenen kan je snelheid stijgen, en de App meet bij elke snelheid je begrip, zodat je kunt zien of de winst echt is. Hoeveel er verandert, verschilt per persoon.</p>
+
+      <h3>Wat is het verschil tussen de taal van de app en de leestaal?</h3>
+      <p>De taal van de app is de taal van de knoppen en lessen. De leestaal is de taal van de teksten waarmee je traint. Je kunt beide instellen in de instellingen van de App.</p>
+
+      <h3>Hoe zeg ik mijn abonnement of gratis proefperiode op?</h3>
+      <p>Open Instellingen in iOS, tik op je naam en daarna op Abonnementen, kies Readfox en tik op Zeg abonnement op. Je komt daar ook via Beheer abonnement in de instellingen van de App. Zeg ten minste 24 uur voor het einde van de proefperiode of de huidige periode op om de volgende betaling te voorkomen. Het verwijderen van de App zegt een abonnement niet op.</p>
+
+      <h3>Hoe krijg ik mijn geld terug?</h3>
+      <p>Aankopen lopen via Apple, dus Apple beslist over terugbetalingen. Vraag er een aan via <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+
+      <h3>Hoe herstel ik mijn aankoop op een nieuwe iPhone?</h3>
+      <p>Open het abonnementsscherm en tik op Herstel aankopen, terwijl je bent ingelogd met de Apple ID waarmee je hebt gekocht.</p>
+
+      <h3>Wanneer stuurt de App herinneringen?</h3>
+      <p>Als je meldingen toestaat, kan de App je één keer per dag herinneren, op het tijdstip dat je kiest. Herinneringen worden alleen verstuurd zolang je geen abonnement hebt. Je kunt het tijdstip wijzigen of de herinnering uitzetten onder Dagelijkse herinnering in de instellingen van de App, of in de iOS-instellingen.</p>
+
+      <h3>Kan ik mijn voortgang naar een andere iPhone overzetten?</h3>
+      <p>Op dit moment niet. Je voortgang wordt alleen op je apparaat opgeslagen en er is geen account. Je abonnement kun je op elk apparaat met dezelfde Apple ID herstellen.</p>
+
+      <h3>De snelheidstest zei 'Te snel om te tellen'. Waarom?</h3>
+      <p>Er werd eerder op Klaar getikt dan de tekst gelezen kon zijn. Lees de tekst één keer in je normale tempo en tik op Klaar als je klaar bent; dan zegt de uitslag iets.</p>
+
+      <h3>Zijn mijn gegevens veilig? Hoe verwijder ik ze?</h3>
+      <p>Je resultaten en voortgang verlaten je apparaat nooit, de App heeft geen account, geen advertenties en geen analytics, en geplakte teksten worden niet opgeslagen. Als je de App verwijdert, wordt alles verwijderd. De details staan in het <a href="privacy-policy.html">privacybeleid</a>.</p>
+    </div>
+
+    <h2>Meer</h2>
+    <ul>
+      <li><a href="privacy-policy.html">Privacybeleid</a></li>
+      <li><a href="terms-of-service.html">Gebruiksvoorwaarden</a></li>
+    </ul>
+
+    <a href="index.html" class="back-link">Terug naar de Readfox-pagina's</a>
+    <div class="footer">
+      <p>Readfox, 2026. Alle rechten voorbehouden.</p>
+    </div>
+  </div>
+</body>
+</html>

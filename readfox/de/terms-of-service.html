@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nutzungsbedingungen von Readfox, einschließlich Abos, kostenlosem Probezeitraum und Kündigung.">
+  <title>Readfox - Nutzungsbedingungen</title>
+  <link rel="alternate" hreflang="en" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/terms-of-service.html">
+  <link rel="alternate" hreflang="tr" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/tr/terms-of-service.html">
+  <link rel="alternate" hreflang="de" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/de/terms-of-service.html">
+  <link rel="alternate" hreflang="fr" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/fr/terms-of-service.html">
+  <link rel="alternate" hreflang="it" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/it/terms-of-service.html">
+  <link rel="alternate" hreflang="es" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/es/terms-of-service.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/pt/terms-of-service.html">
+  <link rel="alternate" hreflang="nl" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/nl/terms-of-service.html">
+  <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: linear-gradient(135deg, #E07A3F 0%, #A9481C 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #333;
+}
+.container {
+  background: #FFFDF8;
+  border-radius: 20px;
+  padding: 48px 48px 56px;
+  max-width: 860px;
+  margin: 0 auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
+}
+.languages { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: flex-end; margin-bottom: 32px; font-size: 0.88em; }
+.languages a { color: #8A6A55; font-weight: 500; }
+.languages a.current { color: #A9481C; font-weight: 700; }
+h1 { color: #2B1A10; font-size: 2.3em; margin-bottom: 10px; letter-spacing: -0.5px; }
+h2 { color: #2B1A10; font-size: 1.35em; margin: 40px 0 14px; padding-top: 20px; border-top: 1px solid #F0E4D6; }
+h3 { color: #2B1A10; font-size: 1.08em; margin: 20px 0 10px; }
+.subtitle { color: #666; font-size: 1em; margin-bottom: 30px; }
+p { color: #444; line-height: 1.7; margin-bottom: 14px; }
+ul, ol { color: #444; line-height: 1.7; margin: 10px 0 14px 22px; }
+li { margin-bottom: 6px; }
+a { color: #B4501F; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+code { background: #F5EDE3; padding: 1px 6px; border-radius: 5px; font-size: 0.92em; }
+.summary-box { background: #FDF3EA; border: 1px solid #F2D2B8; border-radius: 12px; padding: 24px 28px; margin-bottom: 36px; }
+.summary-box h3 { margin-top: 0; color: #B4501F; }
+.summary-box li { margin-bottom: 8px; color: #374151; }
+.toc { background: #F8F3EC; border-radius: 12px; padding: 20px 28px; margin-bottom: 36px; }
+.toc h3 { margin-top: 0; margin-bottom: 12px; }
+.toc li { margin-bottom: 4px; font-size: 0.95em; }
+.info-box { background: #FDF3EA; border-left: 4px solid #E07A3F; padding: 14px 20px; border-radius: 0 8px 8px 0; margin: 15px 0; }
+.info-box p:last-child { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; }
+th { background: #FDF3EA; color: #B4501F; text-align: left; padding: 10px 14px; border: 1px solid #F2D2B8; font-weight: 600; }
+td { padding: 10px 14px; border: 1px solid #E5E7EB; vertical-align: top; color: #444; }
+tr:nth-child(even) td { background: #FBF8F3; }
+.contact-info { background: #FDF3EA; border-radius: 12px; padding: 22px 28px; margin-top: 15px; }
+.contact-info p:last-child { margin-bottom: 0; }
+.faq h3 { margin-top: 24px; }
+.back-link { display: inline-block; margin-top: 40px; color: #666; font-size: 0.9em; }
+.footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #F0E4D6; color: #999; font-size: 0.9em; text-align: center; }
+.footer p { color: #999; margin-bottom: 0; }
+.hero { text-align: center; margin-bottom: 40px; }
+.hero h1 { font-size: 2.8em; }
+.tagline { color: #B4501F; font-size: 1.1em; font-weight: 700; margin-bottom: 18px; }
+.description { color: #555; font-size: 1.08em; line-height: 1.6; max-width: 600px; margin: 0 auto; }
+.section-title { font-size: 0.95em; color: #999; letter-spacing: 0.5px; margin-bottom: 18px; font-weight: 600; text-align: center; }
+.links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.link-button { display: flex; align-items: center; justify-content: center; text-align: center; padding: 15px 20px; background: #F8F3EC; color: #444; border-radius: 12px; font-weight: 600; border: 1px solid #EADBC9; transition: all 0.2s; }
+.link-button:hover { transform: translateY(-2px); border-color: #E07A3F; color: #B4501F; text-decoration: none; }
+.link-button.primary { background: linear-gradient(135deg, #E07A3F 0%, #B4501F 100%); color: #fff; border: none; }
+.link-button.primary:hover { color: #fff; box-shadow: 0 10px 25px rgba(224, 122, 63, 0.35); }
+@media (max-width: 600px) {
+  body { padding: 16px; }
+  .container { padding: 28px 20px 36px; }
+  .languages { justify-content: flex-start; }
+  h1, .hero h1 { font-size: 1.8em; }
+  table { font-size: 0.85em; display: block; overflow-x: auto; }
+  .links-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <nav class="languages" aria-label="Sprache">
+        <a href="../terms-of-service.html" hreflang="en" lang="en">English</a>
+        <a href="../tr/terms-of-service.html" hreflang="tr" lang="tr">Türkçe</a>
+        <a href="../de/terms-of-service.html" class="current" aria-current="page" hreflang="de" lang="de">Deutsch</a>
+        <a href="../fr/terms-of-service.html" hreflang="fr" lang="fr">Français</a>
+        <a href="../it/terms-of-service.html" hreflang="it" lang="it">Italiano</a>
+        <a href="../es/terms-of-service.html" hreflang="es" lang="es">Español</a>
+        <a href="../pt/terms-of-service.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+        <a href="../nl/terms-of-service.html" hreflang="nl" lang="nl">Nederlands</a>
+    </nav>
+
+    <h1>Nutzungsbedingungen</h1>
+    <p class="subtitle"><strong>Readfox: Schneller lesen</strong> &mdash; Zuletzt aktualisiert: 6. Dezember 2026</p>
+
+    <div class="toc">
+      <h3>Inhalt</h3>
+      <ol>
+        <li><a href="#acceptance">Zustimmung</a></li>
+        <li><a href="#service">Der Dienst</a></li>
+        <li><a href="#no-account">Kein Account</a></li>
+        <li><a href="#subscriptions">Abos und kostenloser Probezeitraum</a></li>
+        <li><a href="#results">Trainingsergebnisse und Messungen</a></li>
+        <li><a href="#health">Augen und Gesundheit</a></li>
+        <li><a href="#acceptable-use">Zulässige Nutzung</a></li>
+        <li><a href="#own-text">Deine eigenen Texte</a></li>
+        <li><a href="#ip">Geistiges Eigentum</a></li>
+        <li><a href="#warranties">Gewährleistungsausschluss</a></li>
+        <li><a href="#liability">Haftungsbeschränkung</a></li>
+        <li><a href="#privacy">Datenschutz</a></li>
+        <li><a href="#changes">Änderungen dieser Bedingungen</a></li>
+        <li><a href="#termination">Beendigung</a></li>
+        <li><a href="#law">Anwendbares Recht</a></li>
+        <li><a href="#apple">Apple</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+      </ol>
+    </div>
+
+    <h2 id="acceptance">1. Zustimmung</h2>
+    <p>Indem du <strong>Readfox: Schneller lesen</strong> (die „App“) herunterlädst oder nutzt, stimmst du diesen Nutzungsbedingungen („Bedingungen“) zu. Wenn du nicht zustimmst, nutze die App nicht. Diese Bedingungen sind eine Vereinbarung zwischen dir und dem Entwickler der App, der sie von Bulgarien aus betreibt („wir“, „uns“).</p>
+
+    <h2 id="service">2. Der Dienst</h2>
+    <p>Readfox ist ein Lesetrainer für das iPhone. Die App bietet:</p>
+    <ul>
+      <li>einen Lesetempotest, der Tempo und Verständnis gemeinsam misst</li>
+      <li>ein 60-Tage-Programm mit kurzen täglichen Einheiten, gefolgt von gemischten Einheiten</li>
+      <li>Übungen für Tempo, Augenbewegung, Blickfeld, Wort- und Zahlenerkennung, Spaltenlesen, Überfliegen, gezieltes Absuchen und Erinnern, die sich deinem Level anpassen</li>
+      <li>eine Bibliothek mit kurzen Geschichten und Artikeln und einen Platz, an dem du deinen eigenen Text mit einer wandernden Markierung oder Wort für Wort liest</li>
+      <li>eine optionale tägliche Erinnerung</li>
+    </ul>
+    <p>Die Inhalte sind in der App enthalten. Eine Internetverbindung ist nötig, um ein Abo zu kaufen, wiederherzustellen oder zu prüfen. Wir können Inhalte und Funktionen im Laufe der Zeit hinzufügen, ändern oder entfernen.</p>
+
+    <h2 id="no-account">3. Kein Account</h2>
+    <p>Du musst dich weder registrieren noch anmelden. Dein Fortschritt wird nur auf deinem Gerät gespeichert. Er kann nicht auf ein anderes Gerät übertragen werden, und wir können ihn nicht wiederherstellen, wenn du die App löschst.</p>
+
+    <h2 id="subscriptions">4. Abos und kostenloser Probezeitraum</h2>
+    <h3>4.1 Readfox Pro</h3>
+    <p>Über die Einführung hinaus erfordert die App ein Abo, „Readfox Pro“. Es wird als Jahresabo mit kostenlosem Probezeitraum oder als Wochenabo angeboten. Laufzeit, Preis und ein etwaiger kostenloser Probezeitraum jedes Abos werden in der App angezeigt, bevor du kaufst; die Preise variieren je nach Land und Währung. Die Zahlung wird von Apple über den App Store abgewickelt und deiner Apple-ID belastet. Abos werden mithilfe von RevenueCat verwaltet.</p>
+    <h3>4.2 Automatische Verlängerung</h3>
+    <p>Ein Abo verlängert sich am Ende jedes Zeitraums automatisch, sofern es nicht mindestens 24 Stunden vor Ende des Zeitraums gekündigt wird. Deine Apple-ID wird innerhalb der 24 Stunden vor Ende des aktuellen Zeitraums für den nächsten Zeitraum belastet, und zwar zu dem dir angezeigten Preis, es sei denn, Apple informiert dich vorher über eine Preisänderung.</p>
+    <h3>4.3 Kostenloser Probezeitraum</h3>
+    <p>Wenn ein Abo einen kostenlosen Probezeitraum enthält, beginnt dieser, wenn du das Abo abschließt. Wenn du nicht mindestens 24 Stunden vor Ende des Probezeitraums kündigst, beginnt das Abo und der erste Zeitraum wird berechnet. Ein kostenloser Probezeitraum ist einmal pro Apple-ID verfügbar. Wenn du während eines Probezeitraums ein Abo kaufst, endet der nicht genutzte Teil des Probezeitraums.</p>
+    <h3>4.4 Kündigen</h3>
+    <p>Öffne in iOS die <strong>Einstellungen</strong>, tippe auf deinen Namen, dann auf <strong>Abonnements</strong>, wähle Readfox und tippe auf <strong>Abonnement kündigen</strong>. Du erreichst diese Seite auch über <strong>Abo verwalten</strong> in den Einstellungen der App. Die Kündigung beendet künftige Abbuchungen; der Zugang bleibt bis zum Ende des bezahlten Zeitraums bestehen. Das Löschen der App kündigt kein Abo.</p>
+    <h3>4.5 Rückerstattungen</h3>
+    <p>Rückerstattungen werden von Apple nach seinen Richtlinien bearbeitet; wir können sie nicht selbst gewähren. Du kannst eine unter <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a> anfordern. Soweit dir das Verbraucherrecht ein Widerrufsrecht einräumt, wird es über Apple ausgeübt.</p>
+    <h3>4.6 Käufe wiederherstellen</h3>
+    <p>Öffne auf einem neuen Gerät oder nach einer Neuinstallation den Abo-Bildschirm und tippe auf <strong>Käufe wiederherstellen</strong>, während du mit der Apple-ID angemeldet bist, mit der du gekauft hast.</p>
+
+    <h2 id="results">5. Trainingsergebnisse und Messungen</h2>
+    <div class="info-box">
+      <p>Readfox verspricht kein bestimmtes Ergebnis. Das Lesetempo kann mit regelmäßiger Übung steigen, aber wie stark, ist von Mensch zu Mensch verschieden, und die App misst das Verständnis immer zusammen mit dem Tempo.</p>
+    </div>
+    <ul>
+      <li>Tempo, Verständniswerte, effektives Tempo und Ziele sind Schätzungen auf Grundlage kurzer Texte und weniger Fragen. Sie sollen deinen eigenen Fortschritt zeigen, nicht dich benoten oder dir etwas bescheinigen.</li>
+      <li>Ein 30-Tage-Ziel ist ein aus deinem eigenen ersten Test berechneter Zielwert, kein Versprechen.</li>
+      <li>Die App ist kein Bildungsabschluss und kein Vorbereitungskurs für eine bestimmte Prüfung.</li>
+    </ul>
+
+    <h2 id="health">6. Augen und Gesundheit</h2>
+    <p>Readfox ist eine Trainings-App, kein Medizinprodukt. Sie diagnostiziert, behandelt oder verhindert keine Erkrankung der Augen oder des Lesens, etwa eine Legasthenie. Wenn du ein Problem mit deinem Sehen oder mit dem Lesen hast oder vermutest, wende dich an eine qualifizierte Fachperson. Mach eine Pause, wenn sich deine Augen müde oder unangenehm anfühlen, und hör auf, wenn du dich unwohl fühlst. Manche Übungen zeigen Wörter nur kurz oder lassen Inhalte aufblitzen; wenn du empfindlich auf blinkende Bilder reagierst, sei vorsichtig.</p>
+
+    <h2 id="acceptable-use">7. Zulässige Nutzung</h2>
+    <p>Du verpflichtest dich, Folgendes nicht zu tun:</p>
+    <ul>
+      <li>die Texte, Fragen, Illustrationen oder sonstigen Inhalte der App kopieren, weiterverbreiten oder verkaufen</li>
+      <li>die App zurückentwickeln oder dekompilieren, außer soweit das Gesetz es erlaubt</li>
+      <li>das Abo umgehen oder den Betrieb der App stören</li>
+      <li>die App für rechtswidrige Zwecke nutzen</li>
+    </ul>
+
+    <h2 id="own-text">8. Deine eigenen Texte</h2>
+    <p>Du bist für die Texte verantwortlich, die du in die App einfügst, und dafür, dass du das Recht hast, sie auf diese Weise zu lesen. Eingefügter Text bleibt auf deinem Gerät und wird nach dem Lesen nicht gespeichert.</p>
+
+    <h2 id="ip">9. Geistiges Eigentum</h2>
+    <p>Die App und ihre Inhalte, einschließlich Texten, Fragen, Übungen, der Fuchsfigur, Design und Code, gehören uns oder unseren Lizenzgebern und sind gesetzlich geschützt. Wir gewähren dir eine persönliche, nicht ausschließliche, nicht übertragbare und widerrufliche Lizenz, die App für dein eigenes nicht kommerzielles Training zu nutzen.</p>
+
+    <h2 id="warranties">10. Gewährleistungsausschluss</h2>
+    <p>Soweit gesetzlich zulässig, wird die App „wie besehen“ und „wie verfügbar“ bereitgestellt, ohne ausdrückliche oder stillschweigende Gewährleistungen jeglicher Art, einschließlich der Marktgängigkeit, der Eignung für einen bestimmten Zweck und der Nichtverletzung von Rechten Dritter. Wir gewährleisten nicht, dass die App jederzeit verfügbar oder fehlerfrei ist. Nichts in diesen Bedingungen schränkt die Rechte ein, die du nach zwingendem Verbraucherrecht hast.</p>
+
+    <h2 id="liability">11. Haftungsbeschränkung</h2>
+    <p>Soweit gesetzlich zulässig, haften wir nicht für indirekte, beiläufige, besondere oder Folgeschäden oder für den Verlust von Daten oder Fortschritt. Unsere Gesamthaftung für jeden Anspruch ist auf den Betrag begrenzt, den du in den 12 Monaten vor dem Anspruch für die App bezahlt hast. Dies beschränkt nicht die Haftung für Vorsatz oder grobe Fahrlässigkeit, für Tod oder Körperverletzung oder jede andere Haftung, die gesetzlich nicht beschränkt werden kann.</p>
+
+    <h2 id="privacy">12. Datenschutz</h2>
+    <p>Unsere <a href="privacy-policy.html">Datenschutzrichtlinie</a> erklärt, welche Daten die App verarbeitet. Kurz gesagt: kein Account, keine Analyse, keine Werbung, und deine Trainingsdaten bleiben auf deinem Gerät.</p>
+
+    <h2 id="changes">13. Änderungen dieser Bedingungen</h2>
+    <p>Wir können diese Bedingungen ändern. Wir aktualisieren dann das Datum oben und informieren dich bei wesentlichen Änderungen in der App. Wenn du die App nach einer Änderung weiter nutzt, gelten die neuen Bedingungen. Wenn du nicht zustimmst, hör auf, die App zu nutzen, und kündige dein Abo.</p>
+
+    <h2 id="termination">14. Beendigung</h2>
+    <p>Du kannst die Nutzung der App jederzeit beenden, indem du sie löschst und dein Abo kündigst. Wir können den Zugang einschränken, wenn du in schwerwiegender Weise gegen diese Bedingungen oder gegen das Gesetz verstößt. Abschnitte, die ihrer Natur nach fortbestehen sollen (geistiges Eigentum, Gewährleistungsausschlüsse, Haftungsbeschränkung, anwendbares Recht), gelten nach der Beendigung fort.</p>
+
+    <h2 id="law">15. Anwendbares Recht</h2>
+    <p>Diese Bedingungen unterliegen bulgarischem Recht. Wenn du Verbraucher in der EU bist, behältst du zusätzlich den Schutz der zwingenden Gesetze deines Wohnsitzlandes und kannst Ansprüche vor dessen Gerichten geltend machen. Ist eine Bestimmung nicht durchsetzbar, bleiben die übrigen Bedingungen in Kraft.</p>
+
+    <h2 id="apple">16. Apple</h2>
+    <p>Für deine Nutzung der App gilt außerdem der <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Endbenutzer-Lizenzvertrag für lizenzierte Anwendungen</a> von Apple. Diese Bedingungen gelten zwischen dir und uns, nicht Apple. Apple ist nicht verpflichtet, Wartung oder Support für die App zu leisten, und ist nicht verantwortlich für Ansprüche im Zusammenhang mit ihr. Apple und seine Tochtergesellschaften sind Drittbegünstigte dieser Bedingungen und können sie dir gegenüber durchsetzen.</p>
+
+    <h2 id="contact">17. Kontakt</h2>
+    <div class="contact-info">
+      <p><strong>E-Mail:</strong> <a href="mailto:bora.nikolai.mindwise@gmail.com?subject=Readfox">bora.nikolai.mindwise@gmail.com</a></p>
+      <p><strong>Standort:</strong> Bulgarien</p>
+    </div>
+
+    <a href="index.html" class="back-link">Zurück zu den Readfox-Seiten</a>
+    <div class="footer">
+      <p>Readfox, 2026. Alle Rechte vorbehalten.</p>
+    </div>
+  </div>
+</body>
+</html>

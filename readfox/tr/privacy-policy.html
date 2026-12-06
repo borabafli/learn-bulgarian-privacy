@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Readfox gizlilik politikası: uygulama neyi saklar, neyi kime gönderir.">
+  <title>Readfox - Gizlilik Politikası</title>
+  <link rel="alternate" hreflang="en" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/privacy-policy.html">
+  <link rel="alternate" hreflang="tr" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/tr/privacy-policy.html">
+  <link rel="alternate" hreflang="de" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/de/privacy-policy.html">
+  <link rel="alternate" hreflang="fr" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/fr/privacy-policy.html">
+  <link rel="alternate" hreflang="it" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/it/privacy-policy.html">
+  <link rel="alternate" hreflang="es" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/es/privacy-policy.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/pt/privacy-policy.html">
+  <link rel="alternate" hreflang="nl" href="https://borabafli.github.io/learn-bulgarian-privacy/readfox/nl/privacy-policy.html">
+  <style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background: linear-gradient(135deg, #E07A3F 0%, #A9481C 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #333;
+}
+.container {
+  background: #FFFDF8;
+  border-radius: 20px;
+  padding: 48px 48px 56px;
+  max-width: 860px;
+  margin: 0 auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
+}
+.languages { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: flex-end; margin-bottom: 32px; font-size: 0.88em; }
+.languages a { color: #8A6A55; font-weight: 500; }
+.languages a.current { color: #A9481C; font-weight: 700; }
+h1 { color: #2B1A10; font-size: 2.3em; margin-bottom: 10px; letter-spacing: -0.5px; }
+h2 { color: #2B1A10; font-size: 1.35em; margin: 40px 0 14px; padding-top: 20px; border-top: 1px solid #F0E4D6; }
+h3 { color: #2B1A10; font-size: 1.08em; margin: 20px 0 10px; }
+.subtitle { color: #666; font-size: 1em; margin-bottom: 30px; }
+p { color: #444; line-height: 1.7; margin-bottom: 14px; }
+ul, ol { color: #444; line-height: 1.7; margin: 10px 0 14px 22px; }
+li { margin-bottom: 6px; }
+a { color: #B4501F; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+code { background: #F5EDE3; padding: 1px 6px; border-radius: 5px; font-size: 0.92em; }
+.summary-box { background: #FDF3EA; border: 1px solid #F2D2B8; border-radius: 12px; padding: 24px 28px; margin-bottom: 36px; }
+.summary-box h3 { margin-top: 0; color: #B4501F; }
+.summary-box li { margin-bottom: 8px; color: #374151; }
+.toc { background: #F8F3EC; border-radius: 12px; padding: 20px 28px; margin-bottom: 36px; }
+.toc h3 { margin-top: 0; margin-bottom: 12px; }
+.toc li { margin-bottom: 4px; font-size: 0.95em; }
+.info-box { background: #FDF3EA; border-left: 4px solid #E07A3F; padding: 14px 20px; border-radius: 0 8px 8px 0; margin: 15px 0; }
+.info-box p:last-child { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; }
+th { background: #FDF3EA; color: #B4501F; text-align: left; padding: 10px 14px; border: 1px solid #F2D2B8; font-weight: 600; }
+td { padding: 10px 14px; border: 1px solid #E5E7EB; vertical-align: top; color: #444; }
+tr:nth-child(even) td { background: #FBF8F3; }
+.contact-info { background: #FDF3EA; border-radius: 12px; padding: 22px 28px; margin-top: 15px; }
+.contact-info p:last-child { margin-bottom: 0; }
+.faq h3 { margin-top: 24px; }
+.back-link { display: inline-block; margin-top: 40px; color: #666; font-size: 0.9em; }
+.footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #F0E4D6; color: #999; font-size: 0.9em; text-align: center; }
+.footer p { color: #999; margin-bottom: 0; }
+.hero { text-align: center; margin-bottom: 40px; }
+.hero h1 { font-size: 2.8em; }
+.tagline { color: #B4501F; font-size: 1.1em; font-weight: 700; margin-bottom: 18px; }
+.description { color: #555; font-size: 1.08em; line-height: 1.6; max-width: 600px; margin: 0 auto; }
+.section-title { font-size: 0.95em; color: #999; letter-spacing: 0.5px; margin-bottom: 18px; font-weight: 600; text-align: center; }
+.links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.link-button { display: flex; align-items: center; justify-content: center; text-align: center; padding: 15px 20px; background: #F8F3EC; color: #444; border-radius: 12px; font-weight: 600; border: 1px solid #EADBC9; transition: all 0.2s; }
+.link-button:hover { transform: translateY(-2px); border-color: #E07A3F; color: #B4501F; text-decoration: none; }
+.link-button.primary { background: linear-gradient(135deg, #E07A3F 0%, #B4501F 100%); color: #fff; border: none; }
+.link-button.primary:hover { color: #fff; box-shadow: 0 10px 25px rgba(224, 122, 63, 0.35); }
+@media (max-width: 600px) {
+  body { padding: 16px; }
+  .container { padding: 28px 20px 36px; }
+  .languages { justify-content: flex-start; }
+  h1, .hero h1 { font-size: 1.8em; }
+  table { font-size: 0.85em; display: block; overflow-x: auto; }
+  .links-grid { grid-template-columns: 1fr; }
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <nav class="languages" aria-label="Dil">
+        <a href="../privacy-policy.html" hreflang="en" lang="en">English</a>
+        <a href="../tr/privacy-policy.html" class="current" aria-current="page" hreflang="tr" lang="tr">Türkçe</a>
+        <a href="../de/privacy-policy.html" hreflang="de" lang="de">Deutsch</a>
+        <a href="../fr/privacy-policy.html" hreflang="fr" lang="fr">Français</a>
+        <a href="../it/privacy-policy.html" hreflang="it" lang="it">Italiano</a>
+        <a href="../es/privacy-policy.html" hreflang="es" lang="es">Español</a>
+        <a href="../pt/privacy-policy.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+        <a href="../nl/privacy-policy.html" hreflang="nl" lang="nl">Nederlands</a>
+    </nav>
+
+    <h1>Gizlilik Politikası</h1>
+    <p class="subtitle"><strong>Readfox: Hızlı Okuma ve Odak</strong> &mdash; Son güncelleme: 6 Aralık 2026</p>
+
+    <div class="summary-box">
+      <h3>Kısaca gizlilik</h3>
+      <ul>
+        <li><strong>Hesap yok.</strong> Hiçbir zaman giriş yapmazsın; uygulama adını, e-posta adresini ya da rehberini istemez.</li>
+        <li><strong>Antrenmanın cihazında kalır.</strong> Test sonuçları, ilerleme ve ayarlar yalnızca iPhone'unda saklanır. Biz hiçbir kopyasını almayız.</li>
+        <li><strong>Satın almaları</strong> Apple işler. Aboneliğinin etkin olup olmadığını uygulamaya RevenueCat, anonim bir kimlikle bildirir.</li>
+        <li><strong>Uygulamanın puanı için tek bir istek.</strong> Uygulamanın kendi App Store puanını göstermek için Apple'ın herkese açık sorgu hizmetine yalnızca uygulamanın kimliği ve mağaza ülken gönderilir.</li>
+        <li><strong>Günlük hatırlatma yereldir.</strong> Cihazında, yalnızca aboneliğin yokken planlanır. Bildirim gönderen bir sunucu yoktur.</li>
+        <li><strong>Reklam yok, analiz yok, takip yok.</strong> Verilerini satmayız, reklam için paylaşmayız.</li>
+      </ul>
+    </div>
+
+    <div class="toc">
+      <h3>İçindekiler</h3>
+      <ol>
+        <li><a href="#introduction">Giriş</a></li>
+        <li><a href="#collect">Uygulamanın işlediği bilgiler</a></li>
+        <li><a href="#use">Verilerin kullanımı ve hukuki dayanaklar</a></li>
+        <li><a href="#sharing">Verileri kimler alır</a></li>
+        <li><a href="#retention">Veriler ne kadar saklanır</a></li>
+        <li><a href="#rights">Hakların</a></li>
+        <li><a href="#deletion">Verilerini silmek</a></li>
+        <li><a href="#security">Güvenlik</a></li>
+        <li><a href="#transfers">Yurt dışına aktarım</a></li>
+        <li><a href="#us-states">ABD eyaletlerindeki gizlilik hakları</a></li>
+        <li><a href="#children">Çocuklar</a></li>
+        <li><a href="#changes">Bu politikadaki değişiklikler</a></li>
+        <li><a href="#contact">İletişim</a></li>
+      </ol>
+    </div>
+
+    <h2 id="introduction">1. Giriş</h2>
+    <p>Bu Gizlilik Politikası, <strong>Readfox: Hızlı Okuma ve Odak</strong> uygulamasının ("Uygulama", "biz") bilgileri nasıl işlediğini anlatır: neyi sakladığını, neyi kime gönderdiğini ve hangi haklara sahip olduğunu. Uygulama, Bulgaristan'da yaşayan bağımsız bir geliştirici tarafından geliştirilir; burada anlatılan işlemelerin veri sorumlusu bu geliştiricidir.</p>
+    <p>Uygulama, senin kim olduğunu bilmeden çalışacak şekilde tasarlandı. Hesap, analiz aracı ya da reklam yoktur ve antrenman verilerin cihazından hiç çıkmaz.</p>
+
+    <h2 id="collect">2. Uygulamanın işlediği bilgiler</h2>
+
+    <h3>2.1 Yalnızca cihazında saklananlar</h3>
+    <p>Uygulama verilerini iPhone'undaki kendi depolama alanında tutar (React Native AsyncStorage, <code>speedreading_state</code> anahtarı altında). Biz hiçbir kopyasını almayız. Bunlar şunlardır:</p>
+    <ul>
+      <li><strong>Tanıtım bölümündeki yanıtların:</strong> en çok neyi daha iyi okumak istediğin, sıradan bir günde ne kadar okuduğun ve kendi okuma hızına dair tahminin</li>
+      <li><strong>Test sonuçları:</strong> her hız testi için tarih, metin, metnin uzunluğu, okuma süresi, hız, doğru yanıt sayısı ve etkili hız</li>
+      <li><strong>Antrenman ilerlemesi:</strong> tamamlanan program günleri, oturum sonuçları, egzersiz seviyeleri ve en iyi sonuçlar, seri</li>
+      <li><strong>Ayarlar:</strong> uygulama dili, okuma dili, okuma görünümü, oturum süresi ve hatırlatma saati</li>
+      <li><strong>Abonelik kontrolü:</strong> etkin bir aboneliğin en son doğrulandığı tarih; böylece uygulama çevrimdışı da çalışır</li>
+    </ul>
+
+    <h3>2.2 Yapıştırdığın metinler</h3>
+    <p>Kendi metnini rehberle okumak için yapıştırır ya da yazarsan, metin yalnızca sen okurken uygulamanın belleğinde tutulur. Kaydedilmez ve hiçbir yere gönderilmez.</p>
+
+    <h3>2.3 Abonelikler (Apple ve RevenueCat)</h3>
+    <p>Abonelikler App Store üzerinden Apple tarafından satılır ve ücretlendirilir. Adını, Apple kimliğini ya da ödeme bilgilerini hiçbir zaman almayız. Aboneliğinin etkin olup olmadığını öğrenmek için uygulama <strong>RevenueCat</strong> hizmetini kullanır. RevenueCat şunları işler:</p>
+    <ul>
+      <li>RevenueCat'in cihazında oluşturduğu anonim bir uygulama kullanıcı kimliği</li>
+      <li>App Store'dan gelen satın alma ve işlem kayıtları: ürün, fiyat, para birimi, tarihler, deneme ve yenilenme durumu</li>
+      <li>temel teknik bilgiler: cihaz modeli, işletim sistemi ve uygulama sürümü, dil, mağaza ülkesi ve bağlantının IP adresi</li>
+    </ul>
+    <p>RevenueCat bu verileri bizim adımıza işler. Bkz. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat Gizlilik Politikası</a>.</p>
+
+    <h3>2.4 Abonelik ekranındaki puan</h3>
+    <p>Abonelik ekranı, uygulamanın senin ülkendeki App Store'da aldığı ortalama puanı gösterebilir. Bunu okumak için uygulama, Apple'ın herkese açık sorgu hizmetine (<code>itunes.apple.com/lookup</code>) yalnızca uygulamanın kimliğini ve cihazının bölge ayarındaki ülke kodunu içeren tek bir istek gönderir. Sana ya da uygulamayı nasıl kullandığına dair hiçbir şey eklenmez. Her internet isteğinde olduğu gibi Apple, bağlantının IP adresini görür. Puan yalnızca yeterince kişi uygulamayı puanladığında gösterilir. Bkz. <a href="https://www.apple.com/tr/legal/privacy/" target="_blank" rel="noopener">Apple Gizlilik Politikası</a>.</p>
+
+    <h3>2.5 Günlük hatırlatma</h3>
+    <p>Bildirimlere izin verirsen uygulama, seçtiğin saatte günde bir hatırlatmayı cihazında planlar. Hatırlatmalar yalnızca etkin bir aboneliğin yokken planlanır; aboneliğin varsa hiçbiri planlanmaz. Uygulama uzaktan anlık bildirimlere kaydolmaz; bize ya da başka birine cihaz belirteci gönderilmez. Hatırlatmayı uygulamanın ayarlarından ya da iOS Ayarlar'dan kapatabilirsin.</p>
+
+    <h3>2.6 Uygulamanın toplamadıkları</h3>
+    <ul>
+      <li>Ad, e-posta adresi, telefon numarası ya da herhangi bir hesap bilgisi</li>
+      <li>Konum, rehber, fotoğraflar, kamera ya da mikrofon</li>
+      <li>Analiz verileri, çökme raporları ya da kullanım istatistikleri</li>
+      <li>Reklam kimliği (IDFA). Uygulama seni takip etmek için izin istemez ve seni başka şirketlerin uygulamalarında ya da web sitelerinde takip etmez.</li>
+    </ul>
+
+    <h2 id="use">3. Verilerin kullanımı ve hukuki dayanaklar</h2>
+    <table>
+      <tr><th>Amaç</th><th>Veri</th><th>Hukuki dayanak (GDPR)</th></tr>
+      <tr><td>Programı, testleri ve egzersizleri çalıştırmak, ilerlemeni göstermek</td><td>Cihazındaki veriler</td><td>Sözleşmenin ifası (md. 6(1)(b))</td></tr>
+      <tr><td>Abonelikleri satmak, açmak ve geri yüklemek</td><td>2.3'te anlatılan Apple ve RevenueCat verileri</td><td>Sözleşmenin ifası (md. 6(1)(b))</td></tr>
+      <tr><td>Uygulamanın gerçek App Store puanını göstermek</td><td>Uygulama kimliği ve mağaza ülkesi, Apple'ın gördüğü IP adresi</td><td>Uygulama hakkında doğru bilgi göstermeye yönelik meşru menfaat (md. 6(1)(f))</td></tr>
+      <tr><td>Günlük hatırlatma</td><td>Cihazındaki hatırlatma saati</td><td>iOS bildirim izniyle verdiğin onay (md. 6(1)(a))</td></tr>
+      <tr><td>Yasanın gerektirdiği kayıtları tutmak</td><td>Apple ve RevenueCat'teki satın alma kayıtları</td><td>Hukuki yükümlülük (md. 6(1)(c))</td></tr>
+    </table>
+    <p>Türkiye'de yaşıyorsan bu işlemeler 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 5. maddesindeki karşılık gelen dayanaklara (sözleşmenin ifası, meşru menfaat, açık rıza, hukuki yükümlülük) dayanır.</p>
+    <p>Uygulama senin hakkında hukuki ya da benzer ölçüde önemli sonuç doğuran otomatik kararlar vermez ve senin hakkında profil oluşturmaz.</p>
+
+    <h2 id="sharing">4. Verileri kimler alır</h2>
+    <p>Kişisel verileri satmayız, kiralamayız, takas etmeyiz ve reklam için paylaşmayız. Veriler yalnızca şunlara ulaşır:</p>
+    <ul>
+      <li>Uygulamayı dağıtan, satın almaları işleyen ve puan isteğini yanıtlayan <strong>Apple</strong></li>
+      <li>Abonelikleri bizim adımıza yöneten <strong>RevenueCat</strong> (veri işleyen)</li>
+      <li>yasa gerektirirse yetkili makamlar</li>
+    </ul>
+
+    <h2 id="retention">5. Veriler ne kadar saklanır</h2>
+    <ul>
+      <li><strong>Cihazındaki veriler:</strong> uygulamayı silene kadar. Bizde kopyası yoktur.</li>
+      <li><strong>Yapıştırılan metin:</strong> yalnızca sen okurken.</li>
+      <li><strong>RevenueCat:</strong> aboneliğini sağlamak ve yasal kayıt tutma yükümlülüklerini yerine getirmek için gereken süre boyunca, RevenueCat'in saklama politikasına göre.</li>
+      <li><strong>Puan isteği:</strong> biz hiçbir şey saklamayız. Apple kendi sunucu kayıtlarını kendi politikasına göre tutar.</li>
+    </ul>
+
+    <h2 id="rights">6. Hakların</h2>
+    <p>Yaşadığın yere göre kişisel verilerine erişme, düzeltilmesini, silinmesini ya da bir kopyasını isteme, işlenmesini kısıtlama ya da itiraz etme ve onayını istediğin zaman geri alma hakların vardır. Türkiye'de bu haklar KVKK'nın 11. maddesinde düzenlenir. Verilerin neredeyse tamamı cihazındadır ve doğrudan senin kontrolündedir.</p>
+    <p>RevenueCat'teki abonelik verileri için bize e-posta gönder. Kim olduğunu bilmediğimiz için kaydı bulabilmek adına App Store makbuzundaki sipariş numarasını isteyebiliriz. AEA, Birleşik Krallık ya da İsviçre'deysen veri koruma otoritene, örneğin Bulgaristan'daki <a href="https://www.cpdp.bg" target="_blank" rel="noopener">Kişisel Verileri Koruma Komisyonu</a>'na; Türkiye'deysen <a href="https://www.kvkk.gov.tr" target="_blank" rel="noopener">Kişisel Verileri Koruma Kurumu</a>'na şikâyette bulunabilirsin.</p>
+    <p><a href="mailto:bora.nikolai.mindwise@gmail.com?subject=Readfox%20gizlilik%20talebi">bora.nikolai.mindwise@gmail.com</a> adresine "Readfox gizlilik talebi" konusuyla yaz. 30 gün içinde yanıt veririz. Haklarını kullanman aldığın hizmeti hiçbir şekilde değiştirmez.</p>
+
+    <h2 id="deletion">7. Verilerini silmek</h2>
+    <ul>
+      <li><strong>Cihazındaki her şey:</strong> uygulamayı sil. Bu, sonuçlarını, ilerlemeni ve ayarlarını kaldırır. Bizde kopyası olmadığı için geri getirilemezler.</li>
+      <li><strong>RevenueCat'teki abonelik kayıtları:</strong> "Readfox veri silme" konusuyla bize yaz, RevenueCat'ten silinmelerini isteyelim. Apple kendi satın alma kayıtlarını kendi politikasına göre tutar.</li>
+    </ul>
+    <p>Uygulamayı silmek aboneliği iptal etmez. İptal için <a href="support.html">Destek sayfasına</a> bak.</p>
+
+    <h2 id="security">8. Güvenlik</h2>
+    <p>Cihazındaki veriler uygulamanın korumalı alanı ve iPhone'unun güvenlik önlemleriyle, cihaz kilitliyken şifreleme de dahil olmak üzere korunur. RevenueCat ve Apple ile bağlantılar HTTPS kullanır. Hiçbir sistem tamamen güvenli değildir; bir güvenlik sorunu fark edersen lütfen bize yaz.</p>
+
+    <h2 id="transfers">9. Yurt dışına aktarım</h2>
+    <p>Uygulama Bulgaristan'dan işletilir. RevenueCat ve Apple verileri Amerika Birleşik Devletleri'nde ve başka ülkelerde işleyebilir. GDPR'nin gerektirdiği durumlarda bu aktarımlar AB-ABD Veri Gizliliği Çerçevesi'ne ya da Standart Sözleşme Maddeleri'ne dayanır.</p>
+
+    <h2 id="us-states">10. ABD eyaletlerindeki gizlilik hakları</h2>
+    <p>Kaliforniya ve gizlilik yasası olan diğer ABD eyaletlerinde yaşayanlar, kişisel verilerini öğrenme, erişme, düzeltme ve silme; bu verilerin satışına, hedefli reklamlara ve profillemeye itiraz etme haklarına sahiptir. Kişisel verileri satmayız, bağlamlar arası davranışsal reklam için paylaşmayız ve profil oluşturmayız. Talepte bulunmak için eyaletini belirterek bize yaz.</p>
+
+    <h2 id="children">11. Çocuklar</h2>
+    <p>Uygulama 13 yaşından küçük çocuklara (AEA'da 16 yaşından küçüklere) yönelik değildir. Çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri verdiğini düşünüyorsan bize yaz, sileriz.</p>
+
+    <h2 id="changes">12. Bu politikadaki değişiklikler</h2>
+    <p>Uygulama verileri yeni bir şekilde işlemeye başlarsa, örneğin bir analiz aracı eklenirse, bu politika o sürüm yayımlanmadan önce güncellenir ve yukarıdaki tarih değişir. Önemli değişiklikleri ayrıca uygulamada da bildiririz.</p>
+
+    <h2 id="contact">13. İletişim</h2>
+    <div class="contact-info">
+      <p><strong>E-posta:</strong> <a href="mailto:bora.nikolai.mindwise@gmail.com?subject=Readfox%20gizlilik%20talebi">bora.nikolai.mindwise@gmail.com</a></p>
+      <p><strong>Konum:</strong> Bulgaristan</p>
+    </div>
+
+    <a href="index.html" class="back-link">Readfox sayfalarına dön</a>
+    <div class="footer">
+      <p>Readfox, 2026. Tüm hakları saklıdır.</p>
+    </div>
+  </div>
+</body>
+</html>
