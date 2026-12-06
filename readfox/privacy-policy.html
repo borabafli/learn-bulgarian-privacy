@@ -103,6 +103,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <ul>
         <li><strong>No account.</strong> You never sign in, and the App does not ask for your name, email address or contacts.</li>
         <li><strong>Your training stays on your device.</strong> Test results, progress and settings are stored on your iPhone only. We never receive a copy.</li>
+        <li><strong>Your own texts stay on your device</strong>, with one exception you choose yourself: if you ask for AI questions about a text you have just read and agree on the consent screen, that text is sent to OpenAI to write the questions.</li>
         <li><strong>Purchases</strong> are processed by Apple. RevenueCat tells the App whether your subscription is active, using an anonymous identifier.</li>
         <li><strong>One request for the App's rating.</strong> To show the App's own App Store rating, the App asks Apple's public lookup service, sending only the App's ID and your store country.</li>
         <li><strong>The daily reminder is local.</strong> It is scheduled on your device, only while you have no subscription. No server sends notifications.</li>
@@ -131,7 +132,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
 
     <h2 id="introduction">1. Introduction</h2>
     <p>This Privacy Policy explains how <strong>Readfox: Speed Reading Trainer</strong> (the "App", "we", "us") handles information: what it stores, what it sends, to whom, and the rights you have. The App is developed by an independent developer based in Bulgaria, who is the controller for the processing described here.</p>
-    <p>The App is built to work without knowing who you are. It has no account, no analytics and no advertising, and your training data never leaves your device.</p>
+    <p>The App is built to work without knowing who you are. It has no account, no analytics and no advertising, and your training data never leaves your device. A text of your own leaves it only in the one case described in section 2.2, and only after you agree.</p>
 
     <h2 id="collect">2. Information the App handles</h2>
 
@@ -145,8 +146,16 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <li><strong>Subscription check:</strong> the date on which an active subscription was last confirmed, so the App also works offline</li>
     </ul>
 
-    <h3>2.2 Text you paste</h3>
-    <p>If you paste or type your own text to read it with the guide, the text is kept in the App's memory while you read it. It is not saved and not sent anywhere.</p>
+    <h3>2.2 Your own texts and documents</h3>
+    <p><strong>Text you paste.</strong> If you paste or type your own text to read it with the guide, the text is kept in the App's memory while you read it. It is not saved.</p>
+    <p><strong>Documents you import.</strong> If you import a PDF, an EPUB book or a text file, the App takes the text out of the file on your iPhone and keeps it, with the title and your reading position, in its own storage on the device. Nothing is uploaded. Removing the document in the App, or deleting the App, deletes it.</p>
+    <p><strong>AI questions (optional, only with your consent).</strong> After reading a text of your own, you can ask for four comprehension questions about it. This feature is offered in the English and Turkish versions of the App. The first time, the App explains what is sent and asks you to agree; nothing is sent unless you do. If you agree, each time you ask for questions the App sends:</p>
+    <ul>
+      <li>the text you have just read, its first 1,200 words at most</li>
+      <li>the reading language</li>
+      <li>a random identifier created on your device, used only to count requests per day; it is not linked to your subscription or to any other identifier</li>
+    </ul>
+    <p>The request goes to our server function, hosted by <strong>Supabase</strong> in the European Union, which passes the text to <strong>OpenAI</strong>'s API to write the questions and returns them to the App. Our function does not store or log the text. To limit use (ten requests a day per device), it keeps a counter per hashed network address and per hashed random identifier, which is deleted after 30 days. OpenAI processes the text on our behalf, may retain it for up to 30 days to detect abuse, and does not use it to train its models; see <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI's Privacy Policy</a>. OpenAI is based in the United States, so the text is transferred there. The questions and your score are shown and not stored. Do not use this feature for texts that contain confidential or sensitive personal information. If you no longer want to use it, simply do not ask for questions; nothing is sent otherwise.</p>
 
     <h3>2.3 Subscriptions (Apple and RevenueCat)</h3>
     <p>Subscriptions are sold and charged by Apple through the App Store. We never receive your name, Apple ID or payment details. To know whether your subscription is active, the App uses <strong>RevenueCat</strong>, which processes:</p>
@@ -177,6 +186,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <tr><td>Running the programme, tests and drills, and showing your progress</td><td>Data on your device</td><td>Performance of a contract (Art. 6(1)(b))</td></tr>
       <tr><td>Selling, unlocking and restoring subscriptions</td><td>Apple and RevenueCat data described in 2.3</td><td>Performance of a contract (Art. 6(1)(b))</td></tr>
       <tr><td>Showing the App's real App Store rating</td><td>App ID and store country, IP address seen by Apple</td><td>Legitimate interest in showing accurate information about the App (Art. 6(1)(f))</td></tr>
+      <tr><td>Writing AI questions about a text you have read, when you ask for them</td><td>The text (first 1,200 words at most), reading language, random identifier, IP address</td><td>Your consent, given on the consent screen (Art. 6(1)(a))</td></tr>
+      <tr><td>Limiting use of the AI questions</td><td>Counters per hashed network address and hashed random identifier</td><td>Legitimate interest in preventing abuse (Art. 6(1)(f))</td></tr>
       <tr><td>Daily reminder</td><td>Reminder time on your device</td><td>Your consent through the iOS notification permission (Art. 6(1)(a))</td></tr>
       <tr><td>Keeping records required by law</td><td>Purchase records held by Apple and RevenueCat</td><td>Legal obligation (Art. 6(1)(c))</td></tr>
     </table>
@@ -187,6 +198,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <ul>
       <li><strong>Apple</strong>, which distributes the App, processes purchases and answers the rating request</li>
       <li><strong>RevenueCat</strong>, which manages subscriptions on our behalf (processor)</li>
+      <li><strong>Supabase</strong> and <strong>OpenAI</strong>, only when you ask for AI questions after agreeing: Supabase hosts our server function, OpenAI writes the questions (processors)</li>
       <li>authorities, if the law requires it</li>
     </ul>
 
@@ -194,6 +206,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <ul>
       <li><strong>Data on your device:</strong> until you delete the App. We have no copy.</li>
       <li><strong>Pasted text:</strong> only while you read it.</li>
+      <li><strong>Imported documents:</strong> on your device until you remove them or delete the App. We have no copy.</li>
+      <li><strong>AI questions:</strong> we do not keep the text. The request counters are deleted after 30 days. OpenAI may retain the text for up to 30 days.</li>
       <li><strong>RevenueCat:</strong> for as long as needed to provide your subscription and to meet legal record-keeping duties, under RevenueCat's retention policy.</li>
       <li><strong>Rating request:</strong> we keep nothing. Apple handles its server logs under its own policy.</li>
     </ul>

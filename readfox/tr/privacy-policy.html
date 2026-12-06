@@ -103,6 +103,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <ul>
         <li><strong>Hesap yok.</strong> Hiçbir zaman giriş yapmazsın; uygulama adını, e-posta adresini ya da rehberini istemez.</li>
         <li><strong>Antrenmanın cihazında kalır.</strong> Test sonuçları, ilerleme ve ayarlar yalnızca iPhone'unda saklanır. Biz hiçbir kopyasını almayız.</li>
+        <li><strong>Kendi metinlerin cihazında kalır</strong>; tek istisna senin seçimine bağlıdır: az önce okuduğun bir metin için yapay zeka soruları ister ve onay ekranında kabul edersen, soruların yazılması için o metin OpenAI'a gönderilir.</li>
         <li><strong>Satın almaları</strong> Apple işler. Aboneliğinin etkin olup olmadığını uygulamaya RevenueCat, anonim bir kimlikle bildirir.</li>
         <li><strong>Uygulamanın puanı için tek bir istek.</strong> Uygulamanın kendi App Store puanını göstermek için Apple'ın herkese açık sorgu hizmetine yalnızca uygulamanın kimliği ve mağaza ülken gönderilir.</li>
         <li><strong>Günlük hatırlatma yereldir.</strong> Cihazında, yalnızca aboneliğin yokken planlanır. Bildirim gönderen bir sunucu yoktur.</li>
@@ -131,7 +132,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
 
     <h2 id="introduction">1. Giriş</h2>
     <p>Bu Gizlilik Politikası, <strong>Readfox: Hızlı Okuma ve Odak</strong> uygulamasının ("Uygulama", "biz") bilgileri nasıl işlediğini anlatır: neyi sakladığını, neyi kime gönderdiğini ve hangi haklara sahip olduğunu. Uygulama, Bulgaristan'da yaşayan bağımsız bir geliştirici tarafından geliştirilir; burada anlatılan işlemelerin veri sorumlusu bu geliştiricidir.</p>
-    <p>Uygulama, senin kim olduğunu bilmeden çalışacak şekilde tasarlandı. Hesap, analiz aracı ya da reklam yoktur ve antrenman verilerin cihazından hiç çıkmaz.</p>
+    <p>Uygulama, senin kim olduğunu bilmeden çalışacak şekilde tasarlandı. Hesap, analiz aracı ya da reklam yoktur ve antrenman verilerin cihazından hiç çıkmaz. Kendi metnin cihazından yalnızca 2.2 bölümünde anlatılan tek durumda ve yalnızca sen kabul ettikten sonra çıkar.</p>
 
     <h2 id="collect">2. Uygulamanın işlediği bilgiler</h2>
 
@@ -145,8 +146,16 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <li><strong>Abonelik kontrolü:</strong> etkin bir aboneliğin en son doğrulandığı tarih; böylece uygulama çevrimdışı da çalışır</li>
     </ul>
 
-    <h3>2.2 Yapıştırdığın metinler</h3>
-    <p>Kendi metnini rehberle okumak için yapıştırır ya da yazarsan, metin yalnızca sen okurken uygulamanın belleğinde tutulur. Kaydedilmez ve hiçbir yere gönderilmez.</p>
+    <h3>2.2 Kendi metinlerin ve belgelerin</h3>
+    <p><strong>Yapıştırdığın metinler.</strong> Kendi metnini rehberle okumak için yapıştırır ya da yazarsan, metin yalnızca sen okurken uygulamanın belleğinde tutulur. Kaydedilmez.</p>
+    <p><strong>İçe aktardığın belgeler.</strong> Bir PDF, EPUB kitap ya da metin dosyası içe aktarırsan, uygulama dosyanın metnini iPhone'unda çıkarır ve başlığı ile kaldığın yerle birlikte cihazdaki kendi depolama alanında tutar. Hiçbir şey yüklenmez. Belgeyi uygulamadan kaldırmak ya da uygulamayı silmek onu siler.</p>
+    <p><strong>Yapay zeka soruları (isteğe bağlı, yalnızca onayınla).</strong> Kendi metnini okuduktan sonra onunla ilgili dört anlama sorusu isteyebilirsin. Bu özellik uygulamanın İngilizce ve Türkçe sürümlerinde sunulur. İlk seferde uygulama neyin gönderildiğini açıklar ve onayını ister; kabul etmezsen hiçbir şey gönderilmez. Kabul edersen, her soru istediğinde uygulama şunları gönderir:</p>
+    <ul>
+      <li>az önce okuduğun metin, en fazla ilk 1.200 kelimesi</li>
+      <li>okuma dili</li>
+      <li>cihazında oluşturulan rastgele bir kimlik; yalnızca günlük istek sayısını saymak için kullanılır, aboneliğine ya da başka bir kimliğe bağlı değildir</li>
+    </ul>
+    <p>İstek, Avrupa Birliği'nde <strong>Supabase</strong> üzerinde barındırılan sunucu işlevimize gider; işlev metni, soruları yazması için <strong>OpenAI</strong>'ın API'sine iletir ve soruları uygulamaya döndürür. İşlevimiz metni saklamaz ve günlüğe yazmaz. Kullanımı sınırlamak için (cihaz başına günde on istek) karma hale getirilmiş ağ adresi ve karma hale getirilmiş rastgele kimlik başına bir sayaç tutar; bu sayaç 30 gün sonra silinir. OpenAI metni bizim adımıza işler, kötüye kullanımı tespit etmek için 30 güne kadar saklayabilir ve modellerini eğitmek için kullanmaz; bkz. <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">OpenAI Gizlilik Politikası</a>. OpenAI Amerika Birleşik Devletleri'nde bulunduğu için metin oraya aktarılır. Sorular ve puanın gösterilir, saklanmaz. Gizli ya da hassas kişisel bilgi içeren metinler için bu özelliği kullanma. Artık kullanmak istemezsen soru istememen yeterlidir; başka hiçbir durumda bir şey gönderilmez.</p>
 
     <h3>2.3 Abonelikler (Apple ve RevenueCat)</h3>
     <p>Abonelikler App Store üzerinden Apple tarafından satılır ve ücretlendirilir. Adını, Apple kimliğini ya da ödeme bilgilerini hiçbir zaman almayız. Aboneliğinin etkin olup olmadığını öğrenmek için uygulama <strong>RevenueCat</strong> hizmetini kullanır. RevenueCat şunları işler:</p>
@@ -177,6 +186,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <tr><td>Programı, testleri ve egzersizleri çalıştırmak, ilerlemeni göstermek</td><td>Cihazındaki veriler</td><td>Sözleşmenin ifası (md. 6(1)(b))</td></tr>
       <tr><td>Abonelikleri satmak, açmak ve geri yüklemek</td><td>2.3'te anlatılan Apple ve RevenueCat verileri</td><td>Sözleşmenin ifası (md. 6(1)(b))</td></tr>
       <tr><td>Uygulamanın gerçek App Store puanını göstermek</td><td>Uygulama kimliği ve mağaza ülkesi, Apple'ın gördüğü IP adresi</td><td>Uygulama hakkında doğru bilgi göstermeye yönelik meşru menfaat (md. 6(1)(f))</td></tr>
+      <tr><td>İstediğinde, okuduğun metinle ilgili yapay zeka soruları yazmak</td><td>Metin (en fazla ilk 1.200 kelime), okuma dili, rastgele kimlik, IP adresi</td><td>Onay ekranında verdiğin onay (md. 6(1)(a))</td></tr>
+      <tr><td>Yapay zeka sorularının kullanımını sınırlamak</td><td>Karma hale getirilmiş ağ adresi ve rastgele kimlik başına sayaçlar</td><td>Kötüye kullanımı önlemeye yönelik meşru menfaat (md. 6(1)(f))</td></tr>
       <tr><td>Günlük hatırlatma</td><td>Cihazındaki hatırlatma saati</td><td>iOS bildirim izniyle verdiğin onay (md. 6(1)(a))</td></tr>
       <tr><td>Yasanın gerektirdiği kayıtları tutmak</td><td>Apple ve RevenueCat'teki satın alma kayıtları</td><td>Hukuki yükümlülük (md. 6(1)(c))</td></tr>
     </table>
@@ -188,6 +199,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <ul>
       <li>Uygulamayı dağıtan, satın almaları işleyen ve puan isteğini yanıtlayan <strong>Apple</strong></li>
       <li>Abonelikleri bizim adımıza yöneten <strong>RevenueCat</strong> (veri işleyen)</li>
+      <li>Yalnızca onay verdikten sonra yapay zeka soruları istediğinde <strong>Supabase</strong> ve <strong>OpenAI</strong>: Supabase sunucu işlevimizi barındırır, OpenAI soruları yazar (veri işleyenler)</li>
       <li>yasa gerektirirse yetkili makamlar</li>
     </ul>
 
@@ -195,6 +207,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <ul>
       <li><strong>Cihazındaki veriler:</strong> uygulamayı silene kadar. Bizde kopyası yoktur.</li>
       <li><strong>Yapıştırılan metin:</strong> yalnızca sen okurken.</li>
+      <li><strong>İçe aktarılan belgeler:</strong> sen kaldırana ya da uygulamayı silene kadar cihazında. Bizde kopyası yoktur.</li>
+      <li><strong>Yapay zeka soruları:</strong> metni saklamayız. İstek sayaçları 30 gün sonra silinir. OpenAI metni 30 güne kadar saklayabilir.</li>
       <li><strong>RevenueCat:</strong> aboneliğini sağlamak ve yasal kayıt tutma yükümlülüklerini yerine getirmek için gereken süre boyunca, RevenueCat'in saklama politikasına göre.</li>
       <li><strong>Puan isteği:</strong> biz hiçbir şey saklamayız. Apple kendi sunucu kayıtlarını kendi politikasına göre tutar.</li>
     </ul>
