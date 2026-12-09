@@ -96,7 +96,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
     </nav>
 
     <h1>Política de privacidad</h1>
-    <p class="subtitle"><strong>Readfox: Lectura rápida</strong> &mdash; Última actualización: 6 de diciembre de 2026</p>
+    <p class="subtitle"><strong>Readfox: Lectura rápida</strong> &mdash; Última actualización: 9 de diciembre de 2026</p>
 
     <div class="summary-box">
       <h3>La privacidad de un vistazo</h3>
@@ -106,7 +106,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
         <li><strong>Las compras</strong> las procesa Apple. RevenueCat le indica a la App si tu suscripción está activa, mediante un identificador anónimo.</li>
         <li><strong>Una sola consulta para la valoración de la App.</strong> Para mostrar la valoración de la propia App en el App Store, la App consulta el servicio público de búsqueda de Apple y envía únicamente el ID de la App y el país de tu tienda.</li>
         <li><strong>El recordatorio diario es local.</strong> Se programa en tu dispositivo, solo mientras no tengas una suscripción. Ningún servidor envía notificaciones.</li>
-        <li><strong>Sin anuncios, sin analíticas, sin seguimiento.</strong> No vendemos ni compartimos tus datos con fines publicitarios.</li>
+        <li><strong>Estadísticas de uso con un identificador aleatorio.</strong> La App envía a PostHog qué pantallas y pasos se usan, para que podamos ver dónde lo deja la gente. Nunca tus textos. Puedes desactivarlo en los ajustes de la App.</li>
+        <li><strong>Medición de anuncios con Meta, sin seguimiento.</strong> La App informa a Meta de las instalaciones, del final de la introducción y de las suscripciones, para que podamos medir nuestros anuncios. No pide permiso para rastrearte, no lee el identificador de publicidad y no muestra anuncios. No vendemos tus datos.</li>
       </ul>
     </div>
 
@@ -131,7 +132,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
 
     <h2 id="introduction">1. Introducción</h2>
     <p>Esta Política de privacidad explica cómo <strong>Readfox: Lectura rápida</strong> (la «App», «nosotros») maneja la información: qué guarda, qué envía, a quién, y qué derechos tienes. La App la desarrolla un desarrollador independiente con sede en Bulgaria, que es el responsable del tratamiento descrito aquí.</p>
-    <p>La App está hecha para funcionar sin saber quién eres. No tiene cuentas, ni analíticas, ni publicidad, y tus datos de entrenamiento nunca salen de tu dispositivo.</p>
+    <p>La App está hecha para funcionar sin saber quién eres. No tiene cuenta y no muestra anuncios. Envía estadísticas de uso con un identificador aleatorio (sección 2.6) y algunos eventos a Meta para medir nuestra publicidad (sección 2.7); puedes desactivar ambas cosas en la App. Los textos que lees nunca salen de tu dispositivo.</p>
 
     <h2 id="collect">2. Información que maneja la App</h2>
 
@@ -163,12 +164,30 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <h3>2.5 Recordatorio diario</h3>
     <p>Si permites las notificaciones, la App programa un recordatorio al día en tu dispositivo, a la hora que elijas. Los recordatorios solo se programan mientras no tengas una suscripción activa; con una suscripción, no se programa ninguno. La App no se registra para recibir notificaciones push remotas, y no se envía ningún token del dispositivo, ni a nosotros ni a nadie. Puedes desactivar el recordatorio en los ajustes de la App o en Ajustes de iOS (Configuración en Latinoamérica).</p>
 
-    <h3>2.6 Lo que la App no recopila</h3>
+    <h3>2.6 Estadísticas de uso (PostHog)</h3>
+    <p>Para ver qué partes de la App se usan y dónde lo deja la gente, por ejemplo en la introducción o en la pantalla de suscripción, la App envía eventos de uso a PostHog, que los trata por cuenta nuestra en servidores de Estados Unidos. Un evento registra lo que ha pasado, por ejemplo una pantalla abierta, un paso de la introducción mostrado, una prueba o un ejercicio terminado, un plan elegido o una compra iniciada o completada, con etiquetas y números como el paso, un nivel, una velocidad de lectura o un precio. PostHog recibe:</p>
+    <ul>
+      <li>un identificador aleatorio que la App crea en tu dispositivo. No está vinculado a tu ID de Apple ni a ningún otro identificador, salvo que también se guarda con tu suscripción en RevenueCat, para que los eventos de suscripción puedan contarse en las mismas estadísticas</li>
+      <li>tus respuestas en la introducción, tu velocidad de lectura medida como un rango, el idioma de la App y de lectura, el ajuste de idioma y región de tu dispositivo, y si tienes una suscripción</li>
+      <li>información técnica: modelo del dispositivo, versión de iOS, versión de la App, tamaño de la pantalla y la dirección IP de la conexión, que no se usa para averiguar tu ubicación</li>
+    </ul>
+    <p>Los textos que lees, pegas o importas nunca se envían. No se graba la pantalla ni se registran los toques. Para dejar de enviar estadísticas de uso, desactiva «Compartir estadísticas de uso» en los ajustes de la App (pestaña Progreso). Consulta <a href="https://posthog.com/privacy" target="_blank" rel="noopener">la Política de privacidad de PostHog</a>.</p>
+
+    <h3>2.7 Medición de nuestros anuncios (Meta)</h3>
+    <p>Anunciamos la App en Facebook e Instagram. Para saber qué anuncios llevan a instalaciones y suscripciones, la App incluye el kit de desarrollo de software de Meta. Envía a Meta:</p>
+    <ul>
+      <li>que la App se ha instalado y abierto (lo envía el propio kit de Meta)</li>
+      <li>que has terminado la introducción, iniciado una compra, empezado una prueba gratuita o te has suscrito, con el plan, el precio y la moneda</li>
+      <li>un identificador que el kit de Meta crea para la App e información técnica como el modelo del dispositivo, la versión de iOS, la versión de la App, el idioma, la zona horaria y la dirección IP de la conexión</li>
+    </ul>
+    <p>La App no pide permiso para rastrearte, indica al kit de Meta que el seguimiento no está permitido y no recopila el identificador de publicidad (IDFA). Meta afirma que, en estos dispositivos, limita el uso de los datos y mide los anuncios con métodos agregados que protegen la privacidad. No se envía a Meta nada sobre tu lectura, tus textos ni tus resultados. Meta Platforms Ireland Ltd. decide por sí misma cómo usa estos datos; consulta <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">la Política de privacidad de Meta</a>. El ajuste «Compartir estadísticas de uso» también detiene estos eventos.</p>
+
+    <h3>2.8 Lo que la App no recopila</h3>
     <ul>
       <li>Nombre, dirección de correo electrónico, número de teléfono ni ningún dato de cuenta</li>
       <li>Ubicación, contactos, fotos, cámara ni micrófono</li>
-      <li>Analíticas, informes de fallos ni estadísticas de uso</li>
-      <li>El identificador de publicidad (IDFA). La App no pide permiso para rastrearte y no te rastrea en apps ni sitios web de otras empresas.</li>
+      <li>Informes de fallos enviados a nosotros</li>
+      <li>El identificador de publicidad (IDFA). La App no pide permiso para rastrearte.</li>
     </ul>
 
     <h2 id="use">3. Cómo se usan los datos y bases jurídicas</h2>
@@ -178,15 +197,19 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <tr><td>Vender, desbloquear y restaurar suscripciones</td><td>Datos de Apple y RevenueCat descritos en el punto 2.3</td><td>Ejecución de un contrato (art. 6.1.b)</td></tr>
       <tr><td>Mostrar la valoración real de la App en el App Store</td><td>ID de la App y país de la tienda, dirección IP vista por Apple</td><td>Interés legítimo en mostrar información exacta sobre la App (art. 6.1.f)</td></tr>
       <tr><td>Recordatorio diario</td><td>Hora del recordatorio en tu dispositivo</td><td>Tu consentimiento mediante el permiso de notificaciones de iOS (art. 6.1.a)</td></tr>
+      <tr><td>Estadísticas de uso, para ver cómo se usa la App y mejorarla</td><td>Los eventos de uso y la información descritos en 2.6</td><td>Interés legítimo en entender y mejorar la App (art. 6(1)(f)); puedes oponerte con el ajuste</td></tr>
+      <tr><td>Medición de nuestra publicidad</td><td>Los eventos y la información descritos en 2.7</td><td>Interés legítimo en medir nuestra publicidad (art. 6(1)(f)); puedes oponerte con el ajuste</td></tr>
       <tr><td>Conservar los registros exigidos por la ley</td><td>Registros de compras en poder de Apple y RevenueCat</td><td>Obligación legal (art. 6.1.c)</td></tr>
     </table>
     <p>La App no toma decisiones automatizadas que produzcan efectos jurídicos sobre ti o que te afecten de forma similarmente significativa, y no elabora ningún perfil tuyo.</p>
 
     <h2 id="sharing">4. Quién recibe datos</h2>
-    <p>No vendemos, alquilamos ni intercambiamos datos personales, y no los compartimos con fines publicitarios. Los datos solo llegan a:</p>
+    <p>No vendemos, alquilamos ni intercambiamos datos personales. Aparte de los eventos publicitarios descritos en 2.7, no los compartimos con fines publicitarios. Los datos solo llegan a:</p>
     <ul>
       <li><strong>Apple</strong>, que distribuye la App, procesa las compras y responde a la consulta de la valoración</li>
       <li><strong>RevenueCat</strong>, que gestiona las suscripciones por cuenta nuestra (encargado del tratamiento)</li>
+      <li><strong>PostHog</strong>, que ofrece las estadísticas de uso por cuenta nuestra (encargado del tratamiento)</li>
+      <li><strong>Meta</strong>, que recibe los eventos descritos en 2.7 para medir nuestros anuncios (responsable independiente)</li>
       <li>las autoridades, si la ley lo exige</li>
     </ul>
 
@@ -195,6 +218,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <li><strong>Datos en tu dispositivo:</strong> hasta que elimines la App. No tenemos ninguna copia.</li>
       <li><strong>Texto pegado:</strong> solo mientras lo lees.</li>
       <li><strong>RevenueCat:</strong> durante el tiempo necesario para prestarte la suscripción y cumplir las obligaciones legales de conservación de registros, según la política de conservación de RevenueCat.</li>
+      <li><strong>Estadísticas de uso:</strong> en PostHog, mientras las necesitemos para comparar versiones de la App, y como máximo siete años.</li>
+      <li><strong>Meta:</strong> según la política de conservación de Meta.</li>
       <li><strong>Consulta de la valoración:</strong> no conservamos nada. Apple gestiona los registros de sus servidores según su propia política.</li>
     </ul>
 
@@ -206,6 +231,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <h2 id="deletion">7. Eliminar tus datos</h2>
     <ul>
       <li><strong>Todo lo que hay en tu dispositivo:</strong> elimina la App. Así se borran tus resultados, tu progreso y tus ajustes. No se pueden recuperar, porque no tenemos ninguna copia.</li>
+      <li><strong>Estadísticas de uso:</strong> desactiva «Compartir estadísticas de uso» en los ajustes de la App. Los datos ya enviados solo están ligados al identificador aleatorio, que no podemos relacionar contigo; al eliminar la App obtienes uno nuevo.</li>
       <li><strong>Registros de suscripción en RevenueCat:</strong> escríbenos un correo con el asunto «Eliminación de datos de Readfox» y le pediremos a RevenueCat que los elimine. Apple conserva sus propios registros de compras según su política.</li>
     </ul>
     <p>Eliminar la App no cancela la suscripción. Para cancelarla, consulta la <a href="support.html">página de soporte</a>.</p>
@@ -214,16 +240,16 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <p>Los datos en tu dispositivo están protegidos por el entorno aislado (sandbox) de la App y por la seguridad de tu iPhone, incluido el cifrado cuando el dispositivo está bloqueado. Las conexiones con RevenueCat y Apple usan HTTPS. Ningún sistema es completamente seguro; si encuentras un problema de seguridad, escríbenos un correo.</p>
 
     <h2 id="transfers">9. Transferencias internacionales</h2>
-    <p>La App se opera desde Bulgaria. RevenueCat y Apple pueden tratar datos en Estados Unidos y en otros países. Cuando el RGPD lo exige, estas transferencias se basan en el Marco de Privacidad de Datos UE-EE. UU. o en cláusulas contractuales tipo.</p>
+    <p>La App se gestiona desde Bulgaria. RevenueCat, PostHog, Meta y Apple pueden tratar datos en Estados Unidos y otros países. Cuando el RGPD lo exige, estas transferencias se basan en el Marco de Privacidad de Datos UE-EE. UU. o en cláusulas contractuales tipo.</p>
 
     <h2 id="us-states">10. Derechos de privacidad en los estados de EE. UU.</h2>
-    <p>Los residentes de California y de otros estados de EE. UU. con leyes de privacidad tienen derecho a saber qué datos personales suyos se tratan, a acceder a ellos, rectificarlos y eliminarlos, y a oponerse a su venta, a la publicidad dirigida y a la elaboración de perfiles. No vendemos datos personales, no los compartimos para publicidad conductual entre contextos y no elaboramos perfiles tuyos. Para hacer una solicitud, escríbenos un correo indicando tu estado.</p>
+    <p>Los residentes de California y de otros estados de EE. UU. con leyes de privacidad tienen derecho a conocer, acceder, corregir y eliminar sus datos personales, y a oponerse a su venta, a la publicidad dirigida y a la elaboración de perfiles. No vendemos datos personales ni elaboramos tu perfil. El envío a Meta de los eventos descritos en 2.7 puede considerarse compartir datos para publicidad dirigida según algunas leyes estatales; para oponerte, desactiva «Compartir estadísticas de uso» en los ajustes de la App. Para otras solicitudes, escríbenos indicando tu estado.</p>
 
     <h2 id="children">11. Menores</h2>
     <p>La App no está dirigida a menores de 13 años (menores de 16 en el EEE). No recopilamos a sabiendas datos personales de menores. Si crees que un menor nos ha dado datos personales, escríbenos un correo y los eliminaremos.</p>
 
     <h2 id="changes">12. Cambios en esta política</h2>
-    <p>Si la App empieza a manejar datos de una forma nueva, por ejemplo añadiendo analíticas, esta política se actualizará antes de que se publique esa versión, y la fecha de arriba cambiará. Si los cambios son importantes, también te avisaremos en la App.</p>
+    <p>Si la App empieza a tratar datos de una forma nueva, esta política se actualizará antes de publicar esa versión y la fecha de arriba cambiará. También indicaremos los cambios importantes en las notas de versión de la App Store. La versión 1.0.1 añadió las estadísticas de uso y la medición de anuncios descritas en las secciones 2.6 y 2.7.</p>
 
     <h2 id="contact">13. Contacto</h2>
     <div class="contact-info">

@@ -96,7 +96,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
     </nav>
 
     <h1>Privacy Policy</h1>
-    <p class="subtitle"><strong>Readfox: Speed Reading Trainer</strong> &mdash; Last updated: December 6, 2026</p>
+    <p class="subtitle"><strong>Readfox: Speed Reading Trainer</strong> &mdash; Last updated: December 9, 2026</p>
 
     <div class="summary-box">
       <h3>Privacy at a glance</h3>
@@ -107,7 +107,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
         <li><strong>Purchases</strong> are processed by Apple. RevenueCat tells the App whether your subscription is active, using an anonymous identifier.</li>
         <li><strong>One request for the App's rating.</strong> To show the App's own App Store rating, the App asks Apple's public lookup service, sending only the App's ID and your store country.</li>
         <li><strong>The daily reminder is local.</strong> It is scheduled on your device, only while you have no subscription. No server sends notifications.</li>
-        <li><strong>No ads, no analytics, no tracking.</strong> We do not sell or share your data for advertising.</li>
+        <li><strong>Usage statistics with a random identifier.</strong> The App sends PostHog which screens and steps are used, so that we can see where people stop. Never your texts. You can switch this off in the App's settings.</li>
+        <li><strong>Ad measurement with Meta, no tracking.</strong> The App tells Meta about installs, the end of the introduction and subscriptions, so that we can measure our ads. It does not ask to track you, does not read the advertising identifier and shows no ads. We do not sell your data.</li>
       </ul>
     </div>
 
@@ -132,7 +133,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
 
     <h2 id="introduction">1. Introduction</h2>
     <p>This Privacy Policy explains how <strong>Readfox: Speed Reading Trainer</strong> (the "App", "we", "us") handles information: what it stores, what it sends, to whom, and the rights you have. The App is developed by an independent developer based in Bulgaria, who is the controller for the processing described here.</p>
-    <p>The App is built to work without knowing who you are. It has no account, no analytics and no advertising, and your training data never leaves your device. A text of your own leaves it only in the one case described in section 2.2, and only after you agree.</p>
+    <p>The App is built to work without knowing who you are. It has no account and shows no ads. It sends usage statistics with a random identifier (section 2.6) and a few events to Meta to measure our advertising (section 2.7); you can switch both off in the App. A text of your own leaves your device only in the one case described in section 2.2, and only after you agree.</p>
 
     <h2 id="collect">2. Information the App handles</h2>
 
@@ -172,12 +173,30 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <h3>2.5 Daily reminder</h3>
     <p>If you allow notifications, the App schedules one reminder a day on your device at the time you choose. Reminders are scheduled only while you have no active subscription; with a subscription, none are scheduled. The App does not register for remote push notifications, and no device token is sent to us or to anyone else. You can turn the reminder off in the App's settings or in iOS Settings.</p>
 
-    <h3>2.6 What the App does not collect</h3>
+    <h3>2.6 Usage statistics (PostHog)</h3>
+    <p>To see which parts of the App are used and where people stop, for example in the introduction or on the subscription screen, the App sends usage events to PostHog, which processes them on our behalf on servers in the United States. An event records what happened, such as a screen opened, a step of the introduction shown, a test or drill finished, a plan chosen, or a purchase started or completed, with labels and numbers such as the step, a level, a reading speed or a price. PostHog receives:</p>
+    <ul>
+      <li>a random identifier created by the App on your device. It is not linked to your Apple ID or to any other identifier, except that it is also stored with your subscription record at RevenueCat, so that subscription events can be counted in the same statistics</li>
+      <li>your answers in the introduction, your measured reading speed as a range, the App and reading language, your device's language and region setting, and whether you have a subscription</li>
+      <li>technical information: device model, iOS version, App version, screen size, and the IP address of the connection, which is not used to work out your location</li>
+    </ul>
+    <p>The texts you read, paste or import, and the AI questions, are never sent. Screens are not recorded and taps are not captured. To stop sending usage statistics, switch off "Share usage statistics" in the App's settings (Progress tab). See <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog's Privacy Policy</a>.</p>
+
+    <h3>2.7 Measuring our ads (Meta)</h3>
+    <p>We advertise the App on Facebook and Instagram. To learn which ads lead to installs and subscriptions, the App includes Meta's software development kit. It sends Meta:</p>
+    <ul>
+      <li>that the App was installed and opened (sent by Meta's kit itself)</li>
+      <li>that you finished the introduction, started a purchase, started a free trial or subscribed, with the plan, price and currency</li>
+      <li>an identifier that Meta's kit creates for the App, and technical information such as device model, iOS version, App version, language, time zone and the IP address of the connection</li>
+    </ul>
+    <p>The App does not ask for permission to track you, tells Meta's kit that tracking is not allowed, and does not collect the advertising identifier (IDFA). Meta states that for such devices it restricts how the data is used and measures ads with aggregated, privacy-preserving methods. Nothing about your reading, your texts or your results is sent to Meta. Meta Platforms Ireland Ltd. decides itself how it uses this data; see <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta's Privacy Policy</a>. The settings switch "Share usage statistics" stops these events too.</p>
+
+    <h3>2.8 What the App does not collect</h3>
     <ul>
       <li>Name, email address, phone number or any account details</li>
       <li>Location, contacts, photos, camera or microphone</li>
-      <li>Analytics, crash reports or usage statistics</li>
-      <li>The advertising identifier (IDFA). The App does not ask for permission to track you and does not track you across other companies' apps or websites.</li>
+      <li>Crash reports sent to us</li>
+      <li>The advertising identifier (IDFA). The App does not ask for permission to track you.</li>
     </ul>
 
     <h2 id="use">3. How the data is used and legal bases</h2>
@@ -189,16 +208,20 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <tr><td>Writing AI questions about a text you have read, when you ask for them</td><td>The text (first 1,200 words at most), reading language, random identifier, IP address</td><td>Your consent, given on the consent screen (Art. 6(1)(a))</td></tr>
       <tr><td>Limiting use of the AI questions</td><td>Counters per hashed network address and hashed random identifier</td><td>Legitimate interest in preventing abuse (Art. 6(1)(f))</td></tr>
       <tr><td>Daily reminder</td><td>Reminder time on your device</td><td>Your consent through the iOS notification permission (Art. 6(1)(a))</td></tr>
+      <tr><td>Usage statistics, to see how the App is used and to improve it</td><td>The usage events and information described in 2.6</td><td>Legitimate interest in understanding and improving the App (Art. 6(1)(f)); you can object with the settings switch</td></tr>
+      <tr><td>Measuring our advertising</td><td>The events and information described in 2.7</td><td>Legitimate interest in measuring our advertising (Art. 6(1)(f)); you can object with the settings switch</td></tr>
       <tr><td>Keeping records required by law</td><td>Purchase records held by Apple and RevenueCat</td><td>Legal obligation (Art. 6(1)(c))</td></tr>
     </table>
     <p>The App makes no automated decisions that have legal or similarly significant effects on you, and it builds no profile of you.</p>
 
     <h2 id="sharing">4. Who receives data</h2>
-    <p>We do not sell, rent or trade personal data, and we do not share it for advertising. Data reaches only:</p>
+    <p>We do not sell, rent or trade personal data. Apart from the advertising events described in 2.7, we do not share it for advertising. Data reaches only:</p>
     <ul>
       <li><strong>Apple</strong>, which distributes the App, processes purchases and answers the rating request</li>
       <li><strong>RevenueCat</strong>, which manages subscriptions on our behalf (processor)</li>
       <li><strong>Supabase</strong> and <strong>OpenAI</strong>, only when you ask for AI questions after agreeing: Supabase hosts our server function, OpenAI writes the questions (processors)</li>
+      <li><strong>PostHog</strong>, which provides usage statistics on our behalf (processor)</li>
+      <li><strong>Meta</strong>, which receives the events described in 2.7 to measure our ads (an independent controller)</li>
       <li>authorities, if the law requires it</li>
     </ul>
 
@@ -209,6 +232,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <li><strong>Imported documents:</strong> on your device until you remove them or delete the App. We have no copy.</li>
       <li><strong>AI questions:</strong> we do not keep the text. The request counters are deleted after 30 days. OpenAI may retain the text for up to 30 days.</li>
       <li><strong>RevenueCat:</strong> for as long as needed to provide your subscription and to meet legal record-keeping duties, under RevenueCat's retention policy.</li>
+      <li><strong>Usage statistics:</strong> at PostHog, for as long as we need them to compare versions of the App, and at most seven years.</li>
+      <li><strong>Meta:</strong> under Meta's own retention policy.</li>
       <li><strong>Rating request:</strong> we keep nothing. Apple handles its server logs under its own policy.</li>
     </ul>
 
@@ -220,6 +245,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <h2 id="deletion">7. Deleting your data</h2>
     <ul>
       <li><strong>Everything on your device:</strong> delete the App. This removes your results, progress and settings. They cannot be recovered, because we have no copy.</li>
+      <li><strong>Usage statistics:</strong> switch off "Share usage statistics" in the App's settings. Data already sent is tied only to the random identifier, which we cannot connect to you; deleting the App gives you a new one.</li>
       <li><strong>Subscription records at RevenueCat:</strong> email us with the subject "Readfox data deletion" and we will ask RevenueCat to delete them. Apple keeps its own purchase records under its policy.</li>
     </ul>
     <p>Deleting the App does not cancel a subscription. To cancel, see the <a href="support.html">Support page</a>.</p>
@@ -228,16 +254,16 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <p>Data on your device is protected by the App's sandbox and by the security of your iPhone, including encryption when the device is locked. Connections to RevenueCat and Apple use HTTPS. No system is completely secure; if you find a security problem, please email us.</p>
 
     <h2 id="transfers">9. International transfers</h2>
-    <p>The App is operated from Bulgaria. RevenueCat and Apple may process data in the United States and other countries. Where the GDPR requires it, such transfers rely on the EU-US Data Privacy Framework or on Standard Contractual Clauses.</p>
+    <p>The App is operated from Bulgaria. RevenueCat, PostHog, Meta and Apple may process data in the United States and other countries. Where the GDPR requires it, such transfers rely on the EU-US Data Privacy Framework or on Standard Contractual Clauses.</p>
 
     <h2 id="us-states">10. US state privacy rights</h2>
-    <p>Residents of California and other US states with privacy laws have the right to know, access, correct and delete their personal data and to opt out of its sale, of targeted advertising and of profiling. We do not sell personal data, do not share it for cross-context behavioural advertising and do not profile you. To make a request, email us with your state.</p>
+    <p>Residents of California and other US states with privacy laws have the right to know, access, correct and delete their personal data and to opt out of its sale, of targeted advertising and of profiling. We do not sell personal data and do not profile you. Sending the events described in section 2.7 to Meta may count as sharing for targeted advertising under some state laws; to opt out, switch off "Share usage statistics" in the App's settings. For other requests, email us with your state.</p>
 
     <h2 id="children">11. Children</h2>
     <p>The App is not directed at children under 13 (under 16 in the EEA). We do not knowingly collect personal data from children. If you believe a child has given us personal data, email us and we will delete it.</p>
 
     <h2 id="changes">12. Changes to this policy</h2>
-    <p>If the App starts handling data in a new way, for example by adding analytics, this policy will be updated before that version is released, and the date above will change. For material changes we will also tell you in the App.</p>
+    <p>If the App starts handling data in a new way, this policy will be updated before that version is released, and the date above will change. For material changes we will also say so in the App Store release notes. Version 1.0.1 added the usage statistics and ad measurement described in sections 2.6 and 2.7.</p>
 
     <h2 id="contact">13. Contact</h2>
     <div class="contact-info">

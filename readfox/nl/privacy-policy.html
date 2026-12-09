@@ -96,7 +96,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
     </nav>
 
     <h1>Privacybeleid</h1>
-    <p class="subtitle"><strong>Readfox: Snellezen trainer</strong> &mdash; Laatst bijgewerkt: 6 december 2026</p>
+    <p class="subtitle"><strong>Readfox: Snellezen trainer</strong> &mdash; Laatst bijgewerkt: 9 december 2026</p>
 
     <div class="summary-box">
       <h3>Privacy in het kort</h3>
@@ -106,7 +106,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
         <li><strong>Aankopen</strong> worden verwerkt door Apple. RevenueCat laat de App met een anonieme identificatiecode weten of je abonnement actief is.</li>
         <li><strong>Eén verzoek voor de beoordeling van de App.</strong> Om de eigen App Store-beoordeling van de App te tonen, raadpleegt de App de openbare opzoekdienst van Apple en stuurt daarbij alleen de ID van de App en het land van je store mee.</li>
         <li><strong>De dagelijkse herinnering is lokaal.</strong> Ze wordt op je apparaat ingepland, alleen zolang je geen abonnement hebt. Er is geen server die meldingen verstuurt.</li>
-        <li><strong>Geen advertenties, geen analytics, geen tracking.</strong> We verkopen je gegevens niet en delen ze niet voor advertenties.</li>
+        <li><strong>Gebruiksstatistieken met een willekeurige ID.</strong> De App stuurt PostHog welke schermen en stappen worden gebruikt, zodat we kunnen zien waar mensen afhaken. Nooit je teksten. Je kunt dit uitzetten in de instellingen van de App.</li>
+        <li><strong>Advertentiemeting met Meta, geen tracking.</strong> De App meldt Meta installaties, het einde van de introductie en abonnementen, zodat we onze advertenties kunnen meten. Ze vraagt geen toestemming om je te volgen, leest de advertentie-ID niet uit en toont geen advertenties. We verkopen je gegevens niet.</li>
       </ul>
     </div>
 
@@ -131,7 +132,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
 
     <h2 id="introduction">1. Inleiding</h2>
     <p>Dit privacybeleid legt uit hoe <strong>Readfox: Snellezen trainer</strong> (de 'App', 'wij', 'ons') met gegevens omgaat: wat hij opslaat, wat hij verstuurt, naar wie, en welke rechten je hebt. De App wordt ontwikkeld door een onafhankelijke ontwikkelaar gevestigd in Bulgarije, die de verwerkingsverantwoordelijke is voor de hier beschreven verwerking.</p>
-    <p>De App is zo gebouwd dat hij werkt zonder te weten wie je bent. Hij heeft geen account, geen analytics en geen advertenties, en je trainingsgegevens verlaten je apparaat nooit.</p>
+    <p>De App is gemaakt om te werken zonder te weten wie je bent. Er is geen account en er worden geen advertenties getoond. De App stuurt gebruiksstatistieken met een willekeurige ID (paragraaf 2.6) en een paar gebeurtenissen naar Meta om onze advertenties te meten (paragraaf 2.7); je kunt beide uitzetten in de App. De teksten die je leest, verlaten je apparaat nooit.</p>
 
     <h2 id="collect">2. Gegevens die de App verwerkt</h2>
 
@@ -163,12 +164,30 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <h3>2.5 Dagelijkse herinnering</h3>
     <p>Als je meldingen toestaat, plant de App op je apparaat één herinnering per dag in, op het tijdstip dat je kiest. Herinneringen worden alleen ingepland zolang je geen actief abonnement hebt; met een abonnement wordt er geen enkele ingepland. De App registreert zich niet voor pushmeldingen op afstand, en er wordt geen apparaattoken naar ons of naar iemand anders gestuurd. Je kunt de herinnering uitzetten in de instellingen van de App of in de iOS-instellingen.</p>
 
-    <h3>2.6 Wat de App niet verzamelt</h3>
+    <h3>2.6 Gebruiksstatistieken (PostHog)</h3>
+    <p>Om te zien welke delen van de App worden gebruikt en waar mensen afhaken, bijvoorbeeld in de introductie of op het abonnementsscherm, stuurt de App gebruiksgebeurtenissen naar PostHog, dat ze namens ons verwerkt op servers in de Verenigde Staten. Een gebeurtenis legt vast wat er gebeurde, zoals een geopend scherm, een getoonde stap van de introductie, een afgeronde test of oefening, een gekozen abonnement, of een gestarte of voltooide aankoop, met labels en getallen zoals de stap, een niveau, een leessnelheid of een prijs. PostHog ontvangt:</p>
+    <ul>
+      <li>een willekeurige ID die de App op je apparaat aanmaakt. Die is niet gekoppeld aan je Apple ID of aan een andere ID, behalve dat hij ook bij je abonnement bij RevenueCat wordt bewaard, zodat abonnementsgebeurtenissen in dezelfde statistieken kunnen worden geteld</li>
+      <li>je antwoorden in de introductie, je gemeten leessnelheid als bereik, de taal van de App en de leestaal, de taal- en regio-instelling van je apparaat en of je een abonnement hebt</li>
+      <li>technische gegevens: apparaatmodel, iOS-versie, App-versie, schermgrootte en het IP-adres van de verbinding, dat niet wordt gebruikt om je locatie te bepalen</li>
+    </ul>
+    <p>De teksten die je leest, plakt of importeert, worden nooit verzonden. Er worden geen schermopnames gemaakt en tikken worden niet vastgelegd. Om geen gebruiksstatistieken meer te sturen, zet je "Gebruiksstatistieken delen" uit in de instellingen van de App (tabblad Voortgang). Zie <a href="https://posthog.com/privacy" target="_blank" rel="noopener">het privacybeleid van PostHog</a>.</p>
+
+    <h3>2.7 Meting van onze advertenties (Meta)</h3>
+    <p>We adverteren de App op Facebook en Instagram. Om te weten welke advertenties tot installaties en abonnementen leiden, bevat de App de software development kit van Meta. Die stuurt Meta:</p>
+    <ul>
+      <li>dat de App is geïnstalleerd en geopend (verstuurd door de kit van Meta zelf)</li>
+      <li>dat je de introductie hebt afgerond, een aankoop bent begonnen, een gratis proefperiode bent gestart of een abonnement hebt genomen, met het abonnement, de prijs en de valuta</li>
+      <li>een ID die de kit van Meta voor de App aanmaakt, en technische gegevens zoals apparaatmodel, iOS-versie, App-versie, taal, tijdzone en het IP-adres van de verbinding</li>
+    </ul>
+    <p>De App vraagt geen toestemming om je te volgen, laat de kit van Meta weten dat tracking niet is toegestaan en verzamelt de advertentie-ID (IDFA) niet. Meta geeft aan dat het voor zulke apparaten het gebruik van de gegevens beperkt en advertenties meet met geaggregeerde, privacyvriendelijke methoden. Niets over je lezen, je teksten of je resultaten wordt naar Meta gestuurd. Meta Platforms Ireland Ltd. bepaalt zelf hoe het deze gegevens gebruikt; zie <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">het privacybeleid van Meta</a>. De instelling "Gebruiksstatistieken delen" stopt ook deze gebeurtenissen.</p>
+
+    <h3>2.8 Wat de App niet verzamelt</h3>
     <ul>
       <li>Naam, e-mailadres, telefoonnummer of andere accountgegevens</li>
       <li>Locatie, contacten, foto's, camera of microfoon</li>
-      <li>Analytics, crashrapporten of gebruiksstatistieken</li>
-      <li>De advertentie-ID (IDFA). De App vraagt geen toestemming om je te volgen en volgt je niet via apps of websites van andere bedrijven.</li>
+      <li>Crashrapporten aan ons</li>
+      <li>De advertentie-ID (IDFA). De App vraagt geen toestemming om je te volgen.</li>
     </ul>
 
     <h2 id="use">3. Hoe de gegevens worden gebruikt en rechtsgronden</h2>
@@ -178,15 +197,19 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <tr><td>Abonnementen verkopen, ontgrendelen en herstellen</td><td>Gegevens van Apple en RevenueCat zoals beschreven in 2.3</td><td>Uitvoering van een overeenkomst (art. 6 lid 1 sub b)</td></tr>
       <tr><td>De echte App Store-beoordeling van de App tonen</td><td>ID van de App en land van de store, IP-adres dat Apple ziet</td><td>Gerechtvaardigd belang bij het tonen van juiste informatie over de App (art. 6 lid 1 sub f)</td></tr>
       <tr><td>Dagelijkse herinnering</td><td>Tijdstip van de herinnering op je apparaat</td><td>Je toestemming via de iOS-toestemming voor meldingen (art. 6 lid 1 sub a)</td></tr>
+      <tr><td>Gebruiksstatistieken, om te zien hoe de App wordt gebruikt en om haar te verbeteren</td><td>De gebruiksgebeurtenissen en gegevens uit 2.6</td><td>Gerechtvaardigd belang bij het begrijpen en verbeteren van de App (art. 6(1)(f)); je kunt bezwaar maken met de instelling</td></tr>
+      <tr><td>Meting van onze advertenties</td><td>De gebeurtenissen en gegevens uit 2.7</td><td>Gerechtvaardigd belang bij het meten van onze advertenties (art. 6(1)(f)); je kunt bezwaar maken met de instelling</td></tr>
       <tr><td>Wettelijk verplichte administratie bijhouden</td><td>Aankoopgegevens bij Apple en RevenueCat</td><td>Wettelijke verplichting (art. 6 lid 1 sub c)</td></tr>
     </table>
     <p>De App neemt geen geautomatiseerde besluiten die rechtsgevolgen of vergelijkbare aanzienlijke gevolgen voor je hebben, en stelt geen profiel van je op.</p>
 
     <h2 id="sharing">4. Wie gegevens ontvangt</h2>
-    <p>We verkopen, verhuren of verhandelen geen persoonsgegevens, en we delen ze niet voor advertenties. Gegevens komen alleen terecht bij:</p>
+    <p>We verkopen, verhuren of ruilen geen persoonsgegevens. Afgezien van de advertentiegebeurtenissen uit 2.7 delen we ze niet voor advertenties. Gegevens gaan alleen naar:</p>
     <ul>
       <li><strong>Apple</strong>, dat de App distribueert, aankopen verwerkt en het verzoek om de beoordeling beantwoordt</li>
       <li><strong>RevenueCat</strong>, dat abonnementen namens ons beheert (verwerker)</li>
+      <li><strong>PostHog</strong>, dat namens ons de gebruiksstatistieken levert (verwerker)</li>
+      <li><strong>Meta</strong>, dat de gebeurtenissen uit 2.7 ontvangt om onze advertenties te meten (zelfstandig verwerkingsverantwoordelijke)</li>
       <li>overheidsinstanties, als de wet dat vereist</li>
     </ul>
 
@@ -195,6 +218,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <li><strong>Gegevens op je apparaat:</strong> tot je de App verwijdert. Wij hebben geen kopie.</li>
       <li><strong>Geplakte tekst:</strong> alleen zolang je hem leest.</li>
       <li><strong>RevenueCat:</strong> zolang nodig is om je abonnement te leveren en aan wettelijke bewaarplichten te voldoen, volgens het bewaarbeleid van RevenueCat.</li>
+      <li><strong>Gebruiksstatistieken:</strong> bij PostHog, zolang we ze nodig hebben om versies van de App te vergelijken, en hooguit zeven jaar.</li>
+      <li><strong>Meta:</strong> volgens het eigen bewaarbeleid van Meta.</li>
       <li><strong>Verzoek om de beoordeling:</strong> wij bewaren niets. Apple gaat met zijn serverlogs om volgens zijn eigen beleid.</li>
     </ul>
 
@@ -206,6 +231,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <h2 id="deletion">7. Je gegevens verwijderen</h2>
     <ul>
       <li><strong>Alles op je apparaat:</strong> verwijder de App. Daarmee verdwijnen je resultaten, voortgang en instellingen. Ze kunnen niet worden hersteld, omdat wij geen kopie hebben.</li>
+      <li><strong>Gebruiksstatistieken:</strong> zet "Gebruiksstatistieken delen" uit in de instellingen van de App. Al verstuurde gegevens zijn alleen gekoppeld aan de willekeurige ID, die we niet aan jou kunnen koppelen; als je de App verwijdert, krijg je een nieuwe.</li>
       <li><strong>Abonnementsgegevens bij RevenueCat:</strong> stuur ons een e-mail met als onderwerp 'Readfox gegevens verwijderen', dan vragen we RevenueCat ze te verwijderen. Apple bewaart zijn eigen aankoopgegevens volgens zijn eigen beleid.</li>
     </ul>
     <p>Het verwijderen van de App zegt een abonnement niet op. Hoe je opzegt, lees je op de <a href="support.html">supportpagina</a>.</p>
@@ -214,16 +240,16 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <p>Gegevens op je apparaat worden beschermd door de sandbox van de App en door de beveiliging van je iPhone, waaronder versleuteling als het apparaat vergrendeld is. Verbindingen met RevenueCat en Apple gebruiken HTTPS. Geen enkel systeem is volledig veilig; vind je een beveiligingsprobleem, stuur ons dan een e-mail.</p>
 
     <h2 id="transfers">9. Internationale doorgifte</h2>
-    <p>De App wordt vanuit Bulgarije beheerd. RevenueCat en Apple kunnen gegevens verwerken in de Verenigde Staten en andere landen. Waar de AVG dat vereist, berust zulke doorgifte op het EU-VS-gegevensprivacykader (EU-US Data Privacy Framework) of op modelcontractbepalingen (Standard Contractual Clauses).</p>
+    <p>De App wordt vanuit Bulgarije beheerd. RevenueCat, PostHog, Meta en Apple kunnen gegevens verwerken in de Verenigde Staten en andere landen. Waar de AVG dat vereist, berust deze doorgifte op het EU-VS Data Privacy Framework of op modelcontractbepalingen.</p>
 
     <h2 id="us-states">10. Privacyrechten in Amerikaanse staten</h2>
-    <p>Inwoners van Californië en andere Amerikaanse staten met privacywetten hebben het recht hun persoonsgegevens in te zien, te kennen, te corrigeren en te laten verwijderen, en zich af te melden voor de verkoop ervan, voor gerichte advertenties en voor profilering. We verkopen geen persoonsgegevens, delen ze niet voor contextoverschrijdende gedragsgerichte advertenties en stellen geen profiel van je op. Stuur ons voor een verzoek een e-mail en vermeld je staat.</p>
+    <p>Inwoners van Californië en andere Amerikaanse staten met privacywetten hebben het recht hun persoonsgegevens te kennen, in te zien, te corrigeren en te verwijderen, en bezwaar te maken tegen verkoop, gerichte advertenties en profilering. We verkopen geen persoonsgegevens en maken geen profiel van je. Het sturen van de gebeurtenissen uit 2.7 naar Meta kan onder sommige staatswetten gelden als delen voor gerichte advertenties; zet "Gebruiksstatistieken delen" uit in de instellingen van de App om je hiertegen te verzetten. Mail ons voor andere verzoeken met je staat.</p>
 
     <h2 id="children">11. Kinderen</h2>
     <p>De App is niet gericht op kinderen jonger dan 13 jaar (jonger dan 16 jaar in de EER). We verzamelen niet bewust persoonsgegevens van kinderen. Denk je dat een kind ons persoonsgegevens heeft gegeven, stuur ons dan een e-mail, dan verwijderen we ze.</p>
 
     <h2 id="changes">12. Wijzigingen in dit beleid</h2>
-    <p>Als de App gegevens op een nieuwe manier gaat verwerken, bijvoorbeeld door analytics toe te voegen, wordt dit beleid bijgewerkt voordat die versie uitkomt, en verandert de datum hierboven. Bij wezenlijke wijzigingen laten we het je ook in de App weten.</p>
+    <p>Als de App gegevens op een nieuwe manier gaat verwerken, wordt dit beleid bijgewerkt voordat die versie verschijnt, en verandert de datum hierboven. Belangrijke wijzigingen vermelden we ook in de release-opmerkingen in de App Store. Versie 1.0.1 voegde de gebruiksstatistieken en de advertentiemeting uit de paragrafen 2.6 en 2.7 toe.</p>
 
     <h2 id="contact">13. Contact</h2>
     <div class="contact-info">

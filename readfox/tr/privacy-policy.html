@@ -96,7 +96,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
     </nav>
 
     <h1>Gizlilik Politikası</h1>
-    <p class="subtitle"><strong>Readfox: Hızlı Okuma ve Odak</strong> &mdash; Son güncelleme: 6 Aralık 2026</p>
+    <p class="subtitle"><strong>Readfox: Hızlı Okuma ve Odak</strong> &mdash; Son güncelleme: 9 Aralık 2026</p>
 
     <div class="summary-box">
       <h3>Kısaca gizlilik</h3>
@@ -107,7 +107,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
         <li><strong>Satın almaları</strong> Apple işler. Aboneliğinin etkin olup olmadığını uygulamaya RevenueCat, anonim bir kimlikle bildirir.</li>
         <li><strong>Uygulamanın puanı için tek bir istek.</strong> Uygulamanın kendi App Store puanını göstermek için Apple'ın herkese açık sorgu hizmetine yalnızca uygulamanın kimliği ve mağaza ülken gönderilir.</li>
         <li><strong>Günlük hatırlatma yereldir.</strong> Cihazında, yalnızca aboneliğin yokken planlanır. Bildirim gönderen bir sunucu yoktur.</li>
-        <li><strong>Reklam yok, analiz yok, takip yok.</strong> Verilerini satmayız, reklam için paylaşmayız.</li>
+        <li><strong>Rastgele bir kimlikle kullanım istatistikleri.</strong> Uygulama, insanların nerede bıraktığını görebilmemiz için hangi ekranların ve adımların kullanıldığını PostHog'a gönderir. Metinlerin asla gönderilmez. Bunu uygulamanın ayarlarından kapatabilirsin.</li>
+        <li><strong>Meta ile reklam ölçümü, takip yok.</strong> Uygulama, reklamlarımızı ölçebilmemiz için kurulumları, tanıtımın bitişini ve abonelikleri Meta'ya bildirir. Seni takip etmek için izin istemez, reklam kimliğini okumaz ve reklam göstermez. Verilerini satmayız.</li>
       </ul>
     </div>
 
@@ -132,7 +133,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
 
     <h2 id="introduction">1. Giriş</h2>
     <p>Bu Gizlilik Politikası, <strong>Readfox: Hızlı Okuma ve Odak</strong> uygulamasının ("Uygulama", "biz") bilgileri nasıl işlediğini anlatır: neyi sakladığını, neyi kime gönderdiğini ve hangi haklara sahip olduğunu. Uygulama, Bulgaristan'da yaşayan bağımsız bir geliştirici tarafından geliştirilir; burada anlatılan işlemelerin veri sorumlusu bu geliştiricidir.</p>
-    <p>Uygulama, senin kim olduğunu bilmeden çalışacak şekilde tasarlandı. Hesap, analiz aracı ya da reklam yoktur ve antrenman verilerin cihazından hiç çıkmaz. Kendi metnin cihazından yalnızca 2.2 bölümünde anlatılan tek durumda ve yalnızca sen kabul ettikten sonra çıkar.</p>
+    <p>Uygulama, kim olduğunu bilmeden çalışacak şekilde yapıldı. Hesap yoktur ve reklam gösterilmez. Rastgele bir kimlikle kullanım istatistikleri (bölüm 2.6) ve reklamlarımızı ölçmek için Meta'ya birkaç olay (bölüm 2.7) gönderir; ikisini de uygulamadan kapatabilirsin. Kendi metnin cihazından yalnızca bölüm 2.2'de anlatılan tek durumda ve yalnızca sen onay verdikten sonra çıkar.</p>
 
     <h2 id="collect">2. Uygulamanın işlediği bilgiler</h2>
 
@@ -172,12 +173,30 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <h3>2.5 Günlük hatırlatma</h3>
     <p>Bildirimlere izin verirsen uygulama, seçtiğin saatte günde bir hatırlatmayı cihazında planlar. Hatırlatmalar yalnızca etkin bir aboneliğin yokken planlanır; aboneliğin varsa hiçbiri planlanmaz. Uygulama uzaktan anlık bildirimlere kaydolmaz; bize ya da başka birine cihaz belirteci gönderilmez. Hatırlatmayı uygulamanın ayarlarından ya da iOS Ayarlar'dan kapatabilirsin.</p>
 
-    <h3>2.6 Uygulamanın toplamadıkları</h3>
+    <h3>2.6 Kullanım istatistikleri (PostHog)</h3>
+    <p>Uygulamanın hangi bölümlerinin kullanıldığını ve insanların nerede bıraktığını görmek için (örneğin tanıtımda ya da abonelik ekranında) uygulama kullanım olaylarını PostHog'a gönderir; PostHog bunları bizim adımıza Amerika Birleşik Devletleri'ndeki sunucularda işler. Bir olay ne olduğunu kaydeder: bir ekranın açılması, tanıtımın bir adımının gösterilmesi, bir testin ya da alıştırmanın bitmesi, bir planın seçilmesi, bir satın almanın başlaması ya da tamamlanması gibi; adım, seviye, okuma hızı ya da fiyat gibi etiketler ve sayılarla birlikte. PostHog şunları alır:</p>
+    <ul>
+      <li>uygulamanın cihazında oluşturduğu rastgele bir kimlik. Apple kimliğine ya da başka bir kimliğe bağlı değildir; yalnızca abonelik olaylarının aynı istatistiklerde sayılabilmesi için RevenueCat'teki abonelik kaydınla birlikte de saklanır</li>
+      <li>tanıtımdaki cevapların, ölçülen okuma hızın (bir aralık olarak), uygulama ve okuma dili, cihazının dil ve bölge ayarı ve aboneliğin olup olmadığı</li>
+      <li>teknik bilgiler: cihaz modeli, iOS sürümü, uygulama sürümü, ekran boyutu ve bağlantının IP adresi; IP adresi konumunu bulmak için kullanılmaz</li>
+    </ul>
+    <p>Okuduğun, yapıştırdığın ya da içe aktardığın metinler ve yapay zekâ soruları asla gönderilmez. Ekran kaydı yapılmaz ve dokunuşlar kaydedilmez. Kullanım istatistiklerini durdurmak için uygulamanın ayarlarında (İlerleme sekmesi) "Kullanım istatistiklerini paylaş" seçeneğini kapat. Bkz. <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog'un Gizlilik Politikası</a>.</p>
+
+    <h3>2.7 Reklamlarımızın ölçümü (Meta)</h3>
+    <p>Uygulamanın reklamını Facebook ve Instagram'da yapıyoruz. Hangi reklamların kuruluma ve aboneliğe yol açtığını öğrenmek için uygulamada Meta'nın yazılım geliştirme kiti bulunur. Meta'ya şunları gönderir:</p>
+    <ul>
+      <li>uygulamanın kurulduğunu ve açıldığını (bunu Meta'nın kiti kendisi gönderir)</li>
+      <li>tanıtımı bitirdiğini, bir satın almayı başlattığını, ücretsiz denemeyi başlattığını ya da abone olduğunu; plan, fiyat ve para birimiyle birlikte</li>
+      <li>Meta'nın kitinin uygulama için oluşturduğu bir kimlik ve cihaz modeli, iOS sürümü, uygulama sürümü, dil, saat dilimi ve bağlantının IP adresi gibi teknik bilgiler</li>
+    </ul>
+    <p>Uygulama seni takip etmek için izin istemez, Meta'nın kitine takibe izin verilmediğini bildirir ve reklam kimliğini (IDFA) toplamaz. Meta, böyle cihazlarda verilerin kullanımını kısıtladığını ve reklamları toplu, gizliliği koruyan yöntemlerle ölçtüğünü belirtir. Okumana, metinlerine ya da sonuçlarına dair hiçbir şey Meta'ya gönderilmez. Bu verileri nasıl kullanacağına Meta Platforms Ireland Ltd. kendisi karar verir; bkz. <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta'nın Gizlilik Politikası</a>. "Kullanım istatistiklerini paylaş" ayarı bu olayları da durdurur.</p>
+
+    <h3>2.8 Uygulamanın toplamadıkları</h3>
     <ul>
       <li>Ad, e-posta adresi, telefon numarası ya da herhangi bir hesap bilgisi</li>
       <li>Konum, rehber, fotoğraflar, kamera ya da mikrofon</li>
-      <li>Analiz verileri, çökme raporları ya da kullanım istatistikleri</li>
-      <li>Reklam kimliği (IDFA). Uygulama seni takip etmek için izin istemez ve seni başka şirketlerin uygulamalarında ya da web sitelerinde takip etmez.</li>
+      <li>Bize gönderilen çökme raporları</li>
+      <li>Reklam kimliği (IDFA). Uygulama seni takip etmek için izin istemez.</li>
     </ul>
 
     <h2 id="use">3. Verilerin kullanımı ve hukuki dayanaklar</h2>
@@ -189,17 +208,21 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <tr><td>İstediğinde, okuduğun metinle ilgili yapay zeka soruları yazmak</td><td>Metin (en fazla ilk 1.200 kelime), okuma dili, rastgele kimlik, IP adresi</td><td>Onay ekranında verdiğin onay (md. 6(1)(a))</td></tr>
       <tr><td>Yapay zeka sorularının kullanımını sınırlamak</td><td>Karma hale getirilmiş ağ adresi ve rastgele kimlik başına sayaçlar</td><td>Kötüye kullanımı önlemeye yönelik meşru menfaat (md. 6(1)(f))</td></tr>
       <tr><td>Günlük hatırlatma</td><td>Cihazındaki hatırlatma saati</td><td>iOS bildirim izniyle verdiğin onay (md. 6(1)(a))</td></tr>
+      <tr><td>Uygulamanın nasıl kullanıldığını görmek ve geliştirmek için kullanım istatistikleri</td><td>2.6'da anlatılan kullanım olayları ve bilgiler</td><td>Uygulamayı anlama ve geliştirmeye yönelik meşru menfaat (md. 6(1)(f)); ayarlardaki seçenekle itiraz edebilirsin</td></tr>
+      <tr><td>Reklamlarımızın ölçülmesi</td><td>2.7'de anlatılan olaylar ve bilgiler</td><td>Reklamlarımızı ölçmeye yönelik meşru menfaat (md. 6(1)(f)); ayarlardaki seçenekle itiraz edebilirsin</td></tr>
       <tr><td>Yasanın gerektirdiği kayıtları tutmak</td><td>Apple ve RevenueCat'teki satın alma kayıtları</td><td>Hukuki yükümlülük (md. 6(1)(c))</td></tr>
     </table>
     <p>Türkiye'de yaşıyorsan bu işlemeler 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 5. maddesindeki karşılık gelen dayanaklara (sözleşmenin ifası, meşru menfaat, açık rıza, hukuki yükümlülük) dayanır.</p>
     <p>Uygulama senin hakkında hukuki ya da benzer ölçüde önemli sonuç doğuran otomatik kararlar vermez ve senin hakkında profil oluşturmaz.</p>
 
     <h2 id="sharing">4. Verileri kimler alır</h2>
-    <p>Kişisel verileri satmayız, kiralamayız, takas etmeyiz ve reklam için paylaşmayız. Veriler yalnızca şunlara ulaşır:</p>
+    <p>Kişisel verileri satmayız, kiralamayız, takas etmeyiz. 2.7'de anlatılan reklam olayları dışında reklam için paylaşmayız. Veriler yalnızca şunlara ulaşır:</p>
     <ul>
       <li>Uygulamayı dağıtan, satın almaları işleyen ve puan isteğini yanıtlayan <strong>Apple</strong></li>
       <li>Abonelikleri bizim adımıza yöneten <strong>RevenueCat</strong> (veri işleyen)</li>
       <li>Yalnızca onay verdikten sonra yapay zeka soruları istediğinde <strong>Supabase</strong> ve <strong>OpenAI</strong>: Supabase sunucu işlevimizi barındırır, OpenAI soruları yazar (veri işleyenler)</li>
+      <li><strong>PostHog</strong>: kullanım istatistiklerini bizim adımıza sağlar (veri işleyen)</li>
+      <li><strong>Meta</strong>: reklamlarımızı ölçmek için 2.7'de anlatılan olayları alır (bağımsız veri sorumlusu)</li>
       <li>yasa gerektirirse yetkili makamlar</li>
     </ul>
 
@@ -210,6 +233,8 @@ tr:nth-child(even) td { background: #FBF8F3; }
       <li><strong>İçe aktarılan belgeler:</strong> sen kaldırana ya da uygulamayı silene kadar cihazında. Bizde kopyası yoktur.</li>
       <li><strong>Yapay zeka soruları:</strong> metni saklamayız. İstek sayaçları 30 gün sonra silinir. OpenAI metni 30 güne kadar saklayabilir.</li>
       <li><strong>RevenueCat:</strong> aboneliğini sağlamak ve yasal kayıt tutma yükümlülüklerini yerine getirmek için gereken süre boyunca, RevenueCat'in saklama politikasına göre.</li>
+      <li><strong>Kullanım istatistikleri:</strong> PostHog'da, uygulamanın sürümlerini karşılaştırmak için gerektiği sürece ve en fazla yedi yıl.</li>
+      <li><strong>Meta:</strong> Meta'nın kendi saklama politikasına göre.</li>
       <li><strong>Puan isteği:</strong> biz hiçbir şey saklamayız. Apple kendi sunucu kayıtlarını kendi politikasına göre tutar.</li>
     </ul>
 
@@ -221,6 +246,7 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <h2 id="deletion">7. Verilerini silmek</h2>
     <ul>
       <li><strong>Cihazındaki her şey:</strong> uygulamayı sil. Bu, sonuçlarını, ilerlemeni ve ayarlarını kaldırır. Bizde kopyası olmadığı için geri getirilemezler.</li>
+      <li><strong>Kullanım istatistikleri:</strong> uygulamanın ayarlarında "Kullanım istatistiklerini paylaş" seçeneğini kapat. Önceden gönderilen veriler yalnızca rastgele kimliğe bağlıdır ve bu kimliği seninle ilişkilendiremeyiz; uygulamayı silersen yeni bir kimlik oluşur.</li>
       <li><strong>RevenueCat'teki abonelik kayıtları:</strong> "Readfox veri silme" konusuyla bize yaz, RevenueCat'ten silinmelerini isteyelim. Apple kendi satın alma kayıtlarını kendi politikasına göre tutar.</li>
     </ul>
     <p>Uygulamayı silmek aboneliği iptal etmez. İptal için <a href="support.html">Destek sayfasına</a> bak.</p>
@@ -229,16 +255,16 @@ tr:nth-child(even) td { background: #FBF8F3; }
     <p>Cihazındaki veriler uygulamanın korumalı alanı ve iPhone'unun güvenlik önlemleriyle, cihaz kilitliyken şifreleme de dahil olmak üzere korunur. RevenueCat ve Apple ile bağlantılar HTTPS kullanır. Hiçbir sistem tamamen güvenli değildir; bir güvenlik sorunu fark edersen lütfen bize yaz.</p>
 
     <h2 id="transfers">9. Yurt dışına aktarım</h2>
-    <p>Uygulama Bulgaristan'dan işletilir. RevenueCat ve Apple verileri Amerika Birleşik Devletleri'nde ve başka ülkelerde işleyebilir. GDPR'nin gerektirdiği durumlarda bu aktarımlar AB-ABD Veri Gizliliği Çerçevesi'ne ya da Standart Sözleşme Maddeleri'ne dayanır.</p>
+    <p>Uygulama Bulgaristan'dan işletilir. RevenueCat, PostHog, Meta ve Apple verileri Amerika Birleşik Devletleri'nde ve başka ülkelerde işleyebilir. GDPR gerektirdiğinde bu aktarımlar AB-ABD Veri Gizliliği Çerçevesi'ne ya da Standart Sözleşme Maddeleri'ne dayanır.</p>
 
     <h2 id="us-states">10. ABD eyaletlerindeki gizlilik hakları</h2>
-    <p>Kaliforniya ve gizlilik yasası olan diğer ABD eyaletlerinde yaşayanlar, kişisel verilerini öğrenme, erişme, düzeltme ve silme; bu verilerin satışına, hedefli reklamlara ve profillemeye itiraz etme haklarına sahiptir. Kişisel verileri satmayız, bağlamlar arası davranışsal reklam için paylaşmayız ve profil oluşturmayız. Talepte bulunmak için eyaletini belirterek bize yaz.</p>
+    <p>Kaliforniya'da ve gizlilik yasası olan diğer ABD eyaletlerinde yaşayanlar kişisel verilerini bilme, erişme, düzeltme ve silme ile satışını, hedefli reklamı ve profillemeyi reddetme hakkına sahiptir. Kişisel verileri satmayız ve profilini çıkarmayız. 2.7'de anlatılan olayların Meta'ya gönderilmesi bazı eyalet yasalarında hedefli reklam için paylaşım sayılabilir; bunu reddetmek için uygulamanın ayarlarında "Kullanım istatistiklerini paylaş" seçeneğini kapat. Diğer talepler için eyaletini belirterek bize e-posta gönder.</p>
 
     <h2 id="children">11. Çocuklar</h2>
     <p>Uygulama 13 yaşından küçük çocuklara (AEA'da 16 yaşından küçüklere) yönelik değildir. Çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri verdiğini düşünüyorsan bize yaz, sileriz.</p>
 
     <h2 id="changes">12. Bu politikadaki değişiklikler</h2>
-    <p>Uygulama verileri yeni bir şekilde işlemeye başlarsa, örneğin bir analiz aracı eklenirse, bu politika o sürüm yayımlanmadan önce güncellenir ve yukarıdaki tarih değişir. Önemli değişiklikleri ayrıca uygulamada da bildiririz.</p>
+    <p>Uygulama verileri yeni bir şekilde işlemeye başlarsa bu politika o sürüm yayımlanmadan önce güncellenir ve yukarıdaki tarih değişir. Önemli değişiklikleri App Store sürüm notlarında da belirtiriz. 1.0.1 sürümüyle bölüm 2.6 ve 2.7'de anlatılan kullanım istatistikleri ve reklam ölçümü eklendi.</p>
 
     <h2 id="contact">13. İletişim</h2>
     <div class="contact-info">
