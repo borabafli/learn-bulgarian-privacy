@@ -1,0 +1,66 @@
+/* Shared style for the Focus pages (all languages). */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Hiragino Sans', 'Apple SD Gothic Neo', 'Noto Sans', sans-serif;
+  background: linear-gradient(135deg, #1A573C 0%, #0E1710 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #19251D;
+}
+.container {
+  background: #FBFCF8;
+  border-radius: 20px;
+  padding: 48px 48px 56px;
+  max-width: 860px;
+  margin: 0 auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+.languages { display: flex; flex-wrap: wrap; gap: 6px 14px; justify-content: flex-end; margin-bottom: 32px; font-size: 0.88em; }
+.languages a { color: #5E6E62; font-weight: 500; }
+.languages a.current { color: #1A573C; font-weight: 700; }
+h1 { color: #19251D; font-size: 2.3em; margin-bottom: 10px; letter-spacing: -0.5px; }
+h2 { color: #19251D; font-size: 1.35em; margin: 40px 0 14px; padding-top: 20px; border-top: 1px solid #E3E9DE; }
+h3 { color: #19251D; font-size: 1.08em; margin: 20px 0 10px; }
+.subtitle { color: #5E6E62; font-size: 1em; margin-bottom: 30px; }
+p { color: #36443A; line-height: 1.7; margin-bottom: 14px; }
+ul, ol { color: #36443A; line-height: 1.7; margin: 10px 0 14px 22px; }
+li { margin-bottom: 6px; }
+a { color: #1A573C; text-decoration: none; font-weight: 600; }
+a:hover { text-decoration: underline; }
+code { background: #EDF2E8; padding: 1px 6px; border-radius: 5px; font-size: 0.92em; }
+.summary-box { background: #EEF4EA; border: 1px solid #CFE0C8; border-radius: 12px; padding: 24px 28px; margin-bottom: 36px; }
+.summary-box h3 { margin-top: 0; color: #1A573C; }
+.summary-box li { margin-bottom: 8px; }
+.toc { background: #F2F5EE; border-radius: 12px; padding: 20px 28px; margin-bottom: 36px; }
+.toc h3 { margin-top: 0; margin-bottom: 12px; }
+.toc li { margin-bottom: 4px; font-size: 0.95em; }
+.info-box { background: #EEF4EA; border-left: 4px solid #1A573C; padding: 14px 20px; border-radius: 0 8px 8px 0; margin: 15px 0; }
+.info-box p:last-child { margin-bottom: 0; }
+table { width: 100%; border-collapse: collapse; margin: 15px 0; font-size: 0.95em; }
+th { background: #EEF4EA; color: #1A573C; text-align: left; padding: 10px 14px; border: 1px solid #CFE0C8; font-weight: 600; }
+td { padding: 10px 14px; border: 1px solid #E1E6DC; vertical-align: top; color: #36443A; }
+tr:nth-child(even) td { background: #F6F8F3; }
+.contact-info { background: #EEF4EA; border-radius: 12px; padding: 22px 28px; margin-top: 15px; }
+.contact-info p:last-child { margin-bottom: 0; }
+.faq h3 { margin-top: 24px; }
+.back-link { display: inline-block; margin-top: 40px; color: #5E6E62; font-size: 0.9em; }
+.footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #E3E9DE; color: #8A968D; font-size: 0.9em; text-align: center; }
+.footer p { color: #8A968D; margin-bottom: 0; }
+.hero { text-align: center; margin-bottom: 40px; }
+.hero h1 { font-size: 2.8em; }
+.tagline { color: #1A573C; font-size: 1.1em; font-weight: 700; margin-bottom: 18px; }
+.description { color: #36443A; font-size: 1.08em; line-height: 1.6; max-width: 600px; margin: 0 auto; }
+.section-title { font-size: 0.95em; color: #8A968D; letter-spacing: 0.5px; margin-bottom: 18px; font-weight: 600; text-align: center; }
+.links-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.link-button { display: flex; align-items: center; justify-content: center; text-align: center; padding: 15px 20px; background: #F2F5EE; color: #36443A; border-radius: 12px; font-weight: 600; border: 1px solid #DCE5D5; transition: all 0.2s; }
+.link-button:hover { transform: translateY(-2px); border-color: #1A573C; color: #1A573C; text-decoration: none; }
+.link-button.primary { background: #1A573C; color: #F5F9EE; border: none; }
+.link-button.primary:hover { color: #F5F9EE; box-shadow: 0 10px 25px rgba(26, 87, 60, 0.35); }
+@media (max-width: 600px) {
+  body { padding: 16px; }
+  .container { padding: 28px 20px 36px; }
+  .languages { justify-content: flex-start; }
+  h1, .hero h1 { font-size: 1.8em; }
+  table { font-size: 0.85em; display: block; overflow-x: auto; }
+  .links-grid { grid-template-columns: 1fr; }
+}
