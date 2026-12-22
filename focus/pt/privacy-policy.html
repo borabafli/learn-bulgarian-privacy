@@ -40,7 +40,7 @@
     <!-- /languages -->
 
     <h1>Política de Privacidade</h1>
-    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Última atualização: 15 de dezembro de 2026</p>
+    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Última atualização: 22 de dezembro de 2026</p>
 
     <div class="summary-box">
       <h3>Privacidade em resumo</h3>
@@ -83,12 +83,12 @@
     <h3>2.1 Armazenadas apenas no seu dispositivo</h3>
     <p>O App guarda seus dados no próprio armazenamento dele no seu iPhone (React Native AsyncStorage, nas chaves <code>settings.v1</code>, <code>usage.v1</code>, <code>limits.v1</code> e <code>rules.v1</code>). Nunca recebemos uma cópia. Isso inclui:</p>
     <ul>
-      <li>Ajustes: idioma do app, quais sites são exibidos, suas escolhas de filtro para cada site, sua meta diária, quais avisos você já viu</li>
+      <li>Ajustes: idioma do app, quais sites são exibidos, suas escolhas de filtro para cada site, sua meta diária, sua própria estimativa do tempo diário nas redes sociais, quais avisos você já viu</li>
       <li>Estatísticas: para cada dia, os minutos gastos em cada site no Focus e o número de páginas de vídeos curtos bloqueadas, referentes aos últimos 90 dias em que você usou o App</li>
       <li>Limites de apps: os nomes que você dá aos seus limites, os minutos diários de cada um, se estão ativados e quando uma pausa termina</li>
       <li>Verificação da assinatura: a data em que uma assinatura ativa foi confirmada pela última vez, para que o App também funcione offline</li>
     </ul>
-    <p>As regras de filtro (quais partes de uma página ocultar) vêm embutidas no App. Esta versão não as baixa da internet.</p>
+    <p>As regras de filtro (quais partes de uma página ocultar) vêm embutidas no App. A partir da versão 1.0.1, o App também verifica se há regras mais recentes baixando um pequeno arquivo do nosso site, hospedado no GitHub Pages. A solicitação não contém nada sobre você nem sobre o seu uso do App. Como qualquer solicitação na web, ela mostra seu endereço IP ao GitHub.</p>
 
     <h3>2.2 Sites que você abre no Focus</h3>
     <p>O Focus exibe os sites do Instagram e do YouTube, e a página de login do Google para o YouTube, em um navegador dentro do App que usa o WebKit da Apple, o mecanismo do Safari. As páginas são carregadas diretamente dessas empresas. Como qualquer navegador, ele envia a elas seu endereço IP, dados do dispositivo e do navegador e os cookies que elas definem, e elas recebem o que você faz nos sites delas. Aplicam-se as políticas de privacidade delas: <a href="https://privacycenter.instagram.com/policy/">Instagram (Meta)</a> e <a href="https://policies.google.com/privacy">YouTube (Google)</a>.</p>
@@ -103,7 +103,7 @@
     <p>Se um site que você usa no Focus pedir acesso à câmera, às suas fotos ou ao microfone, por exemplo para publicar uma foto ou enviá-la em uma mensagem, o iOS pede sua permissão antes. O que você captura ou escolhe vai para esse site, não para nós. Você pode alterar essas permissões a qualquer momento nos Ajustes do iOS.</p>
 
     <h3>2.4 Área de transferência</h3>
-    <p>Quando você toca em <strong>Colar</strong> na aba Filtros para abrir um link, o App lê a área de transferência uma vez para obter o link. Ele não guarda nem envia o que lê, e não lê a área de transferência em nenhum outro momento.</p>
+    <p>Quando você toca em <strong>Colar</strong> para abrir um link, o App lê a área de transferência uma vez para obter o link. Ele não guarda nem envia o que lê, e não lê a área de transferência em nenhum outro momento.</p>
 
     <h3>2.5 Limites de apps e Tempo de Uso</h3>
     <p>Os limites de apps são opcionais e usam os frameworks do Tempo de Uso da Apple (Family Controls, Managed Settings e Device Activity). Se você permitir o acesso ao Tempo de Uso:</p>
@@ -143,6 +143,7 @@
     <ul>
       <li><strong>Apple</strong>, que distribui o App e processa as compras</li>
       <li><strong>RevenueCat</strong>, que gerencia as assinaturas em nosso nome (operadora)</li>
+      <li><strong>GitHub</strong>, que hospeda nosso site e o arquivo com as regras de filtro. Ele recebe seu endereço IP quando o App verifica se há regras mais recentes.</li>
       <li><strong>Instagram (Meta) e YouTube (Google)</strong>, diretamente a partir de você, quando você usa os sites deles no Focus. Eles são controladores independentes; não repassamos nada a eles.</li>
       <li>autoridades, se a lei exigir</li>
     </ul>
@@ -174,7 +175,7 @@
     <p>Os dados no seu dispositivo são protegidos pela sandbox do App e pela segurança do seu iPhone, incluindo a criptografia quando o dispositivo está bloqueado. As conexões com a RevenueCat, a Apple, o Instagram e o YouTube usam HTTPS. Nenhum sistema é totalmente seguro; se você encontrar um problema de segurança, envie um e-mail para nós.</p>
 
     <h2 id="transfers">9. Transferências internacionais</h2>
-    <p>O App é operado a partir da Bulgária. A RevenueCat e a Apple podem tratar dados nos Estados Unidos e em outros países. Quando o GDPR exige, essas transferências se baseiam no EU-US Data Privacy Framework ou em Cláusulas Contratuais Padrão.</p>
+    <p>O App é operado a partir da Bulgária. A RevenueCat, a Apple e o GitHub podem tratar dados nos Estados Unidos e em outros países. Quando o GDPR exige, essas transferências se baseiam no EU-US Data Privacy Framework ou em Cláusulas Contratuais Padrão.</p>
 
     <h2 id="us">10. Direitos de privacidade em estados dos EUA</h2>
     <p>Residentes da Califórnia e de outros estados dos EUA com leis de privacidade têm o direito de saber, acessar, corrigir e excluir seus dados pessoais e de recusar a venda desses dados, a publicidade direcionada e a criação de perfis. Não vendemos nem compartilhamos dados pessoais para publicidade direcionada e não criamos perfis seus. Para qualquer solicitação, envie um e-mail para nós informando seu estado.</p>

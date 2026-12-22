@@ -40,7 +40,7 @@
     <!-- /languages -->
 
     <h1>Datenschutzerklärung</h1>
-    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Zuletzt aktualisiert: 15. Dezember 2026</p>
+    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Zuletzt aktualisiert: 22. Dezember 2026</p>
 
     <div class="summary-box">
       <h3>Datenschutz auf einen Blick</h3>
@@ -83,12 +83,12 @@
     <h3>2.1 Nur auf deinem Gerät gespeichert</h3>
     <p>Die App speichert ihre Daten in ihrem eigenen Speicher auf deinem iPhone (React Native AsyncStorage, unter den Schlüsseln <code>settings.v1</code>, <code>usage.v1</code>, <code>limits.v1</code> und <code>rules.v1</code>). Wir erhalten nie eine Kopie. Dazu gehören:</p>
     <ul>
-      <li>Einstellungen: App-Sprache, welche Websites angezeigt werden, deine Filterauswahl für jede Website, dein Tagesziel, welche Hinweise du bereits gesehen hast</li>
+      <li>Einstellungen: App-Sprache, welche Websites angezeigt werden, deine Filterauswahl für jede Website, dein Tagesziel, deine eigene Schätzung deiner täglichen Zeit in sozialen Medien, welche Hinweise du bereits gesehen hast</li>
       <li>Statistiken: für jeden Tag die Minuten, die du in Focus auf jeder Website verbracht hast, und die Zahl der gestoppten Kurzvideo-Seiten, für die letzten 90 Tage, an denen du die App genutzt hast</li>
       <li>App-Limits: die Namen, die du deinen Limits gibst, ihre täglichen Minuten, ob sie eingeschaltet sind und wann eine Pause endet</li>
       <li>Abo-Prüfung: das Datum, an dem ein aktives Abo zuletzt bestätigt wurde, damit die App auch offline funktioniert</li>
     </ul>
-    <p>Die Filterregeln (welche Teile einer Seite ausgeblendet werden) sind in die App integriert. Diese Version lädt sie nicht aus dem Internet.</p>
+    <p>Die Filterregeln (welche Teile einer Seite ausgeblendet werden) sind in die App integriert. Ab Version 1.0.1 prüft die App außerdem, ob es neuere Regeln gibt, und lädt dafür eine kleine Datei von unserer Website, die bei GitHub Pages liegt. Die Anfrage enthält nichts über dich oder deine Nutzung der App. Wie bei jeder Webanfrage sieht GitHub dabei deine IP-Adresse.</p>
 
     <h3>2.2 Websites, die du in Focus öffnest</h3>
     <p>Focus zeigt die Websites von Instagram und YouTube sowie die Google-Anmeldeseite für YouTube in einem Browser innerhalb der App an, der Apples WebKit nutzt, die Engine von Safari. Die Seiten werden direkt von diesen Unternehmen geladen. Wie jeder Browser sendet er ihnen deine IP-Adresse, Geräte- und Browserdaten und die Cookies, die sie setzen, und sie erhalten, was du auf ihren Websites tust. Es gelten ihre eigenen Datenschutzrichtlinien: <a href="https://privacycenter.instagram.com/policy/">Instagram (Meta)</a> und <a href="https://policies.google.com/privacy">YouTube (Google)</a>.</p>
@@ -103,7 +103,7 @@
     <p>Wenn eine Website, die du in Focus nutzt, Zugriff auf die Kamera, deine Fotos oder das Mikrofon anfragt, zum Beispiel um ein Foto zu posten oder in einer Nachricht zu senden, fragt iOS zuerst nach deiner Erlaubnis. Was du aufnimmst oder auswählst, geht an diese Website, nicht an uns. Du kannst diese Berechtigungen jederzeit in den iOS-Einstellungen ändern.</p>
 
     <h3>2.4 Zwischenablage</h3>
-    <p>Wenn du im Tab „Filter“ auf <strong>Einfügen</strong> tippst, um einen Link zu öffnen, liest die App die Zwischenablage einmal, um den Link zu erhalten. Sie speichert oder sendet das Gelesene nicht und liest die Zwischenablage zu keinem anderen Zeitpunkt.</p>
+    <p>Wenn du auf <strong>Einfügen</strong> tippst, um einen Link zu öffnen, liest die App die Zwischenablage einmal, um den Link zu erhalten. Sie speichert oder sendet das Gelesene nicht und liest die Zwischenablage zu keinem anderen Zeitpunkt.</p>
 
     <h3>2.5 App-Limits und Bildschirmzeit</h3>
     <p>App-Limits sind optional und nutzen Apples Bildschirmzeit-Frameworks (Family Controls, Managed Settings und Device Activity). Wenn du den Zugriff auf Bildschirmzeit erlaubst:</p>
@@ -143,6 +143,7 @@
     <ul>
       <li><strong>Apple</strong>, das die App vertreibt und Käufe abwickelt</li>
       <li><strong>RevenueCat</strong>, das Abos in unserem Auftrag verwaltet (Auftragsverarbeiter)</li>
+      <li><strong>GitHub</strong>, das unsere Website und die Datei mit den Filterregeln bereitstellt. Es erhält deine IP-Adresse, wenn die App nach neueren Regeln sucht.</li>
       <li><strong>Instagram (Meta) und YouTube (Google)</strong>, direkt von dir, wenn du ihre Websites in Focus nutzt. Sie sind eigenständige Verantwortliche; wir geben nichts an sie weiter.</li>
       <li>Behörden, wenn das Gesetz es verlangt</li>
     </ul>
@@ -174,7 +175,7 @@
     <p>Daten auf deinem Gerät sind durch die Sandbox der App und die Sicherheit deines iPhone geschützt, einschließlich Verschlüsselung, wenn das Gerät gesperrt ist. Verbindungen zu RevenueCat, Apple, Instagram und YouTube nutzen HTTPS. Kein System ist vollkommen sicher; wenn du ein Sicherheitsproblem findest, schreib uns bitte eine E-Mail.</p>
 
     <h2 id="transfers">9. Internationale Datenübermittlungen</h2>
-    <p>Die App wird von Bulgarien aus betrieben. RevenueCat und Apple können Daten in den USA und anderen Ländern verarbeiten. Soweit die DSGVO es verlangt, stützen sich solche Übermittlungen auf das EU-US Data Privacy Framework oder auf Standardvertragsklauseln.</p>
+    <p>Die App wird von Bulgarien aus betrieben. RevenueCat, Apple und GitHub können Daten in den USA und anderen Ländern verarbeiten. Soweit die DSGVO es verlangt, stützen sich solche Übermittlungen auf das EU-US Data Privacy Framework oder auf Standardvertragsklauseln.</p>
 
     <h2 id="us">10. Datenschutzrechte in US-Bundesstaaten</h2>
     <p>Einwohner Kaliforniens und anderer US-Bundesstaaten mit Datenschutzgesetzen haben das Recht, zu erfahren, welche personenbezogenen Daten verarbeitet werden, sowie das Recht auf Auskunft, Berichtigung und Löschung und das Recht, dem Verkauf ihrer Daten, gezielter Werbung und Profiling zu widersprechen. Wir verkaufen keine personenbezogenen Daten, geben sie nicht für gezielte Werbung weiter und erstellen kein Profil von dir. Für jede Anfrage schreib uns eine E-Mail und nenne deinen Bundesstaat.</p>

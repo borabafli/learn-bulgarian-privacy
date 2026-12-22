@@ -22,6 +22,6 @@ The privacy policy describes what the app does on the date at the top of each pa
 settings, statistics and limits on the device only (AsyncStorage keys `settings.v1`, `usage.v1`, `limits.v1`,
 `rules.v1`), Instagram and YouTube websites in an in-app WebKit browser with a filter script that runs on the device,
 Screen Time (Family Controls) selections as opaque tokens on the device, RevenueCat for subscriptions, filter rules
-built into the app. Update every language before a version that changes any of this ships.
+built into the app, with newer ones read from `rules.json` in this folder (app 1.0.1 and later). Update every language before a version that changes any of this ships.
 
 Contact: bora.nikolai.mindwise@gmail.com

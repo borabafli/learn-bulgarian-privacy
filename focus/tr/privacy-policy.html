@@ -40,7 +40,7 @@
     <!-- /languages -->
 
     <h1>Gizlilik Politikası</h1>
-    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Son güncelleme: 15 Aralık 2026</p>
+    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Son güncelleme: 22 Aralık 2026</p>
 
     <div class="summary-box">
       <h3>Kısaca gizlilik</h3>
@@ -83,12 +83,12 @@
     <h3>2.1 Yalnızca cihazında saklananlar</h3>
     <p>Uygulama verilerini iPhone’undaki kendi depolama alanında tutar (React Native AsyncStorage; <code>settings.v1</code>, <code>usage.v1</code>, <code>limits.v1</code> ve <code>rules.v1</code> anahtarları altında). Biz hiçbir zaman bir kopyasını almayız. Bu veriler şunlardır:</p>
     <ul>
-      <li>Ayarlar: uygulama dili, hangi sitelerin gösterildiği, her site için filtre seçimlerin, günlük hedefin, hangi uyarıları daha önce gördüğün</li>
+      <li>Ayarlar: uygulama dili, hangi sitelerin gösterildiği, her site için filtre seçimlerin, günlük hedefin, sosyal medyada geçirdiğin günlük süreye dair kendi tahminin, hangi uyarıları daha önce gördüğün</li>
       <li>İstatistikler: Uygulamayı kullandığın son 90 günün her biri için Focus’ta her sitede geçirilen dakikalar ve durdurulan kısa video sayfalarının sayısı</li>
       <li>Uygulama limitleri: limitlerine verdiğin adlar, günlük dakikaları, açık olup olmadıkları ve bir molanın ne zaman bittiği</li>
       <li>Abonelik kontrolü: Uygulamanın çevrimdışı da çalışabilmesi için etkin bir aboneliğin en son doğrulandığı tarih</li>
     </ul>
-    <p>Filtre kuralları (bir sayfanın hangi bölümlerinin gizleneceği) Uygulamanın içinde yerleşiktir. Bu sürüm onları internetten indirmez.</p>
+    <p>Filtre kuralları (bir sayfanın hangi bölümlerinin gizleneceği) Uygulamanın içinde yerleşiktir. 1.0.1 sürümünden itibaren Uygulama, GitHub Pages’te barındırılan web sitemizden küçük bir dosya indirerek daha yeni kural olup olmadığına da bakar. Bu istek senin hakkında veya Uygulamayı nasıl kullandığın hakkında hiçbir bilgi içermez. Her web isteği gibi, IP adresini GitHub’a gösterir.</p>
 
     <h3>2.2 Focus’ta açtığın siteler</h3>
     <p>Focus, Instagram ve YouTube sitelerini ve YouTube için Google’ın giriş sayfasını, Uygulama içindeki bir tarayıcıda gösterir; bu tarayıcı Safari’nin motoru olan Apple WebKit’i kullanır. Sayfalar doğrudan bu şirketlerden yüklenir. Her tarayıcı gibi bu tarayıcı da onlara IP adresini, cihaz ve tarayıcı bilgilerini ve onların ayarladığı çerezleri gönderir; sitelerinde yaptıkların da onlara ulaşır. Onların kendi gizlilik politikaları geçerlidir: <a href="https://privacycenter.instagram.com/policy/">Instagram (Meta)</a> ve <a href="https://policies.google.com/privacy">YouTube (Google)</a>.</p>
@@ -103,7 +103,7 @@
     <p>Focus’ta kullandığın bir site kameraya, fotoğraflarına veya mikrofona erişmek isterse (örneğin bir fotoğraf paylaşmak veya mesajla göndermek için), iOS önce senden izin ister. Çektiğin veya seçtiğin şeyler bize değil, o siteye gider. Bu izinleri istediğin zaman iPhone’undaki Ayarlar’dan değiştirebilirsin.</p>
 
     <h3>2.4 Pano</h3>
-    <p>Bir bağlantıyı açmak için Filtreler sekmesinde <strong>Yapıştır</strong>’a dokunduğunda Uygulama, bağlantıyı almak için panoyu bir kez okur. Okuduğunu saklamaz veya göndermez ve panoyu başka hiçbir zaman okumaz.</p>
+    <p>Bir bağlantıyı açmak için <strong>Yapıştır</strong>’a dokunduğunda Uygulama, bağlantıyı almak için panoyu bir kez okur. Okuduğunu saklamaz veya göndermez ve panoyu başka hiçbir zaman okumaz.</p>
 
     <h3>2.5 Uygulama limitleri ve Ekran Süresi</h3>
     <p>Uygulama limitleri isteğe bağlıdır ve Apple’ın Ekran Süresi altyapılarını (Family Controls, Managed Settings ve Device Activity) kullanır. Ekran Süresi erişimine izin verirsen:</p>
@@ -143,6 +143,7 @@
     <ul>
       <li><strong>Apple</strong>: Uygulamayı dağıtır ve satın almaları işler</li>
       <li><strong>RevenueCat</strong>: abonelikleri bizim adımıza yönetir (veri işleyen)</li>
+      <li><strong>GitHub</strong>: web sitemizi ve filtre kurallarının bulunduğu dosyayı barındırır. Uygulama daha yeni kural olup olmadığına baktığında IP adresini alır.</li>
       <li><strong>Instagram (Meta) ve YouTube (Google)</strong>: sitelerini Focus’ta kullandığında verileri doğrudan senden alırlar. Bağımsız veri sorumlularıdır; onlara hiçbir şey aktarmayız.</li>
       <li>yasa gerektirirse resmi makamlar</li>
     </ul>
@@ -174,7 +175,7 @@
     <p>Cihazındaki veriler, Uygulamanın korumalı alanı (sandbox) ve iPhone’unun güvenliği ile korunur; cihaz kilitliyken uygulanan şifreleme de buna dahildir. RevenueCat, Apple, Instagram ve YouTube ile kurulan bağlantılar HTTPS kullanır. Hiçbir sistem tamamen güvenli değildir; bir güvenlik sorunu bulursan lütfen bize e-posta gönder.</p>
 
     <h2 id="transfers">9. Uluslararası aktarımlar</h2>
-    <p>Uygulama Bulgaristan’dan işletilir. RevenueCat ve Apple verileri Amerika Birleşik Devletleri’nde ve başka ülkelerde işleyebilir. GDPR’ın gerektirdiği durumlarda bu aktarımlar AB-ABD Veri Gizliliği Çerçevesi’ne (EU-US Data Privacy Framework) veya Standart Sözleşme Maddeleri’ne dayanır.</p>
+    <p>Uygulama Bulgaristan’dan işletilir. RevenueCat, Apple ve GitHub verileri Amerika Birleşik Devletleri’nde ve başka ülkelerde işleyebilir. GDPR’ın gerektirdiği durumlarda bu aktarımlar AB-ABD Veri Gizliliği Çerçevesi’ne (EU-US Data Privacy Framework) veya Standart Sözleşme Maddeleri’ne dayanır.</p>
 
     <h2 id="us">10. ABD eyaletlerindeki gizlilik hakları</h2>
     <p>Kaliforniya’da ve gizlilik yasaları bulunan diğer ABD eyaletlerinde yaşayanlar; kişisel verilerini öğrenme, onlara erişme, onları düzeltme ve silme hakkına ve bu verilerin satışını, hedefli reklamcılığı ve profillemeyi reddetme hakkına sahiptir. Kişisel verileri satmayız veya hedefli reklamcılık için paylaşmayız ve senin profilini çıkarmayız. Her türlü talep için eyaletini belirterek bize e-posta gönder.</p>

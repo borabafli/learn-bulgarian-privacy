@@ -40,7 +40,7 @@
     <!-- /languages -->
 
     <h1>Politique de confidentialité</h1>
-    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Dernière mise à jour : 15 décembre 2026</p>
+    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Dernière mise à jour : 22 décembre 2026</p>
 
     <div class="summary-box">
       <h3>La confidentialité en bref</h3>
@@ -83,12 +83,12 @@
     <h3>2.1 Stockées uniquement sur votre appareil</h3>
     <p>L’Application conserve ses données dans son propre espace de stockage sur votre iPhone (React Native AsyncStorage, sous les clés <code>settings.v1</code>, <code>usage.v1</code>, <code>limits.v1</code> et <code>rules.v1</code>). Nous n’en recevons jamais de copie. Il s’agit de :</p>
     <ul>
-      <li>Réglages : langue de l’app, sites web affichés, vos choix de filtres pour chaque site, votre objectif quotidien, les messages d’information que vous avez déjà vus</li>
+      <li>Réglages : langue de l’app, sites web affichés, vos choix de filtres pour chaque site, votre objectif quotidien, votre propre estimation du temps passé chaque jour sur les réseaux sociaux, les messages d’information que vous avez déjà vus</li>
       <li>Statistiques : pour chaque jour, les minutes passées sur chaque site web dans Focus et le nombre de pages de vidéos courtes bloquées, pour les 90 derniers jours où vous avez utilisé l’Application</li>
       <li>Limites d’app : les noms que vous donnez à vos limites, leurs minutes quotidiennes, leur état (activée ou non) et l’heure de fin d’une pause</li>
       <li>Vérification de l’abonnement : la date à laquelle un abonnement actif a été confirmé pour la dernière fois, afin que l’Application fonctionne aussi hors ligne</li>
     </ul>
-    <p>Les règles de filtrage (les parties d’une page à masquer) sont intégrées à l’Application. Cette version ne les télécharge pas depuis Internet.</p>
+    <p>Les règles de filtrage (les parties d’une page à masquer) sont intégrées à l’Application. À partir de la version 1.0.1, l’Application vérifie aussi s’il existe des règles plus récentes en téléchargeant un petit fichier depuis notre site web, hébergé sur GitHub Pages. La requête ne contient rien sur vous ni sur votre utilisation de l’Application. Comme toute requête web, elle communique votre adresse IP à GitHub.</p>
 
     <h3>2.2 Sites web que vous ouvrez dans Focus</h3>
     <p>Focus affiche les sites web d’Instagram et de YouTube, ainsi que la page de connexion de Google pour YouTube, dans un navigateur intégré à l’Application qui utilise WebKit d’Apple, le moteur de Safari. Les pages sont chargées directement depuis ces entreprises. Comme tout navigateur, il leur transmet votre adresse IP, des informations sur votre appareil et votre navigateur ainsi que les cookies qu’elles déposent, et elles reçoivent ce que vous faites sur leurs sites. Leurs propres politiques de confidentialité s’appliquent : <a href="https://privacycenter.instagram.com/policy/">Instagram (Meta)</a> et <a href="https://policies.google.com/privacy">YouTube (Google)</a>.</p>
@@ -103,7 +103,7 @@
     <p>Si un site web que vous utilisez dans Focus demande l’accès à l’appareil photo, à vos photos ou au micro, par exemple pour publier une photo ou en envoyer une dans un message, iOS vous demande d’abord votre autorisation. Ce que vous prenez ou choisissez est envoyé à ce site web, pas à nous. Vous pouvez modifier ces autorisations à tout moment dans les Réglages d’iOS.</p>
 
     <h3>2.4 Presse-papiers</h3>
-    <p>Lorsque vous touchez <strong>Coller</strong> dans l’onglet Filtres pour ouvrir un lien, l’Application lit une seule fois le presse-papiers pour obtenir le lien. Elle ne conserve ni n’envoie ce qu’elle lit, et elle ne lit le presse-papiers à aucun autre moment.</p>
+    <p>Lorsque vous touchez <strong>Coller</strong> pour ouvrir un lien, l’Application lit une seule fois le presse-papiers pour obtenir le lien. Elle ne conserve ni n’envoie ce qu’elle lit, et elle ne lit le presse-papiers à aucun autre moment.</p>
 
     <h3>2.5 Limites d’app et Temps d’écran</h3>
     <p>Les limites d’app sont facultatives et utilisent les frameworks Temps d’écran d’Apple (Family Controls, Managed Settings et Device Activity). Si vous autorisez l’accès à Temps d’écran :</p>
@@ -143,6 +143,7 @@
     <ul>
       <li><strong>Apple</strong>, qui distribue l’Application et traite les achats</li>
       <li><strong>RevenueCat</strong>, qui gère les abonnements pour notre compte (sous-traitant)</li>
+      <li><strong>GitHub</strong>, qui héberge notre site web et le fichier des règles de filtrage. Il reçoit votre adresse IP lorsque l’Application vérifie s’il existe des règles plus récentes.</li>
       <li><strong>Instagram (Meta) et YouTube (Google)</strong>, directement de votre part, lorsque vous utilisez leurs sites web dans Focus. Ce sont des responsables de traitement indépendants ; nous ne leur transmettons rien.</li>
       <li>les autorités, si la loi l’exige</li>
     </ul>
@@ -174,7 +175,7 @@
     <p>Les données sur votre appareil sont protégées par le bac à sable (sandbox) de l’Application et par la sécurité de votre iPhone, notamment le chiffrement lorsque l’appareil est verrouillé. Les connexions à RevenueCat, Apple, Instagram et YouTube utilisent HTTPS. Aucun système n’est totalement sûr ; si vous découvrez un problème de sécurité, merci de nous écrire.</p>
 
     <h2 id="transfers">9. Transferts internationaux</h2>
-    <p>L’Application est exploitée depuis la Bulgarie. RevenueCat et Apple peuvent traiter des données aux États-Unis et dans d’autres pays. Lorsque le RGPD l’exige, ces transferts reposent sur le cadre de protection des données UE-États-Unis (EU-US Data Privacy Framework) ou sur des clauses contractuelles types.</p>
+    <p>L’Application est exploitée depuis la Bulgarie. RevenueCat, Apple et GitHub peuvent traiter des données aux États-Unis et dans d’autres pays. Lorsque le RGPD l’exige, ces transferts reposent sur le cadre de protection des données UE-États-Unis (EU-US Data Privacy Framework) ou sur des clauses contractuelles types.</p>
 
     <h2 id="us">10. Droits des résidents des États américains</h2>
     <p>Les résidents de Californie et d’autres États américains dotés de lois sur la protection de la vie privée ont le droit de savoir quelles données personnelles les concernent, d’y accéder, de les rectifier et de les supprimer, ainsi que de refuser leur vente, la publicité ciblée et le profilage. Nous ne vendons ni ne partageons de données personnelles à des fins de publicité ciblée et nous n’établissons pas de profil vous concernant. Pour toute demande, écrivez-nous en indiquant votre État.</p>

@@ -1,0 +1,262 @@
+{
+ "packs": [
+  {
+   "schema": 1,
+   "id": "instagram",
+   "version": 1,
+   "name": "Instagram",
+   "enabled": true,
+   "origin": "https://www.instagram.com",
+   "hosts": [
+    "www.instagram.com",
+    "instagram.com",
+    "l.instagram.com",
+    ".instagram.com"
+   ],
+   "authHosts": [
+    "www.facebook.com",
+    "m.facebook.com",
+    "facebook.com",
+    ".facebook.com",
+    ".fbcdn.net"
+   ],
+   "startPath": "/",
+   "safePath": "/",
+   "userAgent": "mobile",
+   "signIn": "^https://(www\\.)?instagram\\.com/accounts/(login|emailsignup)",
+   "routes": {
+    "home": "^/$",
+    "inbox": "^/direct/",
+    "search": "^/explore/search",
+    "post": "^/(p|reel|tv)/",
+    "stories": "^/stories/"
+   },
+   "block": [
+    "^/reels/?$",
+    "^/reels/audio/",
+    "^/explore/?$",
+    "^/explore/(tags|locations)/",
+    "^/[^/]+/reels/?$"
+   ],
+   "redirects": [
+    {
+     "from": "^/reels/([A-Za-z0-9_-]{5,})/?(\\?.*)?$",
+     "to": "/reel/$1/"
+    },
+    {
+     "from": "^/explore/?(\\?.*)?$",
+     "to": "/explore/search/"
+    }
+   ],
+   "singleItem": [
+    "^/reels?/[A-Za-z0-9_-]{5,}/?$"
+   ],
+   "css": [
+    "div:has(> a[href=\"/reels/\"]):not(:has(a:not([href=\"/reels/\"])))",
+    "a[href=\"/reels/\"]",
+    "a[href^=\"/reels/?\"]",
+    "a[href$=\"/reels/\"]",
+    "a[href^=\"/explore/\"]:not([href=\"/explore/\"]):not([href^=\"/explore/search\"]):not([href^=\"/explore/tags/\"]):not([href^=\"/explore/locations/\"])",
+    "html[data-rb-route~=\"search\"] main a[href^=\"/p/\"]",
+    "html[data-rb-route~=\"search\"] main a[href^=\"/reel/\"]",
+    "a[href^=\"instagram://\"]",
+    "a[href*=\"applink.instagram.com\"]",
+    "a[href*=\"apps.apple.com\"]",
+    "a[href*=\"itunes.apple.com\"]"
+   ],
+   "textRules": [],
+   "options": [
+    {
+     "id": "hideSearch",
+     "default": false,
+     "label": "Hide search",
+     "description": "Removes the search tab, so you only see accounts you already follow.",
+     "block": [
+      "^/explore/search"
+     ],
+     "css": [
+      "div:has(> a[href=\"/explore/\"]):not(:has(a:not([href=\"/explore/\"])))",
+      "a[href=\"/explore/\"]",
+      "a[href^=\"/explore/search\"]"
+     ]
+    },
+    {
+     "id": "hideSuggested",
+     "default": true,
+     "label": "Hide suggested posts",
+     "description": "Posts from accounts you do not follow.",
+     "textRules": [
+      {
+       "selector": "article",
+       "window": 260,
+       "phrases": [
+        "suggested for you",
+        "suggested posts",
+        "senin için önerilenler",
+        "önerilen gönderiler",
+        "vorschläge für dich",
+        "vorgeschlagene beiträge",
+        "suggestions pour vous",
+        "publications suggérées",
+        "sugerencias para ti",
+        "publicaciones sugeridas",
+        "suggeriti per te",
+        "post suggeriti",
+        "voorgesteld voor jou",
+        "voorgestelde berichten",
+        "sugestões para você",
+        "publicações sugeridas",
+        "propozycje dla ciebie",
+        "proponowane posty",
+        "あなたへのおすすめ",
+        "おすすめの投稿",
+        "회원님을 위한 추천",
+        "추천 게시물"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hideStories",
+     "default": false,
+     "label": "Hide stories",
+     "description": "The row of stories at the top of the feed.",
+     "css": [
+      "div[data-pagelet=\"story_tray\"]",
+      "html[data-rb-route~=\"home\"] main div:has(> ul > li a[href^=\"/stories/\"])"
+     ]
+    },
+    {
+     "id": "messagesOnly",
+     "default": false,
+     "label": "Messages only",
+     "description": "Opens straight to your messages and hides the feed.",
+     "block": [
+      "^/$"
+     ],
+     "css": [
+      "div:has(> a[href=\"/\"]):not(:has(a:not([href=\"/\"])))",
+      "a[href=\"/\"]"
+     ],
+     "startPath": "/direct/inbox/",
+     "safePath": "/direct/inbox/"
+    }
+   ]
+  },
+  {
+   "schema": 1,
+   "id": "youtube",
+   "version": 1,
+   "name": "YouTube",
+   "enabled": true,
+   "origin": "https://m.youtube.com",
+   "hosts": [
+    "m.youtube.com",
+    "www.youtube.com",
+    "youtube.com",
+    "youtu.be",
+    ".youtube.com"
+   ],
+   "authHosts": [
+    "accounts.google.com",
+    ".google.com",
+    "accounts.google.*",
+    "consent.google.com",
+    ".gstatic.com"
+   ],
+   "startPath": "/",
+   "safePath": "/",
+   "userAgent": "mobile",
+   "signIn": "^https://accounts\\.google\\.com/",
+   "routes": {
+    "home": "^/$",
+    "watch": "^/watch",
+    "subscriptions": "^/feed/subscriptions",
+    "results": "^/results"
+   },
+   "block": [
+    "^/shorts/?$",
+    "^/feed/shorts",
+    "^/(@[^/]+|channel/[^/]+|c/[^/]+|user/[^/]+)/shorts/?$"
+   ],
+   "redirects": [
+    {
+     "from": "^/shorts/([A-Za-z0-9_-]{6,})(/|\\?.*)?$",
+     "to": "/watch?v=$1"
+    }
+   ],
+   "singleItem": [],
+   "css": [
+    "ytm-reel-shelf-renderer",
+    "ytm-shorts-lockup-view-model",
+    "ytm-shorts-lockup-view-model-v2",
+    "ytm-rich-section-renderer:has(ytm-shorts-lockup-view-model)",
+    "ytm-rich-section-renderer:has(ytm-shorts-lockup-view-model-v2)",
+    "ytm-rich-section-renderer:has(ytm-reel-shelf-renderer)",
+    "ytm-item-section-renderer:has(ytm-reel-shelf-renderer)",
+    "grid-shelf-view-model:has(ytm-shorts-lockup-view-model)",
+    "grid-shelf-view-model:has(a[href^=\"/shorts/\"])",
+    "ytm-pivot-bar-item-renderer:has(.pivot-shorts)",
+    "ytm-pivot-bar-item-renderer:has(a[href^=\"/shorts\"])",
+    "ytm-rich-item-renderer:has(a[href^=\"/shorts/\"])",
+    "ytm-video-with-context-renderer:has(a[href^=\"/shorts/\"])",
+    "ytm-compact-video-renderer:has(a[href^=\"/shorts/\"])",
+    "ytm-video-with-context-renderer:has(ytm-thumbnail-overlay-time-status-renderer[data-style=\"SHORTS\"])",
+    "yt-tab-shape[tab-title=\"Shorts\"]",
+    "a[href^=\"/shorts/\"]",
+    "a[href^=\"vnd.youtube:\"]",
+    "a[href^=\"youtube:\"]"
+   ],
+   "textRules": [],
+   "options": [
+    {
+     "id": "hideHomeFeed",
+     "default": false,
+     "label": "Hide home recommendations",
+     "description": "The home page shows nothing. Search and subscriptions still work.",
+     "css": [
+      "html[data-rb-route~=\"home\"] ytm-rich-grid-renderer",
+      "html[data-rb-route~=\"home\"] ytm-browse ytm-section-list-renderer",
+      "html[data-rb-route~=\"home\"] ytm-feed-filter-chip-bar-renderer"
+     ]
+    },
+    {
+     "id": "hideRelated",
+     "default": false,
+     "label": "Hide related videos",
+     "description": "Nothing to tap after the video ends.",
+     "css": [
+      "ytm-item-section-renderer[section-identifier=\"related-items\"]",
+      "ytm-single-column-watch-next-results-renderer ytm-item-section-renderer[data-content-type=\"related\"]",
+      "ytm-single-column-watch-next-results-renderer ytm-video-with-context-renderer",
+      "ytm-single-column-watch-next-results-renderer ytm-compact-autoplay-renderer",
+      ".ytp-autonav-endscreen-countdown-overlay",
+      ".ytp-endscreen-content",
+      ".ytm-autonav-toggle-button-container"
+     ]
+    },
+    {
+     "id": "hideComments",
+     "default": false,
+     "label": "Hide comments",
+     "css": [
+      "yt-video-metadata-carousel-view-model:has(yt-comment-teaser-carousel-item-view-model)",
+      "yt-carousel-item-view-model:has(yt-comment-teaser-carousel-item-view-model)",
+      "ytm-engagement-panel-section-list-renderer:has(ytm-comment-section-renderer)",
+      "ytm-comments-entry-point-header-renderer",
+      "ytm-comment-section-renderer",
+      "ytm-item-section-renderer[section-identifier=\"comment-item-section\"]",
+      "ytm-slim-video-metadata-section-renderer ytm-comments-entry-point-header-renderer"
+     ]
+    },
+    {
+     "id": "startOnSubscriptions",
+     "default": false,
+     "label": "Open on subscriptions",
+     "description": "Start on the channels you follow instead of the home page.",
+     "startPath": "/feed/subscriptions"
+    }
+   ]
+  }
+ ]
+}

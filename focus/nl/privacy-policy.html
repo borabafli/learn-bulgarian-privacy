@@ -40,7 +40,7 @@
     <!-- /languages -->
 
     <h1>Privacybeleid</h1>
-    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Laatst bijgewerkt: 15 december 2026</p>
+    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Laatst bijgewerkt: 22 december 2026</p>
 
     <div class="summary-box">
       <h3>Privacy in het kort</h3>
@@ -83,12 +83,12 @@
     <h3>2.1 Alleen opgeslagen op je apparaat</h3>
     <p>De App bewaart haar gegevens in haar eigen opslag op je iPhone (React Native AsyncStorage, onder de sleutels <code>settings.v1</code>, <code>usage.v1</code>, <code>limits.v1</code> en <code>rules.v1</code>). Wij ontvangen nooit een kopie. Het gaat om:</p>
     <ul>
-      <li>Instellingen: de taal van de app, welke websites worden getoond, je filterkeuzes per website, je dagdoel en welke meldingen je al hebt gezien</li>
+      <li>Instellingen: de taal van de app, welke websites worden getoond, je filterkeuzes per website, je dagdoel, je eigen schatting van je dagelijkse tijd op sociale media en welke meldingen je al hebt gezien</li>
       <li>Statistieken: per dag de minuten die je in Focus op elke website hebt doorgebracht en het aantal tegengehouden pagina’s met korte video’s, voor de laatste 90 dagen waarop je de App hebt gebruikt</li>
       <li>Applimieten: de namen die je je limieten geeft, hun minuten per dag, of ze aan staan en wanneer een pauze eindigt</li>
       <li>Abonnementscontrole: de datum waarop een actief abonnement voor het laatst is bevestigd, zodat de App ook offline werkt</li>
     </ul>
-    <p>Filterregels (welke delen van een pagina worden verborgen) zijn in de App ingebouwd. Deze versie downloadt ze niet van internet.</p>
+    <p>Filterregels (welke delen van een pagina worden verborgen) zijn in de App ingebouwd. Vanaf versie 1.0.1 controleert de App ook of er nieuwere regels zijn door een klein bestand te downloaden van onze website, die op GitHub Pages staat. Het verzoek bevat niets over jou of je gebruik van de App. Zoals bij elk webverzoek ziet GitHub daarbij je IP-adres.</p>
 
     <h3>2.2 Websites die je in Focus opent</h3>
     <p>Focus toont de websites van Instagram en YouTube, en de inlogpagina van Google voor YouTube, in een browser in de App die WebKit van Apple gebruikt, de engine van Safari. Pagina’s worden rechtstreeks bij die bedrijven geladen. Zoals elke browser stuurt deze browser hun je IP-adres, apparaat- en browsergegevens en de cookies die zij plaatsen, en zij ontvangen wat je op hun sites doet. Hun eigen privacybeleid is van toepassing: <a href="https://privacycenter.instagram.com/policy/">Instagram (Meta)</a> en <a href="https://policies.google.com/privacy">YouTube (Google)</a>.</p>
@@ -103,7 +103,7 @@
     <p>Als een website die je in Focus gebruikt toegang vraagt tot de camera, je foto’s of de microfoon, bijvoorbeeld om een foto te plaatsen of er een in een bericht te versturen, vraagt iOS eerst om je toestemming. Wat je maakt of kiest, gaat naar die website, niet naar ons. Je kunt deze toestemmingen altijd wijzigen in Instellingen van iOS.</p>
 
     <h3>2.4 Klembord</h3>
-    <p>Als je op het tabblad Filters op <strong>Plak</strong> tikt om een link te openen, leest de App het klembord één keer om de link op te halen. De App bewaart of verstuurt niet wat ze leest, en ze leest het klembord op geen enkel ander moment.</p>
+    <p>Als je op <strong>Plak</strong> tikt om een link te openen, leest de App het klembord één keer om de link op te halen. De App bewaart of verstuurt niet wat ze leest, en ze leest het klembord op geen enkel ander moment.</p>
 
     <h3>2.5 Applimieten en Schermtijd</h3>
     <p>Applimieten zijn optioneel en gebruiken de Schermtijd-frameworks van Apple (Family Controls, Managed Settings en Device Activity). Als je toegang tot Schermtijd geeft:</p>
@@ -143,6 +143,7 @@
     <ul>
       <li><strong>Apple</strong>, dat de App distribueert en aankopen verwerkt</li>
       <li><strong>RevenueCat</strong>, dat namens ons abonnementen beheert (verwerker)</li>
+      <li><strong>GitHub</strong>, dat onze website en het bestand met de filterregels host. Het ontvangt je IP-adres wanneer de App controleert of er nieuwere regels zijn.</li>
       <li><strong>Instagram (Meta) en YouTube (Google)</strong>, rechtstreeks van jou, wanneer je hun websites in Focus gebruikt. Zij zijn zelfstandige verwerkingsverantwoordelijken; wij geven niets aan hen door.</li>
       <li>overheidsinstanties, als de wet dat vereist</li>
     </ul>
@@ -174,7 +175,7 @@
     <p>Gegevens op je apparaat worden beschermd door de sandbox van de App en door de beveiliging van je iPhone, waaronder versleuteling wanneer het apparaat is vergrendeld. Verbindingen met RevenueCat, Apple, Instagram en YouTube gebruiken HTTPS. Geen enkel systeem is volledig veilig; vind je een beveiligingsprobleem, stuur ons dan een e-mail.</p>
 
     <h2 id="transfers">9. Internationale doorgifte</h2>
-    <p>De App wordt vanuit Bulgarije beheerd. RevenueCat en Apple kunnen gegevens verwerken in de Verenigde Staten en andere landen. Waar de AVG dat vereist, berust deze doorgifte op het EU-VS Data Privacy Framework of op standaardcontractbepalingen.</p>
+    <p>De App wordt vanuit Bulgarije beheerd. RevenueCat, Apple en GitHub kunnen gegevens verwerken in de Verenigde Staten en andere landen. Waar de AVG dat vereist, berust deze doorgifte op het EU-VS Data Privacy Framework of op standaardcontractbepalingen.</p>
 
     <h2 id="us">10. Privacyrechten in Amerikaanse staten</h2>
     <p>Inwoners van Californië en andere Amerikaanse staten met privacywetgeving hebben het recht om te weten welke persoonsgegevens over hen worden verwerkt, om deze in te zien, te corrigeren en te verwijderen, en om zich af te melden voor de verkoop ervan, voor gerichte advertenties en voor profilering. Wij verkopen of delen geen persoonsgegevens voor gerichte advertenties en stellen geen profiel van je op. E-mail ons voor elk verzoek en vermeld daarbij je staat.</p>

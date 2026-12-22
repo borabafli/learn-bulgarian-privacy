@@ -40,7 +40,7 @@
     <!-- /languages -->
 
     <h1>Polityka prywatności</h1>
-    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Ostatnia aktualizacja: 15 grudnia 2026 r.</p>
+    <p class="subtitle">Focus: Reels &amp; Shorts Blocker — Ostatnia aktualizacja: 22 grudnia 2026 r.</p>
 
     <div class="summary-box">
       <h3>Prywatność w skrócie</h3>
@@ -83,12 +83,12 @@
     <h3>2.1 Dane przechowywane wyłącznie na Twoim urządzeniu</h3>
     <p>Aplikacja przechowuje swoje dane we własnej pamięci na Twoim iPhonie (React Native AsyncStorage, pod kluczami <code>settings.v1</code>, <code>usage.v1</code>, <code>limits.v1</code> i <code>rules.v1</code>). Nigdy nie otrzymujemy ich kopii. Obejmują one:</p>
     <ul>
-      <li>Ustawienia: język aplikacji, wyświetlane witryny, Twoje wybory filtrów dla każdej witryny, Twój dzienny cel oraz informację, które komunikaty zostały już wyświetlone</li>
+      <li>Ustawienia: język aplikacji, wyświetlane witryny, Twoje wybory filtrów dla każdej witryny, Twój dzienny cel, Twój własny szacunek czasu spędzanego dziennie w mediach społecznościowych oraz informację, które komunikaty zostały już wyświetlone</li>
       <li>Statystyki: dla każdego dnia liczbę minut spędzonych w każdej witrynie w Focus oraz liczbę zatrzymanych stron z krótkimi filmami, z ostatnich 90 dni, w których korzystano z Aplikacji</li>
       <li>Limity aplikacji: nadane przez Ciebie nazwy limitów, ich dzienną liczbę minut, informację, czy są włączone, oraz godzinę zakończenia przerwy</li>
       <li>Weryfikację subskrypcji: datę ostatniego potwierdzenia aktywnej subskrypcji, aby Aplikacja działała również offline</li>
     </ul>
-    <p>Reguły filtrów (które części strony ukrywać) są wbudowane w Aplikację. Ta wersja nie pobiera ich z internetu.</p>
+    <p>Reguły filtrów (które części strony ukrywać) są wbudowane w Aplikację. Od wersji 1.0.1 Aplikacja sprawdza też, czy są nowsze reguły, pobierając mały plik z naszej strony internetowej hostowanej w GitHub Pages. Żądanie nie zawiera żadnych informacji o Tobie ani o korzystaniu z Aplikacji. Jak każde żądanie internetowe, ujawnia GitHubowi Twój adres IP.</p>
 
     <h3>2.2 Witryny otwierane w Focus</h3>
     <p>Focus wyświetla witryny Instagram i YouTube oraz stronę logowania Google dla YouTube w przeglądarce wewnątrz Aplikacji, która korzysta z WebKit od Apple, silnika przeglądarki Safari. Strony ładują się bezpośrednio od tych firm. Jak każda przeglądarka, wysyła ona do nich Twój adres IP, informacje o urządzeniu i przeglądarce oraz ustawione przez nie pliki cookie, a one otrzymują informacje o tym, co robisz w ich witrynach. Obowiązują ich własne polityki prywatności: <a href="https://privacycenter.instagram.com/policy/">Instagram (Meta)</a> i <a href="https://policies.google.com/privacy">YouTube (Google)</a>.</p>
@@ -103,7 +103,7 @@
     <p>Jeśli witryna, z której korzystasz w Focus, prosi o dostęp do aparatu, zdjęć lub mikrofonu, na przykład aby opublikować zdjęcie lub wysłać je w wiadomości, system iOS najpierw prosi Cię o zgodę. To, co zrobisz lub wybierzesz, trafia do tej witryny, a nie do nas. Te uprawnienia możesz w każdej chwili zmienić w Ustawieniach iOS.</p>
 
     <h3>2.4 Schowek</h3>
-    <p>Gdy na karcie Filtry stukniesz w <strong>Wklej</strong>, aby otworzyć link, Aplikacja jednorazowo odczytuje schowek, aby pobrać link. Nie zachowuje ani nie wysyła odczytanej treści i nie odczytuje schowka w żadnym innym momencie.</p>
+    <p>Gdy stukniesz w <strong>Wklej</strong>, aby otworzyć link, Aplikacja jednorazowo odczytuje schowek, aby pobrać link. Nie zachowuje ani nie wysyła odczytanej treści i nie odczytuje schowka w żadnym innym momencie.</p>
 
     <h3>2.5 Limity aplikacji i Czas przed ekranem</h3>
     <p>Limity aplikacji są opcjonalne i korzystają z frameworków Czasu przed ekranem od Apple (Family Controls, Managed Settings i Device Activity). Jeśli zezwolisz na dostęp do Czasu przed ekranem:</p>
@@ -143,6 +143,7 @@
     <ul>
       <li><strong>Apple</strong>, który dystrybuuje Aplikację i obsługuje zakupy</li>
       <li><strong>RevenueCat</strong>, który zarządza subskrypcjami w naszym imieniu (podmiot przetwarzający)</li>
+      <li><strong>GitHub</strong>, który hostuje naszą stronę internetową i plik z regułami filtrów. Otrzymuje Twój adres IP, gdy Aplikacja sprawdza, czy są nowsze reguły.</li>
       <li><strong>Instagram (Meta) i YouTube (Google)</strong>, bezpośrednio od Ciebie, gdy korzystasz z ich witryn w Focus. Są to niezależni administratorzy; nie przekazujemy im niczego.</li>
       <li>organów władzy, jeśli wymaga tego prawo</li>
     </ul>
@@ -174,7 +175,7 @@
     <p>Dane na Twoim urządzeniu są chronione przez piaskownicę (sandbox) Aplikacji i zabezpieczenia Twojego iPhone’a, w tym szyfrowanie, gdy urządzenie jest zablokowane. Połączenia z RevenueCat, Apple, Instagramem i YouTube korzystają z protokołu HTTPS. Żaden system nie jest w pełni bezpieczny; jeśli znajdziesz problem z bezpieczeństwem, napisz do nas.</p>
 
     <h2 id="transfers">9. Przekazywanie danych za granicę</h2>
-    <p>Aplikacja jest prowadzona z Bułgarii. RevenueCat i Apple mogą przetwarzać dane w Stanach Zjednoczonych i innych krajach. Tam, gdzie wymaga tego RODO, takie przekazywanie opiera się na Ramach ochrony danych UE-USA (EU-US Data Privacy Framework) lub na standardowych klauzulach umownych.</p>
+    <p>Aplikacja jest prowadzona z Bułgarii. RevenueCat, Apple i GitHub mogą przetwarzać dane w Stanach Zjednoczonych i innych krajach. Tam, gdzie wymaga tego RODO, takie przekazywanie opiera się na Ramach ochrony danych UE-USA (EU-US Data Privacy Framework) lub na standardowych klauzulach umownych.</p>
 
     <h2 id="us">10. Prawa do prywatności w stanach USA</h2>
     <p>Mieszkańcy Kalifornii i innych stanów USA, w których obowiązują przepisy o ochronie prywatności, mają prawo wiedzieć, jakie ich dane osobowe są przetwarzane, uzyskać do nich dostęp, sprostować je i usunąć, a także zrezygnować z ich sprzedaży, reklamy ukierunkowanej i profilowania. Nie sprzedajemy ani nie udostępniamy danych osobowych na potrzeby reklamy ukierunkowanej i nie profilujemy Cię. W sprawie każdego wniosku napisz do nas e-mail, podając swój stan.</p>
